@@ -1,0 +1,6198 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-10T03:41:55.999Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://markszulc.github.io/frescopa-atelier/landing.html",
+  "at": "2026-12-10T03:41:55.313Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 10244,
+  "root": null,
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "header.fr-hdr > div.fr-hdr__inner > a.fr-hdr__brand",
+    "x": 20,
+    "y": 24,
+    "w": 110,
+    "h": 30,
+    "text": "fréscopa",
+    "href": "/frescopa-atelier/index.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.fr-hdr__inner > a.fr-hdr__brand > img.fr-hdr__logo.fr-hdr__logo--light",
+    "x": 20,
+    "y": 24,
+    "w": 110,
+    "h": 30,
+    "text": "fréscopa",
+    "file": "frescopa-logo-light"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.fr-hdr__inner > div.fr-hdr__utils > button.fr-iconbtn",
+    "x": 161,
+    "y": 19,
+    "w": 40,
+    "h": 40,
+    "text": "search"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.fr-hdr__inner > div.fr-hdr__utils > button.fr-iconbtn",
+    "x": 207,
+    "y": 19,
+    "w": 40,
+    "h": 40,
+    "text": "account"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.fr-hdr__utils > div.fr-hdr__cart-wrap > button.fr-iconbtn",
+    "x": 252,
+    "y": 19,
+    "w": 40,
+    "h": 40,
+    "text": "cart, 0 items"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.fr-hdr__inner > div.fr-hdr__utils > button.fr-hdr__toggle",
+    "x": 298,
+    "y": 18,
+    "w": 42,
+    "h": 42,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.fr-hdr__inner > div.fr-hdr__utils > button.fr-hdr__toggle",
+    "x": 298,
+    "y": 18,
+    "w": 42,
+    "h": 42,
+    "label": "menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > section > img",
+    "x": 0,
+    "y": 0,
+    "w": 360,
+    "h": 846,
+    "text": "the fréscopa atelier on a sunlit kitchen counter.",
+    "file": "hero-machine"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div.sc-host-x > p.fr-eyebrow.fr-eyebrow--light",
+    "x": 20,
+    "y": 198,
+    "w": 170,
+    "h": 19,
+    "text": "Meet the Atelier"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > h1",
+    "x": 20,
+    "y": 235,
+    "w": 320,
+    "h": 134,
+    "level": 1,
+    "text": "every morning, perfected."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 20,
+    "y": 392,
+    "w": 320,
+    "h": 147,
+    "text": "A machine that pays attention. It senses every cup, learns what you love, reads "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div.sc-host-x > a.fr-btn.fr-btn--terracotta",
+    "x": 20,
+    "y": 574,
+    "w": 190,
+    "h": 46,
+    "text": "order the atelier →",
+    "href": "/frescopa-atelier/atelier.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div.sc-host-x > a.fr-btn.fr-btn--ghost",
+    "x": 20,
+    "y": 634,
+    "w": 166,
+    "h": 46,
+    "text": "see how it works",
+    "href": "/frescopa-atelier/landing.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > span",
+    "x": 118,
+    "y": 705,
+    "w": 175,
+    "h": 25,
+    "text": "4.8 · loved by 214 owners"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 20,
+    "y": 749,
+    "w": 320,
+    "h": 49,
+    "text": "From $2,199, or $184/mo. Free delivery, expert setup, and a two-year guarantee."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div.sc-host-x > p.fr-eyebrow",
+    "x": 20,
+    "y": 927,
+    "w": 246,
+    "h": 19,
+    "text": "Ritual, meet intelligence"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > h2",
+    "x": 20,
+    "y": 962,
+    "w": 320,
+    "h": 74,
+    "level": 2,
+    "text": "barista craft, with a mind of its own."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > h3",
+    "x": 53,
+    "y": 1117,
+    "w": 254,
+    "h": 28,
+    "level": 3,
+    "text": "it learns you"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 53,
+    "y": 1156,
+    "w": 254,
+    "h": 109,
+    "text": "A cup or two in, it starts to memorise your taste. Soon the first pour of the da"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > h3",
+    "x": 53,
+    "y": 1359,
+    "w": 254,
+    "h": 28,
+    "level": 3,
+    "text": "it reads the room"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 53,
+    "y": 1398,
+    "w": 254,
+    "h": 109,
+    "text": "A slow Sunday and a full calendar call for different cups. The Atelier adjusts t"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > h3",
+    "x": 53,
+    "y": 1601,
+    "w": 254,
+    "h": 28,
+    "level": 3,
+    "text": "nothing wasted"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 53,
+    "y": 1640,
+    "w": 254,
+    "h": 109,
+    "text": "It reorders beans before you run out and sends the grounds back to soil. Care, r"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div.sc-host-x > p.fr-eyebrow",
+    "x": 20,
+    "y": 1935,
+    "w": 224,
+    "h": 19,
+    "text": "How it actually works"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > h2",
+    "x": 20,
+    "y": 1970,
+    "w": 320,
+    "h": 74,
+    "level": 2,
+    "text": "it learns your taste. here's how."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 20,
+    "y": 2061,
+    "w": 320,
+    "h": 144,
+    "text": "Not a preset menu, and not a guess. The Atelier works the way a good barista doe"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > h3",
+    "x": 50,
+    "y": 2347,
+    "w": 260,
+    "h": 25,
+    "level": 3,
+    "text": "it tastes every cup"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 50,
+    "y": 2381,
+    "w": 260,
+    "h": 109,
+    "text": "Sensors read the grind, the flow, the strength and the temperature of every pour"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > h3",
+    "x": 50,
+    "y": 2639,
+    "w": 260,
+    "h": 50,
+    "level": 3,
+    "text": "it builds your flavour dna"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 50,
+    "y": 2698,
+    "w": 260,
+    "h": 109,
+    "text": "Those readings become a profile for each person in the house, refined a little m"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > h3",
+    "x": 50,
+    "y": 2956,
+    "w": 260,
+    "h": 25,
+    "level": 3,
+    "text": "it reads the morning"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 50,
+    "y": 2990,
+    "w": 260,
+    "h": 109,
+    "text": "The time, your calendar, the weather, and who's awake all shape what it suggests"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > h3",
+    "x": 50,
+    "y": 3247,
+    "w": 260,
+    "h": 25,
+    "level": 3,
+    "text": "it acts on its own"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 50,
+    "y": 3282,
+    "w": 260,
+    "h": 109,
+    "text": "It warms up before your alarm, adjusts the pour to match, and reorders beans bef"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "section#how > div > p",
+    "x": 20,
+    "y": 3449,
+    "w": 320,
+    "h": 99,
+    "text": "Your flavour DNA and morning routines stay on your machine and your account. You"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div.sc-host-x > p.fr-eyebrow",
+    "x": 20,
+    "y": 3692,
+    "w": 144,
+    "h": 39,
+    "text": "How it learns you"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > h2",
+    "x": 20,
+    "y": 3747,
+    "w": 144,
+    "h": 184,
+    "level": 2,
+    "text": "your taste, drawn one cup at a time."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 20,
+    "y": 3950,
+    "w": 144,
+    "h": 202,
+    "text": "We call the picture the Atelier builds your flavour DNA. Watch it shift as the d"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div.sc-host-x > a.fr-link",
+    "x": 20,
+    "y": 4183,
+    "w": 144,
+    "h": 57,
+    "text": "see the full machine →",
+    "href": "/frescopa-atelier/atelier.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.fr-dna__frame > div.fr-dna__readout > h4",
+    "x": 216,
+    "y": 3838,
+    "w": 104,
+    "h": 46,
+    "level": 4,
+    "text": "the after-dinner cup"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.fr-dna__frame > div.fr-dna__readout > p",
+    "x": 216,
+    "y": 3891,
+    "w": 104,
+    "h": 167,
+    "text": "Gentle and sweet, half the strength. A quiet close to the evening, not a second "
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.fr-dna > div.fr-dna__controls > button.fr-dna__btn",
+    "x": 225,
+    "y": 4100,
+    "w": 86,
+    "h": 35,
+    "text": "weekday"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.fr-dna > div.fr-dna__controls > button.fr-dna__btn",
+    "x": 211,
+    "y": 4144,
+    "w": 113,
+    "h": 35,
+    "text": "slow sunday"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.fr-dna > div.fr-dna__controls > button.fr-dna__btn.is-active",
+    "x": 211,
+    "y": 4187,
+    "w": 115,
+    "h": 35,
+    "text": "after dinner"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div.sc-host-x > p.fr-eyebrow.fr-eyebrow--light",
+    "x": 75,
+    "y": 4393,
+    "w": 209,
+    "h": 19,
+    "text": "See it in the morning"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "section > div > h2",
+    "x": 20,
+    "y": 4429,
+    "w": 320,
+    "h": 74,
+    "level": 2,
+    "text": "two minutes in a real kitchen."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > img",
+    "x": 20,
+    "y": 4541,
+    "w": 320,
+    "h": 180,
+    "text": "a morning with the atelier.",
+    "file": "hero-machine"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > button",
+    "x": 136,
+    "y": 4587,
+    "w": 88,
+    "h": 88,
+    "text": "play the film"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > span",
+    "x": 276,
+    "y": 4675,
+    "w": 48,
+    "h": 30,
+    "text": "2:14"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "section > div > p",
+    "x": 20,
+    "y": 4740,
+    "w": 320,
+    "h": 49,
+    "text": "A short film is in production. Drop your own reel in here when it's ready."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > section > img",
+    "x": 0,
+    "y": 4861,
+    "w": 360,
+    "h": 648,
+    "text": "espresso pouring into a warm glass.",
+    "file": "espresso-pour"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "section > div > p",
+    "x": 20,
+    "y": 5128,
+    "w": 320,
+    "h": 68,
+    "text": "It simply what I wanted, before I did."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "section > div > p",
+    "x": 20,
+    "y": 5216,
+    "w": 320,
+    "h": 26,
+    "text": "Priya — three weeks with the Atelier"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div.sc-host-x > p.fr-eyebrow",
+    "x": 20,
+    "y": 5590,
+    "w": 173,
+    "h": 19,
+    "text": "What owners say"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > h2",
+    "x": 20,
+    "y": 5625,
+    "w": 286,
+    "h": 74,
+    "level": 2,
+    "text": "the verdict, three months in."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > div",
+    "x": 20,
+    "y": 5731,
+    "w": 161,
+    "h": 48,
+    "text": "4.8"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 20,
+    "y": 5818,
+    "w": 161,
+    "h": 23,
+    "text": "from 214 verified owners"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > figure > blockquote",
+    "x": 50,
+    "y": 5951,
+    "w": 260,
+    "h": 134,
+    "text": "It simply knew what I wanted, before I did. The first machine I've owned that go"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > figure > figcaption",
+    "x": 50,
+    "y": 6105,
+    "w": 260,
+    "h": 23,
+    "text": "Priya M. · London · 3 months in"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > figure > blockquote",
+    "x": 50,
+    "y": 6249,
+    "w": 260,
+    "h": 161,
+    "text": "I was sceptical at the price. Then it started reordering beans before I noticed,"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > figure > figcaption",
+    "x": 50,
+    "y": 6429,
+    "w": 260,
+    "h": 23,
+    "text": "Daniel R. · Bristol · 5 months in"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > figure > blockquote",
+    "x": 50,
+    "y": 6573,
+    "w": 260,
+    "h": 134,
+    "text": "Every person in our house gets their own cup, exactly right, without touching a "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > figure > figcaption",
+    "x": 50,
+    "y": 6726,
+    "w": 260,
+    "h": 23,
+    "text": "Sana K. · Leeds · 2 months in"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div.sc-host-x > p.fr-eyebrow.fr-eyebrow--plain",
+    "x": 121,
+    "y": 6929,
+    "w": 118,
+    "h": 19,
+    "text": "In the details"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "section > div > h2",
+    "x": 20,
+    "y": 6967,
+    "w": 320,
+    "h": 99,
+    "level": 2,
+    "text": "everything considered, nothing fussy."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.fr-chips > div.sc-host-x > li.fr-chip",
+    "x": 20,
+    "y": 7098,
+    "w": 149,
+    "h": 34,
+    "text": "Learns your taste"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.fr-chips > div.sc-host-x > li.fr-chip",
+    "x": 178,
+    "y": 7098,
+    "w": 132,
+    "h": 34,
+    "text": "Reorders itself"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.fr-chips > div.sc-host-x > li.fr-chip",
+    "x": 20,
+    "y": 7142,
+    "w": 151,
+    "h": 34,
+    "text": "Compostable pods"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.fr-chips > div.sc-host-x > li.fr-chip",
+    "x": 20,
+    "y": 7186,
+    "w": 163,
+    "h": 34,
+    "text": "Whisper-quiet grind"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.fr-chips > div.sc-host-x > li.fr-chip",
+    "x": 20,
+    "y": 7230,
+    "w": 167,
+    "h": 34,
+    "text": "Two-year guarantee"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div.sc-host-x > p.fr-eyebrow",
+    "x": 20,
+    "y": 7417,
+    "w": 129,
+    "h": 19,
+    "text": "Ways to buy"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > h2",
+    "x": 20,
+    "y": 7452,
+    "w": 320,
+    "h": 110,
+    "level": 2,
+    "text": "start with the machine, or the whole ritual."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > h3",
+    "x": 53,
+    "y": 7643,
+    "w": 254,
+    "h": 28,
+    "level": 3,
+    "text": "the atelier"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 53,
+    "y": 7681,
+    "w": 254,
+    "h": 82,
+    "text": "The machine, delivered and set up in your kitchen. Everything it needs to start "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > div",
+    "x": 53,
+    "y": 7781,
+    "w": 254,
+    "h": 47,
+    "text": "$2,199"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div.sc-host-x > a.fr-btn.fr-btn--ghost",
+    "x": 53,
+    "y": 7847,
+    "w": 102,
+    "h": 46,
+    "text": "choose",
+    "href": "/frescopa-atelier/atelier.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div.sc-host-x > span.fr-badge.fr-badge--burgundy",
+    "x": 54,
+    "y": 7946,
+    "w": 93,
+    "h": 26,
+    "text": "Most loved"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > h3",
+    "x": 54,
+    "y": 7988,
+    "w": 252,
+    "h": 55,
+    "level": 3,
+    "text": "the atelier + a year of beans"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 54,
+    "y": 8053,
+    "w": 252,
+    "h": 109,
+    "text": "The machine, plus house beans delivered as you need them for a year. It reorders"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > span",
+    "x": 54,
+    "y": 8181,
+    "w": 96,
+    "h": 47,
+    "text": "$2,799"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > span",
+    "x": 160,
+    "y": 8198,
+    "w": 44,
+    "h": 23,
+    "text": "$2,899"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div.sc-host-x > a.fr-btn.fr-btn--terracotta",
+    "x": 54,
+    "y": 8247,
+    "w": 126,
+    "h": 46,
+    "text": "choose →",
+    "href": "/frescopa-atelier/atelier.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > h3",
+    "x": 53,
+    "y": 8388,
+    "w": 254,
+    "h": 55,
+    "level": 3,
+    "text": "the atelier + barista kit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 53,
+    "y": 8453,
+    "w": 254,
+    "h": 109,
+    "text": "Adds the milk jug, tamper, and two ceramic cups — for the mornings you want to d"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > span",
+    "x": 53,
+    "y": 8581,
+    "w": 99,
+    "h": 47,
+    "text": "$2,399"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > span",
+    "x": 161,
+    "y": 8598,
+    "w": 65,
+    "h": 23,
+    "text": "save $110"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div.sc-host-x > a.fr-btn.fr-btn--ghost",
+    "x": 53,
+    "y": 8647,
+    "w": 102,
+    "h": 46,
+    "text": "choose",
+    "href": "/frescopa-atelier/atelier.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "section > div > p",
+    "x": 20,
+    "y": 8877,
+    "w": 320,
+    "h": 76,
+    "text": "Bring the Atelier"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "section > div > p",
+    "x": 20,
+    "y": 8976,
+    "w": 320,
+    "h": 82,
+    "text": "From $2,199, or $184/mo for 12 months. Free delivery, expert setup, and a two-ye"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div.sc-host-x > a.fr-btn.fr-btn--terracotta",
+    "x": 85,
+    "y": 9089,
+    "w": 190,
+    "h": 46,
+    "text": "order the atelier →",
+    "href": "/frescopa-atelier/atelier.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div.sc-host-x > a.fr-btn.fr-btn--ghost",
+    "x": 89,
+    "y": 9149,
+    "w": 182,
+    "h": 46,
+    "text": "compare machines",
+    "href": "/frescopa-atelier/machines.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.fr-ftr__inner > div.fr-ftr__brand > img.fr-ftr__logo",
+    "x": 20,
+    "y": 9331,
+    "w": 140,
+    "h": 38,
+    "text": "fréscopa",
+    "file": "frescopa-logo-light"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.fr-ftr__inner > div.fr-ftr__brand > p.fr-ftr__tag",
+    "x": 20,
+    "y": 9390,
+    "w": 320,
+    "h": 74,
+    "text": "Warm mornings, made effortless. Coffee, tea, and cold-pressed juice, and the mac"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.fr-ftr__brand > form.fr-ftr__signup > label.fr-ftr__signup-label",
+    "x": 20,
+    "y": 9494,
+    "w": 320,
+    "h": 31,
+    "text": "A little warmth in your inbox."
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "form.fr-ftr__signup > div.fr-ftr__signup-row > button.fr-btn.fr-btn--cream",
+    "x": 240,
+    "y": 9538,
+    "w": 100,
+    "h": 58,
+    "text": "sign up"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > h3",
+    "x": 20,
+    "y": 9636,
+    "w": 148,
+    "h": 13,
+    "level": 3,
+    "text": "shop"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > a",
+    "x": 20,
+    "y": 9665,
+    "w": 148,
+    "h": 36,
+    "text": "coffee",
+    "href": "/frescopa-atelier/landing.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > a",
+    "x": 20,
+    "y": 9701,
+    "w": 148,
+    "h": 36,
+    "text": "tea",
+    "href": "/frescopa-atelier/landing.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > a",
+    "x": 20,
+    "y": 9738,
+    "w": 148,
+    "h": 36,
+    "text": "cold-pressed juice",
+    "href": "/frescopa-atelier/landing.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > a",
+    "x": 20,
+    "y": 9774,
+    "w": 148,
+    "h": 36,
+    "text": "machines",
+    "href": "/frescopa-atelier/landing.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > a",
+    "x": 20,
+    "y": 9810,
+    "w": 148,
+    "h": 36,
+    "text": "accessories",
+    "href": "/frescopa-atelier/landing.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > h3",
+    "x": 192,
+    "y": 9636,
+    "w": 148,
+    "h": 13,
+    "level": 3,
+    "text": "company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > a",
+    "x": 192,
+    "y": 9665,
+    "w": 148,
+    "h": 36,
+    "text": "our story",
+    "href": "/frescopa-atelier/landing.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > a",
+    "x": 192,
+    "y": 9701,
+    "w": 148,
+    "h": 36,
+    "text": "sustainability",
+    "href": "/frescopa-atelier/landing.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > a",
+    "x": 192,
+    "y": 9738,
+    "w": 148,
+    "h": 36,
+    "text": "fréscopa café",
+    "href": "/frescopa-atelier/landing.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > a",
+    "x": 192,
+    "y": 9774,
+    "w": 148,
+    "h": 36,
+    "text": "careers",
+    "href": "/frescopa-atelier/landing.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > h3",
+    "x": 20,
+    "y": 9870,
+    "w": 148,
+    "h": 13,
+    "level": 3,
+    "text": "support"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > a",
+    "x": 20,
+    "y": 9899,
+    "w": 148,
+    "h": 36,
+    "text": "contact us",
+    "href": "/frescopa-atelier/landing.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > a",
+    "x": 20,
+    "y": 9935,
+    "w": 148,
+    "h": 36,
+    "text": "delivery & returns",
+    "href": "/frescopa-atelier/landing.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > a",
+    "x": 20,
+    "y": 9971,
+    "w": 148,
+    "h": 36,
+    "text": "register your atelier",
+    "href": "/frescopa-atelier/landing.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > a",
+    "x": 20,
+    "y": 10008,
+    "w": 148,
+    "h": 36,
+    "text": "help centre",
+    "href": "/frescopa-atelier/landing.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.fr-ftr__legal > div.fr-ftr__social > a",
+    "x": 20,
+    "y": 10117,
+    "w": 38,
+    "h": 38,
+    "text": "instagram",
+    "href": "/frescopa-atelier/landing.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.fr-ftr__legal > div.fr-ftr__social > a",
+    "x": 69,
+    "y": 10117,
+    "w": 38,
+    "h": 38,
+    "text": "pinterest",
+    "href": "/frescopa-atelier/landing.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.fr-ftr__legal > div.fr-ftr__social > a",
+    "x": 118,
+    "y": 10117,
+    "w": 38,
+    "h": 38,
+    "text": "youtube",
+    "href": "/frescopa-atelier/landing.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "footer.fr-ftr > div.fr-ftr__legal > p.fr-ftr__meta",
+    "x": 20,
+    "y": 10171,
+    "w": 320,
+    "h": 41,
+    "text": "© 2026 Fréscopa · Privacy · Terms · A fictional brand, created for demonstration"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 5,
+    "textNodes": 117,
+    "controls": 39,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--bc0af512--aemcoder.aem.live/frescopa-atelier/landing",
+  "at": "2026-12-10T03:41:55.900Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 10244,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header.block > div.header-inner > a.header-brand",
+    "x": 20,
+    "y": 24,
+    "w": 110,
+    "h": 30,
+    "text": "fréscopa",
+    "href": "/frescopa-atelier/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.header-brand > span.icon.icon-frescopa-logo-light > img",
+    "x": 20,
+    "y": 24,
+    "w": 110,
+    "h": 30,
+    "text": "fréscopa",
+    "file": "frescopa-logo-light"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header-inner > div.header-utils > button.iconbtn",
+    "x": 161,
+    "y": 19,
+    "w": 40,
+    "h": 40,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header-inner > div.header-utils > button.iconbtn",
+    "x": 207,
+    "y": 19,
+    "w": 40,
+    "h": 40,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header-inner > div.header-utils > button.iconbtn",
+    "x": 252,
+    "y": 19,
+    "w": 40,
+    "h": 40,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header-inner > div.header-utils > button.nav-toggle",
+    "x": 298,
+    "y": 18,
+    "w": 42,
+    "h": 42,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header-inner > div.header-utils > button.nav-toggle",
+    "x": 298,
+    "y": 18,
+    "w": 42,
+    "h": 42,
+    "label": "menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.photo-hero-media > picture > img",
+    "x": 0,
+    "y": 0,
+    "w": 360,
+    "h": 846,
+    "text": "the fréscopa atelier on a sunlit kitchen counter.",
+    "file": "media_1a775c161149ea61e50ce787b6c0adb646"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.photo-hero-inner > div.photo-hero-eyebrow > p",
+    "x": 20,
+    "y": 198,
+    "w": 170,
+    "h": 19,
+    "text": "Meet the Atelier"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.photo-hero-inner > div.photo-hero-title > h1#every-morningperfected",
+    "x": 20,
+    "y": 235,
+    "w": 320,
+    "h": 134,
+    "level": 1,
+    "text": "every morning, perfected."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.photo-hero-inner > div.photo-hero-lead > p",
+    "x": 20,
+    "y": 392,
+    "w": 320,
+    "h": 147,
+    "text": "A machine that pays attention. It senses every cup, learns what you love, reads "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.photo-hero-actions > p.button-wrapper > a.button.primary",
+    "x": 20,
+    "y": 574,
+    "w": 190,
+    "h": 46,
+    "text": "order the atelier →",
+    "href": "/frescopa-atelier/atelier.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.photo-hero-actions > p.button-wrapper > a.button.secondary",
+    "x": 20,
+    "y": 634,
+    "w": 166,
+    "h": 46,
+    "text": "see how it works",
+    "href": "/frescopa-atelier/landing"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.photo-hero-inner > div.photo-hero-rating > p",
+    "x": 118,
+    "y": 705,
+    "w": 175,
+    "h": 25,
+    "text": "4.8 · loved by 214 owners"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.photo-hero-inner > div.photo-hero-note > p",
+    "x": 20,
+    "y": 749,
+    "w": 320,
+    "h": 49,
+    "text": "From $2,199, or $184/mo. Free delivery, expert setup, and a two-year guarantee."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-copy > div.tile-grid-eyebrow > p",
+    "x": 20,
+    "y": 927,
+    "w": 246,
+    "h": 19,
+    "text": "Ritual, meet intelligence"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-copy > div.tile-grid-title > h2#barista-craft-with-a-mind-of-its-own",
+    "x": 20,
+    "y": 962,
+    "w": 320,
+    "h": 74,
+    "level": 2,
+    "text": "barista craft, with a mind of its own."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-item > div.tile-grid-name > h3#it-learns-you",
+    "x": 53,
+    "y": 1117,
+    "w": 254,
+    "h": 28,
+    "level": 3,
+    "text": "it learns you"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-item > div.tile-grid-text > p",
+    "x": 53,
+    "y": 1156,
+    "w": 254,
+    "h": 109,
+    "text": "A cup or two in, it starts to memorise your taste. Soon the first pour of the da"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-item > div.tile-grid-name > h3#it-reads-the-room",
+    "x": 53,
+    "y": 1359,
+    "w": 254,
+    "h": 28,
+    "level": 3,
+    "text": "it reads the room"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-item > div.tile-grid-text > p",
+    "x": 53,
+    "y": 1398,
+    "w": 254,
+    "h": 109,
+    "text": "A slow Sunday and a full calendar call for different cups. The Atelier adjusts t"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-item > div.tile-grid-name > h3#nothing-wasted",
+    "x": 53,
+    "y": 1601,
+    "w": 254,
+    "h": 28,
+    "level": 3,
+    "text": "nothing wasted"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-item > div.tile-grid-text > p",
+    "x": 53,
+    "y": 1640,
+    "w": 254,
+    "h": 109,
+    "text": "It reorders beans before you run out and sends the grounds back to soil. Care, r"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-copy > div.tile-grid-eyebrow > p",
+    "x": 20,
+    "y": 1935,
+    "w": 224,
+    "h": 19,
+    "text": "How it actually works"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-copy > div.tile-grid-title > h2#it-learns-your-taste-heres-how",
+    "x": 20,
+    "y": 1970,
+    "w": 320,
+    "h": 74,
+    "level": 2,
+    "text": "it learns your taste. here's how."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-copy > div.tile-grid-lede > p",
+    "x": 20,
+    "y": 2061,
+    "w": 320,
+    "h": 144,
+    "text": "Not a preset menu, and not a guess. The Atelier works the way a good barista doe"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-item > div.tile-grid-name > h3#it-tastes-every-cup",
+    "x": 50,
+    "y": 2347,
+    "w": 260,
+    "h": 25,
+    "level": 3,
+    "text": "it tastes every cup"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-item > div.tile-grid-text > p",
+    "x": 50,
+    "y": 2381,
+    "w": 260,
+    "h": 109,
+    "text": "Sensors read the grind, the flow, the strength and the temperature of every pour"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-item > div.tile-grid-name > h3#it-builds-your-flavour-dna",
+    "x": 50,
+    "y": 2639,
+    "w": 260,
+    "h": 50,
+    "level": 3,
+    "text": "it builds your flavour dna"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-item > div.tile-grid-text > p",
+    "x": 50,
+    "y": 2698,
+    "w": 260,
+    "h": 109,
+    "text": "Those readings become a profile for each person in the house, refined a little m"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-item > div.tile-grid-name > h3#it-reads-the-morning",
+    "x": 50,
+    "y": 2956,
+    "w": 260,
+    "h": 25,
+    "level": 3,
+    "text": "it reads the morning"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-item > div.tile-grid-text > p",
+    "x": 50,
+    "y": 2990,
+    "w": 260,
+    "h": 109,
+    "text": "The time, your calendar, the weather, and who's awake all shape what it suggests"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-item > div.tile-grid-name > h3#it-acts-on-its-own",
+    "x": 50,
+    "y": 3247,
+    "w": 260,
+    "h": 25,
+    "level": 3,
+    "text": "it acts on its own"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-item > div.tile-grid-text > p",
+    "x": 50,
+    "y": 3282,
+    "w": 260,
+    "h": 109,
+    "text": "It warms up before your alarm, adjusts the pour to match, and reorders beans bef"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid.steps > div.tile-grid-note > p",
+    "x": 20,
+    "y": 3449,
+    "w": 320,
+    "h": 99,
+    "text": "Your flavour DNA and morning routines stay on your machine and your account. You"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flavour-dna-copy.reveal > div.flavour-dna-eyebrow > p",
+    "x": 20,
+    "y": 3692,
+    "w": 144,
+    "h": 39,
+    "text": "How it learns you"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flavour-dna-copy.reveal > div.flavour-dna-heading > h2#your-taste-drawn-one-cup-at-a-time",
+    "x": 20,
+    "y": 3747,
+    "w": 144,
+    "h": 184,
+    "level": 2,
+    "text": "your taste, drawn one cup at a time."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flavour-dna-copy.reveal > div.flavour-dna-lede > p",
+    "x": 20,
+    "y": 3950,
+    "w": 144,
+    "h": 202,
+    "text": "We call the picture the Atelier builds your flavour DNA. Watch it shift as the d"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flavour-dna-link > p > a",
+    "x": 20,
+    "y": 4183,
+    "w": 144,
+    "h": 57,
+    "text": "see the full machine →",
+    "href": "/frescopa-atelier/atelier.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.dna-labels > ul > li",
+    "x": 261,
+    "y": 3739,
+    "w": 14,
+    "h": 3,
+    "text": "Strength"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.dna-labels > ul > li",
+    "x": 303,
+    "y": 3759,
+    "w": 7,
+    "h": 3,
+    "text": "Body"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.dna-labels > ul > li",
+    "x": 303,
+    "y": 3800,
+    "w": 16,
+    "h": 3,
+    "text": "Sweetness"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.dna-labels > ul > li",
+    "x": 259,
+    "y": 3820,
+    "w": 19,
+    "h": 3,
+    "text": "Smoothness"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.dna-labels > ul > li",
+    "x": 221,
+    "y": 3800,
+    "w": 12,
+    "h": 3,
+    "text": "Warmth"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.dna-labels > ul > li",
+    "x": 223,
+    "y": 3759,
+    "w": 10,
+    "h": 3,
+    "text": "Crema"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.dna-readout > div.dna-readout-item > h3#the-after-dinner-cup",
+    "x": 216,
+    "y": 3838,
+    "w": 104,
+    "h": 46,
+    "level": 3,
+    "text": "the after-dinner cup"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.dna-readout > div.dna-readout-item > p",
+    "x": 216,
+    "y": 3891,
+    "w": 104,
+    "h": 167,
+    "text": "Gentle and sweet, half the strength. A quiet close to the evening, not a second "
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.dna > div.dna-controls > div.dna-btn",
+    "x": 225,
+    "y": 4100,
+    "w": 86,
+    "h": 35,
+    "text": "weekday"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.dna > div.dna-controls > div.dna-btn",
+    "x": 211,
+    "y": 4144,
+    "w": 113,
+    "h": 35,
+    "text": "slow sunday"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.dna > div.dna-controls > div.dna-btn.is-active",
+    "x": 211,
+    "y": 4187,
+    "w": 115,
+    "h": 35,
+    "text": "after dinner"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.film-band-inner > div.film-band-eyebrow > p",
+    "x": 75,
+    "y": 4393,
+    "w": 209,
+    "h": 19,
+    "text": "See it in the morning"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.film-band-inner > div.film-band-title > h2#two-minutes-in-a-real-kitchen",
+    "x": 20,
+    "y": 4429,
+    "w": 320,
+    "h": 74,
+    "level": 2,
+    "text": "two minutes in a real kitchen."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 20,
+    "y": 4541,
+    "w": 320,
+    "h": 180,
+    "text": "a morning with the atelier.",
+    "file": "media_1a775c161149ea61e50ce787b6c0adb646"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.film-band-inner > div.film-band-frame > button.film-band-play",
+    "x": 136,
+    "y": 4587,
+    "w": 88,
+    "h": 88,
+    "text": "play the film"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.film-band-frame > div.film-band-time > p",
+    "x": 287,
+    "y": 4680,
+    "w": 26,
+    "h": 19,
+    "text": "2:14"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.film-band-inner > div.film-band-note > p",
+    "x": 20,
+    "y": 4740,
+    "w": 320,
+    "h": 49,
+    "text": "A short film is in production. Drop your own reel in here when it's ready."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.photo-hero-media > picture > img",
+    "x": 0,
+    "y": 4861,
+    "w": 360,
+    "h": 648,
+    "text": "espresso pouring into a warm glass.",
+    "file": "media_132718180b6190179a138b13595a42c32f"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.photo-hero-inner > div.photo-hero-pull > p",
+    "x": 20,
+    "y": 5128,
+    "w": 320,
+    "h": 68,
+    "text": "It simply what I wanted, before I did."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.photo-hero-inner > div.photo-hero-lead > p",
+    "x": 20,
+    "y": 5216,
+    "w": 320,
+    "h": 26,
+    "text": "Priya — three weeks with the Atelier"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-copy > div.tile-grid-eyebrow > p",
+    "x": 20,
+    "y": 5590,
+    "w": 173,
+    "h": 19,
+    "text": "What owners say"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-copy > div.tile-grid-title > h2#the-verdict-three-months-in",
+    "x": 20,
+    "y": 5625,
+    "w": 286,
+    "h": 74,
+    "level": 2,
+    "text": "the verdict, three months in."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-aside > div.tile-grid-score > p",
+    "x": 20,
+    "y": 5731,
+    "w": 161,
+    "h": 48,
+    "text": "4.8"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-aside > div.tile-grid-aside-note > p",
+    "x": 20,
+    "y": 5818,
+    "w": 161,
+    "h": 23,
+    "text": "from 214 verified owners"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-quote > blockquote > p",
+    "x": 50,
+    "y": 5951,
+    "w": 260,
+    "h": 134,
+    "text": "It simply knew what I wanted, before I did. The first machine I've owned that go"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-item > div.tile-grid-cite > p",
+    "x": 50,
+    "y": 6105,
+    "w": 260,
+    "h": 23,
+    "text": "Priya M. · London · 3 months in"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-quote > blockquote > p",
+    "x": 50,
+    "y": 6249,
+    "w": 260,
+    "h": 161,
+    "text": "I was sceptical at the price. Then it started reordering beans before I noticed,"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-item > div.tile-grid-cite > p",
+    "x": 50,
+    "y": 6429,
+    "w": 260,
+    "h": 23,
+    "text": "Daniel R. · Bristol · 5 months in"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-quote > blockquote > p",
+    "x": 50,
+    "y": 6573,
+    "w": 260,
+    "h": 134,
+    "text": "Every person in our house gets their own cup, exactly right, without touching a "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-item > div.tile-grid-cite > p",
+    "x": 50,
+    "y": 6726,
+    "w": 260,
+    "h": 23,
+    "text": "Sana K. · Leeds · 2 months in"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.chip-band-inner > div.chip-band-eyebrow > p",
+    "x": 121,
+    "y": 6929,
+    "w": 118,
+    "h": 19,
+    "text": "In the details"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.chip-band-inner > div.chip-band-title > h2#everything-considered-nothing-fussy",
+    "x": 20,
+    "y": 6967,
+    "w": 320,
+    "h": 99,
+    "level": 2,
+    "text": "everything considered, nothing fussy."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.chip-band-chips > ul > li",
+    "x": 20,
+    "y": 7098,
+    "w": 149,
+    "h": 34,
+    "text": "Learns your taste"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.chip-band-chips > ul > li",
+    "x": 178,
+    "y": 7098,
+    "w": 132,
+    "h": 34,
+    "text": "Reorders itself"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.chip-band-chips > ul > li",
+    "x": 20,
+    "y": 7142,
+    "w": 151,
+    "h": 34,
+    "text": "Compostable pods"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.chip-band-chips > ul > li",
+    "x": 20,
+    "y": 7186,
+    "w": 163,
+    "h": 34,
+    "text": "Whisper-quiet grind"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.chip-band-chips > ul > li",
+    "x": 20,
+    "y": 7230,
+    "w": 167,
+    "h": 34,
+    "text": "Two-year guarantee"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-copy > div.tile-grid-eyebrow > p",
+    "x": 20,
+    "y": 7417,
+    "w": 129,
+    "h": 19,
+    "text": "Ways to buy"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-copy > div.tile-grid-title > h2#start-with-the-machine-or-the-whole-ritual",
+    "x": 20,
+    "y": 7452,
+    "w": 320,
+    "h": 110,
+    "level": 2,
+    "text": "start with the machine, or the whole ritual."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-item > div.tile-grid-name > h3#the-atelier",
+    "x": 53,
+    "y": 7643,
+    "w": 254,
+    "h": 28,
+    "level": 3,
+    "text": "the atelier"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-item > div.tile-grid-text > p",
+    "x": 53,
+    "y": 7681,
+    "w": 254,
+    "h": 82,
+    "text": "The machine, delivered and set up in your kitchen. Everything it needs to start "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-price > div.tile-grid-amount > p",
+    "x": 53,
+    "y": 7781,
+    "w": 254,
+    "h": 47,
+    "text": "$2,199"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-action > p.button-wrapper > a.button.secondary",
+    "x": 53,
+    "y": 7847,
+    "w": 102,
+    "h": 46,
+    "text": "choose",
+    "href": "/frescopa-atelier/atelier.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-item.is-featured > div.tile-grid-kicker > p",
+    "x": 54,
+    "y": 7946,
+    "w": 93,
+    "h": 26,
+    "text": "Most loved"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-item.is-featured > div.tile-grid-name > h3#the-atelier--a-year-of-beans",
+    "x": 54,
+    "y": 7988,
+    "w": 252,
+    "h": 55,
+    "level": 3,
+    "text": "the atelier + a year of beans"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-item.is-featured > div.tile-grid-text > p",
+    "x": 54,
+    "y": 8053,
+    "w": 252,
+    "h": 109,
+    "text": "The machine, plus house beans delivered as you need them for a year. It reorders"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-price > div.tile-grid-amount > p",
+    "x": 54,
+    "y": 8181,
+    "w": 96,
+    "h": 47,
+    "text": "$2,799"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-was > p > del",
+    "x": 160,
+    "y": 8198,
+    "w": 44,
+    "h": 23,
+    "text": "$2,899"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-action > p.button-wrapper > a.button.primary",
+    "x": 54,
+    "y": 8247,
+    "w": 126,
+    "h": 46,
+    "text": "choose →",
+    "href": "/frescopa-atelier/atelier.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-item > div.tile-grid-name > h3#the-atelier--barista-kit",
+    "x": 53,
+    "y": 8388,
+    "w": 254,
+    "h": 55,
+    "level": 3,
+    "text": "the atelier + barista kit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-item > div.tile-grid-text > p",
+    "x": 53,
+    "y": 8453,
+    "w": 254,
+    "h": 109,
+    "text": "Adds the milk jug, tamper, and two ceramic cups — for the mornings you want to d"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-price > div.tile-grid-amount > p",
+    "x": 53,
+    "y": 8581,
+    "w": 99,
+    "h": 47,
+    "text": "$2,399"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-price > div.tile-grid-was > p",
+    "x": 161,
+    "y": 8598,
+    "w": 65,
+    "h": 23,
+    "text": "save $110"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tile-grid-action > p.button-wrapper > a.button.secondary",
+    "x": 53,
+    "y": 8647,
+    "w": 102,
+    "h": 46,
+    "text": "choose",
+    "href": "/frescopa-atelier/atelier.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.closing-cta-band-inner > div.closing-cta-band-promise.reveal > p",
+    "x": 20,
+    "y": 8877,
+    "w": 320,
+    "h": 76,
+    "text": "Bring the Atelier"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.closing-cta-band-inner > div.closing-cta-band-sub.reveal > p",
+    "x": 20,
+    "y": 8976,
+    "w": 320,
+    "h": 82,
+    "text": "From $2,199, or $184/mo for 12 months. Free delivery, expert setup, and a two-ye"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.closing-cta-band-actions.reveal > p.button-wrapper > a.button.primary",
+    "x": 85,
+    "y": 9089,
+    "w": 190,
+    "h": 46,
+    "text": "order the atelier →",
+    "href": "/frescopa-atelier/atelier.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.closing-cta-band-actions.reveal > p.button-wrapper > a.button.secondary",
+    "x": 89,
+    "y": 9149,
+    "w": 182,
+    "h": 46,
+    "text": "compare machines",
+    "href": "/frescopa-atelier/machines"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p.footer-logo > span.icon.icon-frescopa-logo-light > img",
+    "x": 20,
+    "y": 9331,
+    "w": 140,
+    "h": 38,
+    "text": "fréscopa",
+    "file": "frescopa-logo-light"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-inner > div.footer-brand > p.footer-tag",
+    "x": 20,
+    "y": 9390,
+    "w": 320,
+    "h": 74,
+    "text": "Warm mornings, made effortless. Coffee, tea, and cold-pressed juice, and the mac"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-brand > form.signup > label.signup-label",
+    "x": 20,
+    "y": 9494,
+    "w": 320,
+    "h": 31,
+    "text": "A little warmth in your inbox."
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "form.signup > div.signup-row > button.btn.btn-cream",
+    "x": 240,
+    "y": 9538,
+    "w": 100,
+    "h": 58,
+    "text": "sign up"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.footer-cols > div.footer-col > h3#shop",
+    "x": 20,
+    "y": 9636,
+    "w": 148,
+    "h": 13,
+    "level": 3,
+    "text": "shop"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 20,
+    "y": 9665,
+    "w": 148,
+    "h": 36,
+    "text": "coffee",
+    "href": "/frescopa-atelier/landing"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 20,
+    "y": 9701,
+    "w": 148,
+    "h": 36,
+    "text": "tea",
+    "href": "/frescopa-atelier/landing"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 20,
+    "y": 9738,
+    "w": 148,
+    "h": 36,
+    "text": "cold-pressed juice",
+    "href": "/frescopa-atelier/landing"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 20,
+    "y": 9774,
+    "w": 148,
+    "h": 36,
+    "text": "machines",
+    "href": "/frescopa-atelier/landing"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 20,
+    "y": 9810,
+    "w": 148,
+    "h": 36,
+    "text": "accessories",
+    "href": "/frescopa-atelier/landing"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.footer-cols > div.footer-col > h3#company",
+    "x": 192,
+    "y": 9636,
+    "w": 148,
+    "h": 13,
+    "level": 3,
+    "text": "company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 192,
+    "y": 9665,
+    "w": 148,
+    "h": 36,
+    "text": "our story",
+    "href": "/frescopa-atelier/landing"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 192,
+    "y": 9701,
+    "w": 148,
+    "h": 36,
+    "text": "sustainability",
+    "href": "/frescopa-atelier/landing"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 192,
+    "y": 9738,
+    "w": 148,
+    "h": 36,
+    "text": "fréscopa café",
+    "href": "/frescopa-atelier/landing"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 192,
+    "y": 9774,
+    "w": 148,
+    "h": 36,
+    "text": "careers",
+    "href": "/frescopa-atelier/landing"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.footer-cols > div.footer-col > h3#support",
+    "x": 20,
+    "y": 9870,
+    "w": 148,
+    "h": 13,
+    "level": 3,
+    "text": "support"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 20,
+    "y": 9899,
+    "w": 148,
+    "h": 36,
+    "text": "contact us",
+    "href": "/frescopa-atelier/landing"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 20,
+    "y": 9935,
+    "w": 148,
+    "h": 36,
+    "text": "delivery & returns",
+    "href": "/frescopa-atelier/landing"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 20,
+    "y": 9971,
+    "w": 148,
+    "h": 36,
+    "text": "register your atelier",
+    "href": "/frescopa-atelier/landing"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 20,
+    "y": 10008,
+    "w": 148,
+    "h": 36,
+    "text": "help centre",
+    "href": "/frescopa-atelier/landing"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-social > li > a",
+    "x": 20,
+    "y": 10117,
+    "w": 38,
+    "h": 38,
+    "text": "",
+    "href": "/frescopa-atelier/landing"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-social > li > a",
+    "x": 69,
+    "y": 10117,
+    "w": 38,
+    "h": 38,
+    "text": "",
+    "href": "/frescopa-atelier/landing"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-social > li > a",
+    "x": 118,
+    "y": 10117,
+    "w": 38,
+    "h": 38,
+    "text": "",
+    "href": "/frescopa-atelier/landing"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer.block > div.footer-legal > p.footer-meta",
+    "x": 20,
+    "y": 10171,
+    "w": 320,
+    "h": 41,
+    "text": "© Fréscopa · Privacy · Terms · A fictional brand, created for demonstration."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 5,
+    "textNodes": 125,
+    "controls": 39,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "every morning, perfected.",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 4,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "barista craft, with a mind of its own.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "it learns you",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "it reads the room",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "nothing wasted",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "it learns your taste. here's how.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "it tastes every cup",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "it builds your flavour dna",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "it reads the morning",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "it acts on its own",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "your taste, drawn one cup at a time.",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 3,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 3,
+    "buttonHidden": 0,
+    "text": 8,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "COUNT TEXT"
+   ]
+  },
+  {
+   "index": 12,
+   "heading": "two minutes in a real kitchen.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 5,
+    "image": 2
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 13,
+   "heading": "the verdict, three months in.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 9,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 9,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 14,
+   "heading": "everything considered, nothing fussy.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 6,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 6,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 15,
+   "heading": "start with the machine, or the whole ritual.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 16,
+   "heading": "the atelier",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 17,
+   "heading": "the atelier + a year of beans",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 18,
+   "heading": "the atelier + barista kit",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 5,
+    "image": 0
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"the after-dinner cup\" (y 3838) has no origin heading",
+   "text": "the after-dinner cup"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"your taste, drawn one cup at a time.\": 3 origin → 8 served visible",
+   "band": 11,
+   "origin": 3,
+   "eds": 8,
+   "hidden": 0
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 1,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 1,
+  "findings": 2,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 48,
+    "y": 199,
+    "w": 142,
+    "h": 16
+   },
+   {
+    "x": 20,
+    "y": 229,
+    "w": 126,
+    "h": 56
+   },
+   {
+    "x": 20,
+    "y": 274,
+    "w": 193,
+    "h": 56
+   },
+   {
+    "x": 20,
+    "y": 318,
+    "w": 227,
+    "h": 56
+   },
+   {
+    "x": 20,
+    "y": 394,
+    "w": 274,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 423,
+    "w": 291,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 452,
+    "w": 247,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 482,
+    "w": 319,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 511,
+    "w": 171,
+    "h": 25
+   },
+   {
+    "x": 45,
+    "y": 586,
+    "w": 116,
+    "h": 20
+   },
+   {
+    "x": 170,
+    "y": 586,
+    "w": 15,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 646,
+    "w": 116,
+    "h": 20
+   },
+   {
+    "x": 118,
+    "y": 707,
+    "w": 175,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 751,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 775,
+    "w": 272,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 928,
+    "w": 218,
+    "h": 16
+   },
+   {
+    "x": 20,
+    "y": 960,
+    "w": 277,
+    "h": 39
+   },
+   {
+    "x": 20,
+    "y": 997,
+    "w": 264,
+    "h": 39
+   },
+   {
+    "x": 53,
+    "y": 1116,
+    "w": 141,
+    "h": 29
+   },
+   {
+    "x": 53,
+    "y": 1158,
+    "w": 201,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 1185,
+    "w": 232,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 1212,
+    "w": 204,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 1239,
+    "w": 197,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 1358,
+    "w": 193,
+    "h": 29
+   },
+   {
+    "x": 53,
+    "y": 1400,
+    "w": 186,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 1427,
+    "w": 237,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 1454,
+    "w": 240,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 1481,
+    "w": 91,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 1600,
+    "w": 177,
+    "h": 29
+   },
+   {
+    "x": 53,
+    "y": 1642,
+    "w": 246,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 1669,
+    "w": 243,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 1697,
+    "w": 229,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 1724,
+    "w": 64,
+    "h": 22
+   },
+   {
+    "x": 48,
+    "y": 1936,
+    "w": 196,
+    "h": 16
+   },
+   {
+    "x": 20,
+    "y": 1968,
+    "w": 207,
+    "h": 39
+   },
+   {
+    "x": 20,
+    "y": 2005,
+    "w": 269,
+    "h": 39
+   },
+   {
+    "x": 20,
+    "y": 2063,
+    "w": 287,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 2092,
+    "w": 268,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 2121,
+    "w": 262,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 2150,
+    "w": 284,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 2179,
+    "w": 237,
+    "h": 23
+   },
+   {
+    "x": 69,
+    "y": 2294,
+    "w": 8,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 2345,
+    "w": 188,
+    "h": 27
+   },
+   {
+    "x": 50,
+    "y": 2383,
+    "w": 244,
+    "h": 22
+   },
+   {
+    "x": 50,
+    "y": 2410,
+    "w": 252,
+    "h": 22
+   },
+   {
+    "x": 50,
+    "y": 2438,
+    "w": 248,
+    "h": 22
+   },
+   {
+    "x": 50,
+    "y": 2465,
+    "w": 172,
+    "h": 22
+   },
+   {
+    "x": 67,
+    "y": 2586,
+    "w": 12,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 2637,
+    "w": 134,
+    "h": 27
+   },
+   {
+    "x": 50,
+    "y": 2662,
+    "w": 123,
+    "h": 27
+   },
+   {
+    "x": 50,
+    "y": 2700,
+    "w": 247,
+    "h": 22
+   },
+   {
+    "x": 50,
+    "y": 2727,
+    "w": 221,
+    "h": 22
+   },
+   {
+    "x": 50,
+    "y": 2754,
+    "w": 232,
+    "h": 22
+   },
+   {
+    "x": 50,
+    "y": 2782,
+    "w": 103,
+    "h": 22
+   },
+   {
+    "x": 67,
+    "y": 2902,
+    "w": 12,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 2954,
+    "w": 204,
+    "h": 27
+   },
+   {
+    "x": 50,
+    "y": 2992,
+    "w": 213,
+    "h": 22
+   },
+   {
+    "x": 50,
+    "y": 3019,
+    "w": 221,
+    "h": 22
+   },
+   {
+    "x": 50,
+    "y": 3046,
+    "w": 248,
+    "h": 22
+   },
+   {
+    "x": 50,
+    "y": 3074,
+    "w": 197,
+    "h": 22
+   },
+   {
+    "x": 67,
+    "y": 3194,
+    "w": 12,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 3245,
+    "w": 171,
+    "h": 27
+   },
+   {
+    "x": 50,
+    "y": 3284,
+    "w": 235,
+    "h": 22
+   },
+   {
+    "x": 50,
+    "y": 3311,
+    "w": 232,
+    "h": 22
+   },
+   {
+    "x": 50,
+    "y": 3338,
+    "w": 232,
+    "h": 22
+   },
+   {
+    "x": 50,
+    "y": 3365,
+    "w": 185,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 3451,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3476,
+    "w": 275,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3500,
+    "w": 319,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3525,
+    "w": 105,
+    "h": 20
+   },
+   {
+    "x": 43,
+    "y": 3693,
+    "w": 56,
+    "h": 16
+   },
+   {
+    "x": 43,
+    "y": 3712,
+    "w": 94,
+    "h": 16
+   },
+   {
+    "x": 20,
+    "y": 3745,
+    "w": 71,
+    "h": 39
+   },
+   {
+    "x": 20,
+    "y": 3781,
+    "w": 87,
+    "h": 39
+   },
+   {
+    "x": 20,
+    "y": 3818,
+    "w": 100,
+    "h": 39
+   },
+   {
+    "x": 20,
+    "y": 3855,
+    "w": 121,
+    "h": 39
+   },
+   {
+    "x": 20,
+    "y": 3892,
+    "w": 139,
+    "h": 39
+   },
+   {
+    "x": 20,
+    "y": 3952,
+    "w": 90,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 3981,
+    "w": 144,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 4009,
+    "w": 90,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 4038,
+    "w": 101,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 4067,
+    "w": 128,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 4096,
+    "w": 140,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 4125,
+    "w": 126,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 4185,
+    "w": 86,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 4213,
+    "w": 65,
+    "h": 22
+   },
+   {
+    "x": 147,
+    "y": 4199,
+    "w": 17,
+    "h": 22
+   },
+   {
+    "x": 220,
+    "y": 3837,
+    "w": 96,
+    "h": 25
+   },
+   {
+    "x": 217,
+    "y": 3860,
+    "w": 103,
+    "h": 25
+   },
+   {
+    "x": 232,
+    "y": 3893,
+    "w": 72,
+    "h": 19
+   },
+   {
+    "x": 220,
+    "y": 3917,
+    "w": 96,
+    "h": 19
+   },
+   {
+    "x": 232,
+    "y": 3940,
+    "w": 71,
+    "h": 19
+   },
+   {
+    "x": 224,
+    "y": 3964,
+    "w": 89,
+    "h": 19
+   },
+   {
+    "x": 229,
+    "y": 3988,
+    "w": 79,
+    "h": 19
+   },
+   {
+    "x": 226,
+    "y": 4012,
+    "w": 85,
+    "h": 19
+   },
+   {
+    "x": 251,
+    "y": 4036,
+    "w": 35,
+    "h": 19
+   },
+   {
+    "x": 239,
+    "y": 4109,
+    "w": 59,
+    "h": 16
+   },
+   {
+    "x": 225,
+    "y": 4153,
+    "w": 87,
+    "h": 16
+   },
+   {
+    "x": 224,
+    "y": 4196,
+    "w": 88,
+    "h": 16
+   },
+   {
+    "x": 103,
+    "y": 4394,
+    "w": 182,
+    "h": 16
+   },
+   {
+    "x": 65,
+    "y": 4427,
+    "w": 231,
+    "h": 39
+   },
+   {
+    "x": 72,
+    "y": 4463,
+    "w": 217,
+    "h": 39
+   },
+   {
+    "x": 287,
+    "y": 4681,
+    "w": 26,
+    "h": 15
+   },
+   {
+    "x": 33,
+    "y": 4742,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 87,
+    "y": 4766,
+    "w": 185,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 5126,
+    "w": 136,
+    "h": 38
+   },
+   {
+    "x": 156,
+    "y": 5126,
+    "w": 82,
+    "h": 38
+   },
+   {
+    "x": 237,
+    "y": 5126,
+    "w": 100,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 5161,
+    "w": 307,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 5218,
+    "w": 271,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 5591,
+    "w": 146,
+    "h": 16
+   },
+   {
+    "x": 20,
+    "y": 5623,
+    "w": 186,
+    "h": 39
+   },
+   {
+    "x": 20,
+    "y": 5660,
+    "w": 248,
+    "h": 39
+   },
+   {
+    "x": 105,
+    "y": 5725,
+    "w": 76,
+    "h": 59
+   },
+   {
+    "x": 20,
+    "y": 5820,
+    "w": 161,
+    "h": 18
+   },
+   {
+    "x": 50,
+    "y": 5952,
+    "w": 196,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 5979,
+    "w": 229,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 6006,
+    "w": 225,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 6033,
+    "w": 240,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 6060,
+    "w": 57,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 6107,
+    "w": 198,
+    "h": 18
+   },
+   {
+    "x": 50,
+    "y": 6250,
+    "w": 251,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 6276,
+    "w": 237,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 6303,
+    "w": 251,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 6330,
+    "w": 205,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 6357,
+    "w": 216,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 6384,
+    "w": 188,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 6431,
+    "w": 197,
+    "h": 18
+   },
+   {
+    "x": 50,
+    "y": 6574,
+    "w": 239,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 6601,
+    "w": 246,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 6628,
+    "w": 223,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 6654,
+    "w": 216,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 6681,
+    "w": 62,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 6728,
+    "w": 185,
+    "h": 18
+   },
+   {
+    "x": 121,
+    "y": 6930,
+    "w": 118,
+    "h": 16
+   },
+   {
+    "x": 104,
+    "y": 6966,
+    "w": 152,
+    "h": 35
+   },
+   {
+    "x": 97,
+    "y": 6999,
+    "w": 165,
+    "h": 35
+   },
+   {
+    "x": 84,
+    "y": 7032,
+    "w": 192,
+    "h": 35
+   },
+   {
+    "x": 32,
+    "y": 7107,
+    "w": 124,
+    "h": 16
+   },
+   {
+    "x": 191,
+    "y": 7107,
+    "w": 108,
+    "h": 16
+   },
+   {
+    "x": 32,
+    "y": 7151,
+    "w": 127,
+    "h": 16
+   },
+   {
+    "x": 32,
+    "y": 7194,
+    "w": 138,
+    "h": 16
+   },
+   {
+    "x": 32,
+    "y": 7238,
+    "w": 142,
+    "h": 16
+   },
+   {
+    "x": 48,
+    "y": 7418,
+    "w": 102,
+    "h": 16
+   },
+   {
+    "x": 20,
+    "y": 7450,
+    "w": 209,
+    "h": 39
+   },
+   {
+    "x": 20,
+    "y": 7487,
+    "w": 237,
+    "h": 39
+   },
+   {
+    "x": 20,
+    "y": 7524,
+    "w": 194,
+    "h": 39
+   },
+   {
+    "x": 53,
+    "y": 7642,
+    "w": 124,
+    "h": 29
+   },
+   {
+    "x": 53,
+    "y": 7683,
+    "w": 236,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 7710,
+    "w": 238,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 7737,
+    "w": 207,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 7786,
+    "w": 91,
+    "h": 35
+   },
+   {
+    "x": 78,
+    "y": 7859,
+    "w": 52,
+    "h": 20
+   },
+   {
+    "x": 62,
+    "y": 7952,
+    "w": 77,
+    "h": 14
+   },
+   {
+    "x": 54,
+    "y": 7987,
+    "w": 162,
+    "h": 29
+   },
+   {
+    "x": 54,
+    "y": 8015,
+    "w": 153,
+    "h": 29
+   },
+   {
+    "x": 54,
+    "y": 8055,
+    "w": 237,
+    "h": 22
+   },
+   {
+    "x": 54,
+    "y": 8082,
+    "w": 236,
+    "h": 22
+   },
+   {
+    "x": 54,
+    "y": 8110,
+    "w": 218,
+    "h": 22
+   },
+   {
+    "x": 54,
+    "y": 8137,
+    "w": 60,
+    "h": 22
+   },
+   {
+    "x": 54,
+    "y": 8186,
+    "w": 96,
+    "h": 35
+   },
+   {
+    "x": 160,
+    "y": 8200,
+    "w": 44,
+    "h": 18
+   },
+   {
+    "x": 79,
+    "y": 8259,
+    "w": 52,
+    "h": 20
+   },
+   {
+    "x": 140,
+    "y": 8259,
+    "w": 15,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 8387,
+    "w": 124,
+    "h": 29
+   },
+   {
+    "x": 53,
+    "y": 8415,
+    "w": 137,
+    "h": 29
+   },
+   {
+    "x": 53,
+    "y": 8455,
+    "w": 230,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 8482,
+    "w": 211,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 8509,
+    "w": 202,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 8537,
+    "w": 65,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 8586,
+    "w": 99,
+    "h": 35
+   },
+   {
+    "x": 161,
+    "y": 8600,
+    "w": 65,
+    "h": 18
+   },
+   {
+    "x": 78,
+    "y": 8659,
+    "w": 52,
+    "h": 20
+   },
+   {
+    "x": 41,
+    "y": 8874,
+    "w": 279,
+    "h": 43
+   },
+   {
+    "x": 126,
+    "y": 8912,
+    "w": 109,
+    "h": 43
+   },
+   {
+    "x": 26,
+    "y": 8978,
+    "w": 309,
+    "h": 22
+   },
+   {
+    "x": 34,
+    "y": 9005,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 81,
+    "y": 9032,
+    "w": 199,
+    "h": 22
+   },
+   {
+    "x": 110,
+    "y": 9102,
+    "w": 116,
+    "h": 20
+   },
+   {
+    "x": 235,
+    "y": 9102,
+    "w": 15,
+    "h": 20
+   },
+   {
+    "x": 114,
+    "y": 9161,
+    "w": 132,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 9392,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 9416,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 9441,
+    "w": 109,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 9497,
+    "w": 254,
+    "h": 24
+   },
+   {
+    "x": 265,
+    "y": 9556,
+    "w": 50,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 9635,
+    "w": 36,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 9673,
+    "w": 44,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 9709,
+    "w": 24,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 9745,
+    "w": 127,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 9781,
+    "w": 64,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 9818,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 192,
+    "y": 9635,
+    "w": 66,
+    "h": 15
+   },
+   {
+    "x": 192,
+    "y": 9673,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 192,
+    "y": 9709,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 192,
+    "y": 9745,
+    "w": 99,
+    "h": 20
+   },
+   {
+    "x": 192,
+    "y": 9781,
+    "w": 54,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 9869,
+    "w": 60,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 9907,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 9943,
+    "w": 123,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 9979,
+    "w": 138,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 10015,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 10172,
+    "w": 306,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 10192,
+    "w": 154,
+    "h": 17
+   }
+  ],
+  "eds": [
+   {
+    "x": 48,
+    "y": 199,
+    "w": 142,
+    "h": 16
+   },
+   {
+    "x": 20,
+    "y": 229,
+    "w": 126,
+    "h": 56
+   },
+   {
+    "x": 20,
+    "y": 274,
+    "w": 193,
+    "h": 56
+   },
+   {
+    "x": 20,
+    "y": 318,
+    "w": 227,
+    "h": 56
+   },
+   {
+    "x": 20,
+    "y": 394,
+    "w": 274,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 423,
+    "w": 291,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 452,
+    "w": 247,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 482,
+    "w": 319,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 511,
+    "w": 171,
+    "h": 25
+   },
+   {
+    "x": 45,
+    "y": 586,
+    "w": 116,
+    "h": 20
+   },
+   {
+    "x": 170,
+    "y": 586,
+    "w": 15,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 646,
+    "w": 116,
+    "h": 20
+   },
+   {
+    "x": 118,
+    "y": 707,
+    "w": 175,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 751,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 775,
+    "w": 272,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 928,
+    "w": 218,
+    "h": 16
+   },
+   {
+    "x": 20,
+    "y": 960,
+    "w": 277,
+    "h": 39
+   },
+   {
+    "x": 20,
+    "y": 997,
+    "w": 264,
+    "h": 39
+   },
+   {
+    "x": 53,
+    "y": 1116,
+    "w": 141,
+    "h": 29
+   },
+   {
+    "x": 53,
+    "y": 1158,
+    "w": 201,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 1185,
+    "w": 232,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 1212,
+    "w": 204,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 1239,
+    "w": 197,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 1358,
+    "w": 193,
+    "h": 29
+   },
+   {
+    "x": 53,
+    "y": 1400,
+    "w": 186,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 1427,
+    "w": 237,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 1454,
+    "w": 240,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 1481,
+    "w": 91,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 1600,
+    "w": 177,
+    "h": 29
+   },
+   {
+    "x": 53,
+    "y": 1642,
+    "w": 246,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 1669,
+    "w": 243,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 1697,
+    "w": 229,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 1724,
+    "w": 64,
+    "h": 22
+   },
+   {
+    "x": 48,
+    "y": 1936,
+    "w": 196,
+    "h": 16
+   },
+   {
+    "x": 20,
+    "y": 1968,
+    "w": 207,
+    "h": 39
+   },
+   {
+    "x": 20,
+    "y": 2005,
+    "w": 269,
+    "h": 39
+   },
+   {
+    "x": 20,
+    "y": 2063,
+    "w": 287,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 2092,
+    "w": 268,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 2121,
+    "w": 262,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 2150,
+    "w": 284,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 2179,
+    "w": 237,
+    "h": 23
+   },
+   {
+    "x": 69,
+    "y": 2294,
+    "w": 8,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 2345,
+    "w": 188,
+    "h": 27
+   },
+   {
+    "x": 50,
+    "y": 2383,
+    "w": 244,
+    "h": 22
+   },
+   {
+    "x": 50,
+    "y": 2410,
+    "w": 252,
+    "h": 22
+   },
+   {
+    "x": 50,
+    "y": 2438,
+    "w": 248,
+    "h": 22
+   },
+   {
+    "x": 50,
+    "y": 2465,
+    "w": 172,
+    "h": 22
+   },
+   {
+    "x": 67,
+    "y": 2586,
+    "w": 12,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 2637,
+    "w": 134,
+    "h": 27
+   },
+   {
+    "x": 50,
+    "y": 2662,
+    "w": 123,
+    "h": 27
+   },
+   {
+    "x": 50,
+    "y": 2700,
+    "w": 247,
+    "h": 22
+   },
+   {
+    "x": 50,
+    "y": 2727,
+    "w": 221,
+    "h": 22
+   },
+   {
+    "x": 50,
+    "y": 2754,
+    "w": 232,
+    "h": 22
+   },
+   {
+    "x": 50,
+    "y": 2782,
+    "w": 103,
+    "h": 22
+   },
+   {
+    "x": 67,
+    "y": 2902,
+    "w": 12,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 2954,
+    "w": 204,
+    "h": 27
+   },
+   {
+    "x": 50,
+    "y": 2992,
+    "w": 213,
+    "h": 22
+   },
+   {
+    "x": 50,
+    "y": 3019,
+    "w": 221,
+    "h": 22
+   },
+   {
+    "x": 50,
+    "y": 3046,
+    "w": 248,
+    "h": 22
+   },
+   {
+    "x": 50,
+    "y": 3074,
+    "w": 197,
+    "h": 22
+   },
+   {
+    "x": 67,
+    "y": 3194,
+    "w": 12,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 3245,
+    "w": 171,
+    "h": 27
+   },
+   {
+    "x": 50,
+    "y": 3284,
+    "w": 235,
+    "h": 22
+   },
+   {
+    "x": 50,
+    "y": 3311,
+    "w": 232,
+    "h": 22
+   },
+   {
+    "x": 50,
+    "y": 3338,
+    "w": 232,
+    "h": 22
+   },
+   {
+    "x": 50,
+    "y": 3365,
+    "w": 185,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 3451,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3476,
+    "w": 275,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3500,
+    "w": 319,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3525,
+    "w": 105,
+    "h": 20
+   },
+   {
+    "x": 43,
+    "y": 3693,
+    "w": 56,
+    "h": 16
+   },
+   {
+    "x": 43,
+    "y": 3712,
+    "w": 94,
+    "h": 16
+   },
+   {
+    "x": 20,
+    "y": 3745,
+    "w": 71,
+    "h": 39
+   },
+   {
+    "x": 20,
+    "y": 3781,
+    "w": 87,
+    "h": 39
+   },
+   {
+    "x": 20,
+    "y": 3818,
+    "w": 100,
+    "h": 39
+   },
+   {
+    "x": 20,
+    "y": 3855,
+    "w": 121,
+    "h": 39
+   },
+   {
+    "x": 20,
+    "y": 3892,
+    "w": 139,
+    "h": 39
+   },
+   {
+    "x": 20,
+    "y": 3952,
+    "w": 90,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 3981,
+    "w": 144,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 4009,
+    "w": 90,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 4038,
+    "w": 101,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 4067,
+    "w": 128,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 4096,
+    "w": 140,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 4125,
+    "w": 126,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 4185,
+    "w": 86,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 4213,
+    "w": 65,
+    "h": 22
+   },
+   {
+    "x": 147,
+    "y": 4199,
+    "w": 17,
+    "h": 22
+   },
+   {
+    "x": 261,
+    "y": 3738,
+    "w": 14,
+    "h": 4
+   },
+   {
+    "x": 303,
+    "y": 3758,
+    "w": 7,
+    "h": 4
+   },
+   {
+    "x": 303,
+    "y": 3799,
+    "w": 16,
+    "h": 4
+   },
+   {
+    "x": 259,
+    "y": 3819,
+    "w": 19,
+    "h": 4
+   },
+   {
+    "x": 221,
+    "y": 3799,
+    "w": 12,
+    "h": 4
+   },
+   {
+    "x": 223,
+    "y": 3758,
+    "w": 10,
+    "h": 4
+   },
+   {
+    "x": 220,
+    "y": 3837,
+    "w": 96,
+    "h": 25
+   },
+   {
+    "x": 217,
+    "y": 3860,
+    "w": 103,
+    "h": 25
+   },
+   {
+    "x": 232,
+    "y": 3893,
+    "w": 72,
+    "h": 19
+   },
+   {
+    "x": 220,
+    "y": 3917,
+    "w": 96,
+    "h": 19
+   },
+   {
+    "x": 232,
+    "y": 3940,
+    "w": 71,
+    "h": 19
+   },
+   {
+    "x": 224,
+    "y": 3964,
+    "w": 89,
+    "h": 19
+   },
+   {
+    "x": 229,
+    "y": 3988,
+    "w": 79,
+    "h": 19
+   },
+   {
+    "x": 226,
+    "y": 4012,
+    "w": 85,
+    "h": 19
+   },
+   {
+    "x": 251,
+    "y": 4036,
+    "w": 35,
+    "h": 19
+   },
+   {
+    "x": 239,
+    "y": 4109,
+    "w": 59,
+    "h": 16
+   },
+   {
+    "x": 225,
+    "y": 4153,
+    "w": 87,
+    "h": 16
+   },
+   {
+    "x": 224,
+    "y": 4196,
+    "w": 88,
+    "h": 16
+   },
+   {
+    "x": 103,
+    "y": 4394,
+    "w": 182,
+    "h": 16
+   },
+   {
+    "x": 65,
+    "y": 4427,
+    "w": 231,
+    "h": 39
+   },
+   {
+    "x": 72,
+    "y": 4463,
+    "w": 217,
+    "h": 39
+   },
+   {
+    "x": 287,
+    "y": 4681,
+    "w": 26,
+    "h": 15
+   },
+   {
+    "x": 33,
+    "y": 4742,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 87,
+    "y": 4766,
+    "w": 185,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 5126,
+    "w": 136,
+    "h": 38
+   },
+   {
+    "x": 156,
+    "y": 5126,
+    "w": 82,
+    "h": 38
+   },
+   {
+    "x": 237,
+    "y": 5126,
+    "w": 100,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 5161,
+    "w": 307,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 5218,
+    "w": 271,
+    "h": 21
+   },
+   {
+    "x": 48,
+    "y": 5591,
+    "w": 146,
+    "h": 16
+   },
+   {
+    "x": 20,
+    "y": 5623,
+    "w": 186,
+    "h": 39
+   },
+   {
+    "x": 20,
+    "y": 5660,
+    "w": 248,
+    "h": 39
+   },
+   {
+    "x": 105,
+    "y": 5725,
+    "w": 76,
+    "h": 59
+   },
+   {
+    "x": 20,
+    "y": 5820,
+    "w": 161,
+    "h": 18
+   },
+   {
+    "x": 50,
+    "y": 5952,
+    "w": 196,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 5979,
+    "w": 229,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 6006,
+    "w": 225,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 6033,
+    "w": 240,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 6060,
+    "w": 57,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 6107,
+    "w": 198,
+    "h": 18
+   },
+   {
+    "x": 50,
+    "y": 6250,
+    "w": 251,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 6276,
+    "w": 237,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 6303,
+    "w": 251,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 6330,
+    "w": 205,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 6357,
+    "w": 216,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 6384,
+    "w": 188,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 6431,
+    "w": 197,
+    "h": 18
+   },
+   {
+    "x": 50,
+    "y": 6574,
+    "w": 239,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 6601,
+    "w": 246,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 6628,
+    "w": 208,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 6654,
+    "w": 174,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 6681,
+    "w": 119,
+    "h": 24
+   },
+   {
+    "x": 50,
+    "y": 6728,
+    "w": 185,
+    "h": 18
+   },
+   {
+    "x": 121,
+    "y": 6930,
+    "w": 118,
+    "h": 16
+   },
+   {
+    "x": 104,
+    "y": 6966,
+    "w": 152,
+    "h": 35
+   },
+   {
+    "x": 97,
+    "y": 6999,
+    "w": 165,
+    "h": 35
+   },
+   {
+    "x": 84,
+    "y": 7032,
+    "w": 192,
+    "h": 35
+   },
+   {
+    "x": 32,
+    "y": 7107,
+    "w": 124,
+    "h": 16
+   },
+   {
+    "x": 191,
+    "y": 7107,
+    "w": 108,
+    "h": 16
+   },
+   {
+    "x": 32,
+    "y": 7151,
+    "w": 127,
+    "h": 16
+   },
+   {
+    "x": 32,
+    "y": 7194,
+    "w": 138,
+    "h": 16
+   },
+   {
+    "x": 32,
+    "y": 7238,
+    "w": 142,
+    "h": 16
+   },
+   {
+    "x": 48,
+    "y": 7418,
+    "w": 102,
+    "h": 16
+   },
+   {
+    "x": 20,
+    "y": 7450,
+    "w": 209,
+    "h": 39
+   },
+   {
+    "x": 20,
+    "y": 7487,
+    "w": 237,
+    "h": 39
+   },
+   {
+    "x": 20,
+    "y": 7524,
+    "w": 194,
+    "h": 39
+   },
+   {
+    "x": 53,
+    "y": 7642,
+    "w": 124,
+    "h": 29
+   },
+   {
+    "x": 53,
+    "y": 7683,
+    "w": 236,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 7710,
+    "w": 238,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 7737,
+    "w": 207,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 7786,
+    "w": 91,
+    "h": 35
+   },
+   {
+    "x": 78,
+    "y": 7859,
+    "w": 52,
+    "h": 20
+   },
+   {
+    "x": 62,
+    "y": 7952,
+    "w": 77,
+    "h": 14
+   },
+   {
+    "x": 54,
+    "y": 7987,
+    "w": 162,
+    "h": 29
+   },
+   {
+    "x": 54,
+    "y": 8015,
+    "w": 153,
+    "h": 29
+   },
+   {
+    "x": 54,
+    "y": 8055,
+    "w": 237,
+    "h": 22
+   },
+   {
+    "x": 54,
+    "y": 8082,
+    "w": 236,
+    "h": 22
+   },
+   {
+    "x": 54,
+    "y": 8110,
+    "w": 218,
+    "h": 22
+   },
+   {
+    "x": 54,
+    "y": 8137,
+    "w": 60,
+    "h": 22
+   },
+   {
+    "x": 54,
+    "y": 8186,
+    "w": 96,
+    "h": 35
+   },
+   {
+    "x": 160,
+    "y": 8200,
+    "w": 44,
+    "h": 18
+   },
+   {
+    "x": 79,
+    "y": 8259,
+    "w": 52,
+    "h": 20
+   },
+   {
+    "x": 140,
+    "y": 8259,
+    "w": 15,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 8387,
+    "w": 124,
+    "h": 29
+   },
+   {
+    "x": 53,
+    "y": 8415,
+    "w": 137,
+    "h": 29
+   },
+   {
+    "x": 53,
+    "y": 8455,
+    "w": 230,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 8482,
+    "w": 211,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 8509,
+    "w": 202,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 8537,
+    "w": 65,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 8586,
+    "w": 99,
+    "h": 35
+   },
+   {
+    "x": 161,
+    "y": 8600,
+    "w": 65,
+    "h": 18
+   },
+   {
+    "x": 78,
+    "y": 8659,
+    "w": 52,
+    "h": 20
+   },
+   {
+    "x": 41,
+    "y": 8874,
+    "w": 279,
+    "h": 43
+   },
+   {
+    "x": 126,
+    "y": 8912,
+    "w": 109,
+    "h": 43
+   },
+   {
+    "x": 26,
+    "y": 8978,
+    "w": 309,
+    "h": 22
+   },
+   {
+    "x": 34,
+    "y": 9005,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 81,
+    "y": 9032,
+    "w": 199,
+    "h": 22
+   },
+   {
+    "x": 110,
+    "y": 9102,
+    "w": 116,
+    "h": 20
+   },
+   {
+    "x": 235,
+    "y": 9102,
+    "w": 15,
+    "h": 20
+   },
+   {
+    "x": 114,
+    "y": 9161,
+    "w": 132,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 9392,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 9416,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 9441,
+    "w": 109,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 9497,
+    "w": 254,
+    "h": 24
+   },
+   {
+    "x": 265,
+    "y": 9556,
+    "w": 50,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 9635,
+    "w": 36,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 9673,
+    "w": 44,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 9709,
+    "w": 24,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 9745,
+    "w": 127,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 9781,
+    "w": 64,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 9818,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 192,
+    "y": 9635,
+    "w": 66,
+    "h": 15
+   },
+   {
+    "x": 192,
+    "y": 9673,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 192,
+    "y": 9709,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 192,
+    "y": 9745,
+    "w": 99,
+    "h": 20
+   },
+   {
+    "x": 192,
+    "y": 9781,
+    "w": 54,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 9869,
+    "w": 60,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 9907,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 9943,
+    "w": 123,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 9979,
+    "w": 138,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 10015,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 10172,
+    "w": 14,
+    "h": 17
+   },
+   {
+    "x": 34,
+    "y": 10172,
+    "w": 29,
+    "h": 17
+   },
+   {
+    "x": 63,
+    "y": 10172,
+    "w": 263,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 10192,
+    "w": 154,
+    "h": 17
+   }
+  ]
+ }
+}

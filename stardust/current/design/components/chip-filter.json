@@ -1,0 +1,12 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "chip-filter",
+  "title": "Chip filter",
+  "properties": [
+    {
+      "name": "chips",
+      "type": "text",
+      "required": true
+    }
+  ]
+}

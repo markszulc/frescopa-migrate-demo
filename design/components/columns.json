@@ -1,0 +1,57 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "columns",
+  "title": "Columns",
+  "anatomy": [
+    {
+      "part": "row",
+      "selector": ":scope > div",
+      "repeats": true
+    },
+    {
+      "part": "cell",
+      "selector": ":scope > div > div",
+      "repeats": true
+    },
+    {
+      "part": "image-cell",
+      "selector": ".columns-img-col"
+    }
+  ],
+  "properties": [
+    {
+      "name": "cells",
+      "type": "list",
+      "required": true,
+      "part": "cell",
+      "of": [
+        {
+          "name": "content",
+          "type": "richtext",
+          "part": "cell",
+          "description": "default content: eyebrow p, heading, paragraphs, links, list, blockquote or one picture"
+        }
+      ]
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "intro",
+      "class": "intro",
+      "description": "eyebrow + statement | body + text link, bottom-aligned"
+    },
+    {
+      "name": "split",
+      "class": "split",
+      "description": "photo beside copy with a chip list"
+    },
+    {
+      "name": "quotes",
+      "class": "quotes",
+      "description": "ruled row of testimonials"
+    }
+  ]
+}

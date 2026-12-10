@@ -1,0 +1,70 @@
+{
+  "slug": "frescopa-atelier-blog-html",
+  "type": "listing",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "page-intro",
+    "card-grid",
+    "chip-filter"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "page-intro",
+    "journal-feature",
+    "journal-list"
+  ],
+  "canonShas": {
+    "header": "4170ea4c247f",
+    "footer": "1e269c1363e2",
+    "css": "122fd378525b"
+  },
+  "deviations": [],
+  "migrationDecisions": [
+    {
+      "kind": "main-wrapper",
+      "note": "render input wraps the gated prototype sections in <main style=display:contents> (source has no <main>); prototype untouched"
+    }
+  ],
+  "metadata": {
+    "title": "Notes on the morning ritual.",
+    "description": null,
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Notes on the morning ritual.",
+    "url": "https://markszulc.github.io/frescopa-atelier/blog.html"
+  },
+  "migratedAt": "2026-12-10T00:52:32Z",
+  "designSha": "49ef1fad6a28",
+  "migrationJsonSha": "cd0228fe1b83",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "8afe9283e30d",
+  "sourceProposedSha": "498401ff86ad",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [],
+  "gateEvidence": {},
+  "contentDeviations": [],
+  "assetsBundled": 10,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "index.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "article.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "frescopa-atelier/blog.html",
+  "outputPathDefault": null,
+  "sidecar": "frescopa-atelier/blog._meta.json",
+  "driverVersion": "1"
+}

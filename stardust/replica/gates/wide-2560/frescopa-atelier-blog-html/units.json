@@ -1,0 +1,2741 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-10T03:45:10.944Z",
+  "tol": 4,
+  "n": 6,
+  "width": 2560,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://markszulc.github.io/frescopa-atelier/blog.html",
+  "at": "2026-12-10T03:44:53.860Z",
+  "docH": 2505
+ },
+ "eds": {
+  "url": "https://main--bc0af512--aemcoder.aem.live/frescopa-atelier/blog",
+  "at": "2026-12-10T03:45:10.738Z",
+  "docH": 2505
+ },
+ "results": [
+  {
+   "sel": "section:nth-of-type(3) div > a[href]=.card-grid.posts .card-grid-items > .card-grid-card",
+   "family": null,
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div > div > a"
+     },
+     "eds": {
+      "path": "div.card-grid.posts > div.card-grid-items > a.card-grid-card"
+     },
+     "rows": [
+      {
+       "key": "box:div#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 322,
+        "h": 215
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 322,
+        "h": 215,
+        "sel": "div.card-grid-media",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "image:in praise of the slow pour",
+       "role": "image",
+       "text": "in praise of the slow pour",
+       "edsText": "in praise of the slow pour",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 320,
+        "h": 213
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 320,
+        "h": 213,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "text:brewing",
+       "role": "text",
+       "text": "brewing",
+       "edsText": "brewing",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 230,
+        "w": 55,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 230,
+        "w": 55,
+        "h": 14,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/400",
+        "eds": "11/17/400"
+       }
+      },
+      {
+       "key": "heading:in praise of the slow pour",
+       "role": "heading",
+       "text": "in praise of the slow pour",
+       "edsText": "in praise of the slow pour",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 261,
+        "w": 322,
+        "h": 26
+       },
+       "eds": {
+        "x": 0,
+        "y": 261,
+        "w": 322,
+        "h": 26,
+        "sel": "h3#in-praise-of-the-slow-pour",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/700",
+        "eds": "22/26/700"
+       }
+      },
+      {
+       "key": "text:why the unhurried cup rewards your patie",
+       "role": "text",
+       "text": "why the unhurried cup rewards your patience — and how to get",
+       "edsText": "why the unhurried cup rewards your patience — and how to get",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 302,
+        "w": 315,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 302,
+        "w": 315,
+        "h": 44,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/24/400",
+        "eds": "15/24/400"
+       }
+      },
+      {
+       "key": "text:may 2026 · 4 min",
+       "role": "text",
+       "text": "may 2026 · 4 min",
+       "edsText": "may 2026 · 4 min",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 364,
+        "w": 100,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 364,
+        "w": 100,
+        "h": 14,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/400",
+        "eds": "11/17/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 320,
+       "h": 213,
+       "absY": 1040,
+       "hidden": false,
+       "fs": 17,
+       "lh": 28,
+       "fw": "400",
+       "color": "oklch(0.262 0.021 52)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 768,
+       "y": 1039,
+       "w": 322,
+       "h": 380
+      },
+      "eds": {
+       "x": 768,
+       "y": 1039,
+       "w": 322,
+       "h": 380
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div > div > a"
+     },
+     "eds": {
+      "path": "div.card-grid.posts > div.card-grid-items > a.card-grid-card"
+     },
+     "rows": [
+      {
+       "key": "box:div#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 322,
+        "h": 215
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 322,
+        "h": 215,
+        "sel": "div.card-grid-media",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "image:a morning in our soho café",
+       "role": "image",
+       "text": "a morning in our soho café",
+       "edsText": "a morning in our soho café",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 320,
+        "h": 213
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 320,
+        "h": 213,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "text:café life",
+       "role": "text",
+       "text": "café life",
+       "edsText": "café life",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 230,
+        "w": 60,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 230,
+        "w": 60,
+        "h": 14,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/400",
+        "eds": "11/17/400"
+       }
+      },
+      {
+       "key": "heading:a morning in our soho café",
+       "role": "heading",
+       "text": "a morning in our soho café",
+       "edsText": "a morning in our soho café",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 261,
+        "w": 322,
+        "h": 26
+       },
+       "eds": {
+        "x": 0,
+        "y": 261,
+        "w": 322,
+        "h": 26,
+        "sel": "h3#a-morning-in-our-soho-café",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/700",
+        "eds": "22/26/700"
+       }
+      },
+      {
+       "key": "text:doors at seven, the first grind at 7:02.",
+       "role": "text",
+       "text": "doors at seven, the first grind at 7:02. a few hours behind ",
+       "edsText": "doors at seven, the first grind at 7:02. a few hours behind ",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 302,
+        "w": 299,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 302,
+        "w": 299,
+        "h": 44,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/24/400",
+        "eds": "15/24/400"
+       }
+      },
+      {
+       "key": "text:may 2026 · 3 min",
+       "role": "text",
+       "text": "may 2026 · 3 min",
+       "edsText": "may 2026 · 3 min",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 364,
+        "w": 100,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 364,
+        "w": 100,
+        "h": 14,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/400",
+        "eds": "11/17/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 320,
+       "h": 213,
+       "absY": 1040,
+       "hidden": false,
+       "fs": 17,
+       "lh": 28,
+       "fw": "400",
+       "color": "oklch(0.262 0.021 52)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 1119,
+       "y": 1039,
+       "w": 322,
+       "h": 380
+      },
+      "eds": {
+       "x": 1119,
+       "y": 1039,
+       "w": 322,
+       "h": 380
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div > div > a"
+     },
+     "eds": {
+      "path": "div.card-grid.posts > div.card-grid-items > a.card-grid-card"
+     },
+     "rows": [
+      {
+       "key": "box:div#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 322,
+        "h": 215
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 322,
+        "h": 215,
+        "sel": "div.card-grid-media",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "box:div.frame#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 320,
+        "h": 213
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 320,
+        "h": 213,
+        "sel": "div.card-grid-slot",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/17/400",
+        "eds": "13/17/500"
+       }
+      },
+      {
+       "key": "box:div.ring#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 320,
+        "h": 213
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 320,
+        "h": 213,
+        "sel": "div.card-grid-slot-ring",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/17/400",
+        "eds": "13/17/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 147,
+        "y": 82,
+        "w": 28,
+        "h": 28
+       },
+       "eds": {
+        "x": 147,
+        "y": 82,
+        "w": 28,
+        "h": 28,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/17/400",
+        "eds": "13/17/500"
+       }
+      },
+      {
+       "key": "text:single origin, explained",
+       "role": "text",
+       "text": "single origin, explained",
+       "edsText": "single origin, explained",
+       "byPosition": false,
+       "origin": {
+        "x": 94,
+        "y": 116,
+        "w": 134,
+        "h": 17
+       },
+       "eds": {
+        "x": 94,
+        "y": 116,
+        "w": 134,
+        "h": 17,
+        "sel": "span.card-grid-slot-caption",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/17/500",
+        "eds": "13/17/500"
+       }
+      },
+      {
+       "key": "text:origins",
+       "role": "text",
+       "text": "origins",
+       "edsText": "origins",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 230,
+        "w": 49,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 230,
+        "w": 49,
+        "h": 14,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/400",
+        "eds": "11/17/400"
+       }
+      },
+      {
+       "key": "heading:single origin, explained",
+       "role": "heading",
+       "text": "single origin, explained",
+       "edsText": "single origin, explained",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 261,
+        "w": 322,
+        "h": 26
+       },
+       "eds": {
+        "x": 0,
+        "y": 261,
+        "w": 322,
+        "h": 26,
+        "sel": "h3#single-origin-explained",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/700",
+        "eds": "22/26/700"
+       }
+      },
+      {
+       "key": "text:what “traceable to a single farm” really",
+       "role": "text",
+       "text": "what “traceable to a single farm” really means, and why it c",
+       "edsText": "what “traceable to a single farm” really means, and why it c",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 302,
+        "w": 272,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 302,
+        "w": 272,
+        "h": 44,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/24/400",
+        "eds": "15/24/400"
+       }
+      },
+      {
+       "key": "text:apr 2026 · 5 min",
+       "role": "text",
+       "text": "apr 2026 · 5 min",
+       "edsText": "apr 2026 · 5 min",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 364,
+        "w": 98,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 364,
+        "w": 98,
+        "h": 14,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/400",
+        "eds": "11/17/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1470,
+       "y": 1039,
+       "w": 322,
+       "h": 380
+      },
+      "eds": {
+       "x": 1470,
+       "y": 1039,
+       "w": 322,
+       "h": 380
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 9,
+      "within": 9,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div > div > a"
+     },
+     "eds": {
+      "path": "div.card-grid.posts > div.card-grid-items > a.card-grid-card"
+     },
+     "rows": [
+      {
+       "key": "box:div#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 322,
+        "h": 215
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 322,
+        "h": 215,
+        "sel": "div.card-grid-media",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "image:tea, and the quiet hour",
+       "role": "image",
+       "text": "tea, and the quiet hour",
+       "edsText": "tea, and the quiet hour",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 320,
+        "h": 213
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 320,
+        "h": 213,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "text:café life",
+       "role": "text",
+       "text": "café life",
+       "edsText": "café life",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 230,
+        "w": 60,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 230,
+        "w": 60,
+        "h": 14,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/400",
+        "eds": "11/17/400"
+       }
+      },
+      {
+       "key": "heading:tea, and the quiet hour",
+       "role": "heading",
+       "text": "tea, and the quiet hour",
+       "edsText": "tea, and the quiet hour",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 261,
+        "w": 322,
+        "h": 26
+       },
+       "eds": {
+        "x": 0,
+        "y": 261,
+        "w": 322,
+        "h": 26,
+        "sel": "h3#tea-and-the-quiet-hour",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/700",
+        "eds": "22/26/700"
+       }
+      },
+      {
+       "key": "text:a small case for slowing down in the aft",
+       "role": "text",
+       "text": "a small case for slowing down in the afternoon, one loose-le",
+       "edsText": "a small case for slowing down in the afternoon, one loose-le",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 302,
+        "w": 267,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 302,
+        "w": 267,
+        "h": 44,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/24/400",
+        "eds": "15/24/400"
+       }
+      },
+      {
+       "key": "text:apr 2026 · 3 min",
+       "role": "text",
+       "text": "apr 2026 · 3 min",
+       "edsText": "apr 2026 · 3 min",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 390,
+        "w": 98,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 390,
+        "w": 98,
+        "h": 14,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/400",
+        "eds": "11/17/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 320,
+       "h": 213,
+       "absY": 1452,
+       "hidden": false,
+       "fs": 17,
+       "lh": 28,
+       "fw": "400",
+       "color": "oklch(0.262 0.021 52)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 768,
+       "y": 1451,
+       "w": 322,
+       "h": 406
+      },
+      "eds": {
+       "x": 768,
+       "y": 1451,
+       "w": 322,
+       "h": 406
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div > div > a"
+     },
+     "eds": {
+      "path": "div.card-grid.posts > div.card-grid-items > a.card-grid-card"
+     },
+     "rows": [
+      {
+       "key": "box:div#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 322,
+        "h": 215
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 322,
+        "h": 215,
+        "sel": "div.card-grid-media",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "image:nothing wasted, right down to the ground",
+       "role": "image",
+       "text": "nothing wasted, right down to the grounds",
+       "edsText": "nothing wasted, right down to the grounds",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 320,
+        "h": 213
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 320,
+        "h": 213,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "text:sustainability",
+       "role": "text",
+       "text": "sustainability",
+       "edsText": "sustainability",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 230,
+        "w": 94,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 230,
+        "w": 94,
+        "h": 14,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/400",
+        "eds": "11/17/400"
+       }
+      },
+      {
+       "key": "heading:nothing wasted, right down to the ground",
+       "role": "heading",
+       "text": "nothing wasted, right down to the grounds",
+       "edsText": "nothing wasted, right down to the grounds",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 261,
+        "w": 322,
+        "h": 52
+       },
+       "eds": {
+        "x": 0,
+        "y": 261,
+        "w": 322,
+        "h": 52,
+        "sel": "h3#nothing-wasted-right-down-to-the-grounds",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/700",
+        "eds": "22/26/700"
+       }
+      },
+      {
+       "key": "text:where your spent coffee goes after the c",
+       "role": "text",
+       "text": "where your spent coffee goes after the cup — and how the ate",
+       "edsText": "where your spent coffee goes after the cup — and how the ate",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 328,
+        "w": 318,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 328,
+        "w": 318,
+        "h": 44,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/24/400",
+        "eds": "15/24/400"
+       }
+      },
+      {
+       "key": "text:mar 2026 · 4 min",
+       "role": "text",
+       "text": "mar 2026 · 4 min",
+       "edsText": "mar 2026 · 4 min",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 390,
+        "w": 101,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 390,
+        "w": 101,
+        "h": 14,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/400",
+        "eds": "11/17/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 320,
+       "h": 213,
+       "absY": 1452,
+       "hidden": false,
+       "fs": 17,
+       "lh": 28,
+       "fw": "400",
+       "color": "oklch(0.262 0.021 52)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 1119,
+       "y": 1451,
+       "w": 322,
+       "h": 406
+      },
+      "eds": {
+       "x": 1119,
+       "y": 1451,
+       "w": 322,
+       "h": 406
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div > div > a"
+     },
+     "eds": {
+      "path": "div.card-grid.posts > div.card-grid-items > a.card-grid-card"
+     },
+     "rows": [
+      {
+       "key": "box:div#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 322,
+        "h": 215
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 322,
+        "h": 215,
+        "sel": "div.card-grid-media",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "box:div.frame#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 320,
+        "h": 213
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 320,
+        "h": 213,
+        "sel": "div.card-grid-slot",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/17/400",
+        "eds": "13/17/500"
+       }
+      },
+      {
+       "key": "box:div.ring#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 320,
+        "h": 213
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 320,
+        "h": 213,
+        "sel": "div.card-grid-slot-ring",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/17/400",
+        "eds": "13/17/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 147,
+        "y": 82,
+        "w": 28,
+        "h": 28
+       },
+       "eds": {
+        "x": 147,
+        "y": 82,
+        "w": 28,
+        "h": 28,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/17/400",
+        "eds": "13/17/500"
+       }
+      },
+      {
+       "key": "text:dialling in your first espresso",
+       "role": "text",
+       "text": "dialling in your first espresso",
+       "edsText": "dialling in your first espresso",
+       "byPosition": false,
+       "origin": {
+        "x": 76,
+        "y": 116,
+        "w": 169,
+        "h": 17
+       },
+       "eds": {
+        "x": 76,
+        "y": 116,
+        "w": 169,
+        "h": 17,
+        "sel": "span.card-grid-slot-caption",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/17/500",
+        "eds": "13/17/500"
+       }
+      },
+      {
+       "key": "text:brewing",
+       "role": "text",
+       "text": "brewing",
+       "edsText": "brewing",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 230,
+        "w": 55,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 230,
+        "w": 55,
+        "h": 14,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/400",
+        "eds": "11/17/400"
+       }
+      },
+      {
+       "key": "heading:dialling in your first espresso",
+       "role": "heading",
+       "text": "dialling in your first espresso",
+       "edsText": "dialling in your first espresso",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 261,
+        "w": 322,
+        "h": 26
+       },
+       "eds": {
+        "x": 0,
+        "y": 261,
+        "w": 322,
+        "h": 26,
+        "sel": "h3#dialling-in-your-first-espresso",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/700",
+        "eds": "22/26/700"
+       }
+      },
+      {
+       "key": "text:grind, dose, time. the three dials that ",
+       "role": "text",
+       "text": "grind, dose, time. the three dials that turn a decent shot i",
+       "edsText": "grind, dose, time. the three dials that turn a decent shot i",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 302,
+        "w": 302,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 302,
+        "w": 302,
+        "h": 44,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/24/400",
+        "eds": "15/24/400"
+       }
+      },
+      {
+       "key": "text:mar 2026 · 5 min",
+       "role": "text",
+       "text": "mar 2026 · 5 min",
+       "edsText": "mar 2026 · 5 min",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 390,
+        "w": 101,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 390,
+        "w": 101,
+        "h": 14,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/400",
+        "eds": "11/17/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1470,
+       "y": 1451,
+       "w": 322,
+       "h": 406
+      },
+      "eds": {
+       "x": 1470,
+       "y": 1451,
+       "w": 322,
+       "h": 406
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 9,
+      "within": 9,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "section:nth-of-type(3) button=.chip-filter-bar li",
+   "family": null,
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div > div > button"
+     },
+     "eds": {
+      "path": "div.chip-filter-bar > ul > li"
+     },
+     "rows": [
+      {
+       "key": "text:all posts",
+       "role": "text",
+       "text": "all posts",
+       "edsText": "all posts",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 11,
+        "w": 56,
+        "h": 18
+       },
+       "eds": {
+        "x": 19,
+        "y": 11,
+        "w": 56,
+        "h": 18,
+        "sel": "span.chip-filter-label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/23/500",
+        "eds": "14/23/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 768,
+       "y": 932,
+       "w": 93,
+       "h": 41
+      },
+      "eds": {
+       "x": 768,
+       "y": 932,
+       "w": 93,
+       "h": 41
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div > div > button"
+     },
+     "eds": {
+      "path": "div.chip-filter-bar > ul > li"
+     },
+     "rows": [
+      {
+       "key": "text:the atelier",
+       "role": "text",
+       "text": "the atelier",
+       "edsText": "the atelier",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 11,
+        "w": 70,
+        "h": 18
+       },
+       "eds": {
+        "x": 19,
+        "y": 11,
+        "w": 70,
+        "h": 18,
+        "sel": "span.chip-filter-label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/23/500",
+        "eds": "14/23/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 871,
+       "y": 932,
+       "w": 107,
+       "h": 41
+      },
+      "eds": {
+       "x": 871,
+       "y": 932,
+       "w": 107,
+       "h": 41
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div > div > button"
+     },
+     "eds": {
+      "path": "div.chip-filter-bar > ul > li"
+     },
+     "rows": [
+      {
+       "key": "text:brewing",
+       "role": "text",
+       "text": "brewing",
+       "edsText": "brewing",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 11,
+        "w": 52,
+        "h": 18
+       },
+       "eds": {
+        "x": 19,
+        "y": 11,
+        "w": 52,
+        "h": 18,
+        "sel": "span.chip-filter-label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/23/500",
+        "eds": "14/23/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 988,
+       "y": 932,
+       "w": 89,
+       "h": 41
+      },
+      "eds": {
+       "x": 988,
+       "y": 932,
+       "w": 89,
+       "h": 41
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div > div > button"
+     },
+     "eds": {
+      "path": "div.chip-filter-bar > ul > li"
+     },
+     "rows": [
+      {
+       "key": "text:origins",
+       "role": "text",
+       "text": "origins",
+       "edsText": "origins",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 11,
+        "w": 46,
+        "h": 18
+       },
+       "eds": {
+        "x": 19,
+        "y": 11,
+        "w": 46,
+        "h": 18,
+        "sel": "span.chip-filter-label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/23/500",
+        "eds": "14/23/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1086,
+       "y": 932,
+       "w": 83,
+       "h": 41
+      },
+      "eds": {
+       "x": 1086,
+       "y": 932,
+       "w": 83,
+       "h": 41
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div > div > button"
+     },
+     "eds": {
+      "path": "div.chip-filter-bar > ul > li"
+     },
+     "rows": [
+      {
+       "key": "text:café life",
+       "role": "text",
+       "text": "café life",
+       "edsText": "café life",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 11,
+        "w": 54,
+        "h": 18
+       },
+       "eds": {
+        "x": 19,
+        "y": 11,
+        "w": 54,
+        "h": 18,
+        "sel": "span.chip-filter-label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/23/500",
+        "eds": "14/23/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1178,
+       "y": 932,
+       "w": 91,
+       "h": 41
+      },
+      "eds": {
+       "x": 1178,
+       "y": 932,
+       "w": 91,
+       "h": 41
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div > div > button"
+     },
+     "eds": {
+      "path": "div.chip-filter-bar > ul > li"
+     },
+     "rows": [
+      {
+       "key": "text:sustainability",
+       "role": "text",
+       "text": "sustainability",
+       "edsText": "sustainability",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 11,
+        "w": 86,
+        "h": 18
+       },
+       "eds": {
+        "x": 19,
+        "y": 11,
+        "w": 86,
+        "h": 18,
+        "sel": "span.chip-filter-label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/23/500",
+        "eds": "14/23/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1279,
+       "y": 932,
+       "w": 124,
+       "h": 41
+      },
+      "eds": {
+       "x": 1279,
+       "y": 932,
+       "w": 124,
+       "h": 41
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".fr-ftr__cols > .fr-ftr__col=.footer-cols > .footer-col",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.fr-ftr__inner > nav.fr-ftr__cols > div.fr-ftr__col"
+     },
+     "eds": {
+      "path": "div.footer-inner > nav.footer-cols > div.footer-col"
+     },
+     "rows": [
+      {
+       "key": "heading:shop",
+       "role": "heading",
+       "text": "shop",
+       "edsText": "shop",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 175,
+        "h": 13
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 175,
+        "h": 13,
+        "sel": "h3#shop",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/13/500",
+        "eds": "12/13/500"
+       }
+      },
+      {
+       "key": "link:coffee",
+       "role": "link",
+       "text": "coffee",
+       "edsText": "coffee",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 29,
+        "w": 175,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 29,
+        "w": 175,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      },
+      {
+       "key": "link:tea",
+       "role": "link",
+       "text": "tea",
+       "edsText": "tea",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 65,
+        "w": 175,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 65,
+        "w": 175,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      },
+      {
+       "key": "link:cold-pressed juice",
+       "role": "link",
+       "text": "cold-pressed juice",
+       "edsText": "cold-pressed juice",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 101,
+        "w": 175,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 101,
+        "w": 175,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      },
+      {
+       "key": "link:machines",
+       "role": "link",
+       "text": "machines",
+       "edsText": "machines",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 138,
+        "w": 175,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 138,
+        "w": 175,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      },
+      {
+       "key": "link:accessories",
+       "role": "link",
+       "text": "accessories",
+       "edsText": "accessories",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 174,
+        "w": 175,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 174,
+        "w": 175,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1220,
+       "y": 2097,
+       "w": 175,
+       "h": 265
+      },
+      "eds": {
+       "x": 1220,
+       "y": 2097,
+       "w": 175,
+       "h": 265
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.fr-ftr__inner > nav.fr-ftr__cols > div.fr-ftr__col"
+     },
+     "eds": {
+      "path": "div.footer-inner > nav.footer-cols > div.footer-col"
+     },
+     "rows": [
+      {
+       "key": "heading:company",
+       "role": "heading",
+       "text": "company",
+       "edsText": "company",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 175,
+        "h": 13
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 175,
+        "h": 13,
+        "sel": "h3#company",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/13/500",
+        "eds": "12/13/500"
+       }
+      },
+      {
+       "key": "link:our story",
+       "role": "link",
+       "text": "our story",
+       "edsText": "our story",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 29,
+        "w": 175,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 29,
+        "w": 175,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      },
+      {
+       "key": "link:sustainability",
+       "role": "link",
+       "text": "sustainability",
+       "edsText": "sustainability",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 65,
+        "w": 175,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 65,
+        "w": 175,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      },
+      {
+       "key": "link:fréscopa café",
+       "role": "link",
+       "text": "fréscopa café",
+       "edsText": "fréscopa café",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 101,
+        "w": 175,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 101,
+        "w": 175,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      },
+      {
+       "key": "link:careers",
+       "role": "link",
+       "text": "careers",
+       "edsText": "careers",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 138,
+        "w": 175,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 138,
+        "w": 175,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1419,
+       "y": 2097,
+       "w": 175,
+       "h": 265
+      },
+      "eds": {
+       "x": 1419,
+       "y": 2097,
+       "w": 175,
+       "h": 265
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.fr-ftr__inner > nav.fr-ftr__cols > div.fr-ftr__col"
+     },
+     "eds": {
+      "path": "div.footer-inner > nav.footer-cols > div.footer-col"
+     },
+     "rows": [
+      {
+       "key": "heading:support",
+       "role": "heading",
+       "text": "support",
+       "edsText": "support",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 175,
+        "h": 13
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 175,
+        "h": 13,
+        "sel": "h3#support",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/13/500",
+        "eds": "12/13/500"
+       }
+      },
+      {
+       "key": "link:contact us",
+       "role": "link",
+       "text": "contact us",
+       "edsText": "contact us",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 29,
+        "w": 175,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 29,
+        "w": 175,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      },
+      {
+       "key": "link:delivery & returns",
+       "role": "link",
+       "text": "delivery & returns",
+       "edsText": "delivery & returns",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 65,
+        "w": 175,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 65,
+        "w": 175,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      },
+      {
+       "key": "link:register your atelier",
+       "role": "link",
+       "text": "register your atelier",
+       "edsText": "register your atelier",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 101,
+        "w": 175,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 101,
+        "w": 175,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      },
+      {
+       "key": "link:help centre",
+       "role": "link",
+       "text": "help centre",
+       "edsText": "help centre",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 138,
+        "w": 175,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 138,
+        "w": 175,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1617,
+       "y": 2097,
+       "w": 175,
+       "h": 265
+      },
+      "eds": {
+       "x": 1617,
+       "y": 2097,
+       "w": 175,
+       "h": 265
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 15,
+  "within": 64,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

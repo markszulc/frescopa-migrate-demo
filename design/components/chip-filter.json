@@ -1,0 +1,46 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "chip-filter",
+  "title": "Chip filter",
+  "properties": [
+    {
+      "name": "chips",
+      "type": "list",
+      "required": true,
+      "part": "chip",
+      "description": "one list item per category label; the first item shows everything",
+      "of": [
+        {
+          "name": "label",
+          "type": "text",
+          "part": "label"
+        }
+      ]
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "bar",
+      "selector": ".chip-filter-bar"
+    },
+    {
+      "part": "chip",
+      "selector": ".chip-filter-bar li",
+      "repeats": true
+    },
+    {
+      "part": "label",
+      "selector": ".chip-filter-label"
+    }
+  ],
+  "looks": [
+    {
+      "name": "default",
+      "description": "row of outlined pills over a hairline; the pressed pill is burgundy on cream (0.25 s transition); filters the [data-cat] items after the bar"
+    },
+    {
+      "name": "sticky",
+      "description": "the bar is its own band, pinned under the 72px header (z 20) on paper with a hairline below and a 10px backdrop blur; chips padded 1rem top/bottom, no hairline under the list (machines)"
+    }
+  ]
+}

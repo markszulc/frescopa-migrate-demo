@@ -1,0 +1,75 @@
+{
+  "slug": "frescopa-atelier-cafe-html",
+  "type": "unique",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "photo-hero",
+    "closing-cta-band",
+    "media-split",
+    "card-grid"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "cf-hero",
+    "cf-sec",
+    "cf-sec",
+    "cf-sec",
+    "cf-sec",
+    "cf-sec",
+    "cf-cta"
+  ],
+  "canonShas": {
+    "header": "6954830f3676",
+    "footer": "1e269c1363e2",
+    "css": "122fd378525b"
+  },
+  "deviations": [],
+  "migrationDecisions": [
+    {
+      "kind": "main-wrapper",
+      "note": "render input wraps the gated prototype sections in <main style=display:contents> (source has no <main>); prototype untouched"
+    }
+  ],
+  "metadata": {
+    "title": "Come taste the whole of Fréscopa.",
+    "description": null,
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Come taste the whole of Fréscopa.",
+    "url": "https://markszulc.github.io/frescopa-atelier/cafe.html"
+  },
+  "migratedAt": "2026-12-10T00:52:32Z",
+  "designSha": "49ef1fad6a28",
+  "migrationJsonSha": "cd0228fe1b83",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "a4e9a65825f7",
+  "sourceProposedSha": "9c7fed8bb1a5",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [],
+  "gateEvidence": {},
+  "contentDeviations": [],
+  "assetsBundled": 10,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "index.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "coffee.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "frescopa-atelier/cafe.html",
+  "outputPathDefault": null,
+  "sidecar": "frescopa-atelier/cafe._meta.json",
+  "driverVersion": "1"
+}

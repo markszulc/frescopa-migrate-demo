@@ -1,0 +1,900 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-09T23:27:30.355Z",
+    "readArtifacts": [
+      "stardust/current/_computed-styles.json",
+      "stardust/current/pages/*.json",
+      "stardust/current/assets/css/**",
+      "stardust/replica/sizing.json"
+    ],
+    "synthesizedInputs": [],
+    "stardustVersion": "0.55.0",
+    "notes": [
+      "palette capped at 8 role colours; dropped/unranked: oklch(0.918 0.02 74)=#ece2d6 (2452); oklch(0.795 0.021 78)=#c4bbad (1130); oklch(0.945 0.016 80)=#f3ece1 (850); oklch(0.79 0.128 74)=#ebad54 (360); oklch(0.4 0.02 55)=#51453e (175); oklch(0.9466 0.02534 80.96)=#f6ecdb (118); oklch(0.282 0.02 50)=#322721 (105); oklch(0.74344 0.01352 72.4)=#b1aba3 (60); oklch(0.515 0.108 40)=#9a4f35 (30); oklch(0.9304 0.03596 80.24)=#f5e6ce (2)",
+      "named brand tokens outside the top 8: --amber=oklch(0.79 0.128 74)=#ebad54; --cream=oklch(0.945 0.016 80)=#f3ece1; --terracotta-deep=oklch(0.515 0.108 40)=#9a4f35; --burgundy-deep=oklch(0.275 0.082 26)=#481311; --teal=oklch(0.55 0.05 205)=#4d7a7f",
+      "colours are authored in oklch on the source (tokens/colors.css); hex values are exact sRGB conversions",
+      "home/index.html declares --font-display Playfair/DM Sans in shared/tokens.css but atelier.css overrides to Schibsted/Hanken; computed faces are Schibsted Grotesk + Hanken Grotesk on every page",
+      "two header implementations: header.header (home/index, atelier.css) and header.fr-hdr (design-system pages) — same nav and logo"
+    ]
+  },
+  "site": {
+    "name": "Fréscopa Atelier",
+    "tagline": "Every morning, perfected.",
+    "originUrl": "https://markszulc.github.io/frescopa-atelier/"
+  },
+  "origins": [
+    {
+      "origin": "https://markszulc.github.io",
+      "role": "primary",
+      "pagesCaptured": 7,
+      "contributedSignals": []
+    }
+  ],
+  "logo": {
+    "source": "img",
+    "sourceSelector": "header img.fr-hdr__logo--light / header img.header__logo--light (assets/frescopa-logo-light.svg); dark-on-light variant assets/frescopa-logo.svg",
+    "localPath": "stardust/current/assets/logo.svg",
+    "variants": {
+      "light": "stardust/current/assets/frescopa-logo-light.svg",
+      "dark": "stardust/current/assets/frescopa-logo.svg"
+    },
+    "format": "svg",
+    "intrinsicWidth": 1391,
+    "intrinsicHeight": 378,
+    "renderedHeight": 30,
+    "synthesized": false,
+    "synthesizedBasis": null
+  },
+  "favicon": {
+    "localPath": "stardust/current/assets/favicon.svg",
+    "source": "data: URI <link rel=icon>"
+  },
+  "palette": [
+    {
+      "role": "background",
+      "value": "#f8f5ee",
+      "oklch": "oklch(0.97 0.01 82)",
+      "occurrences": 89020,
+      "sourceSelectors": [
+        "body",
+        "#dc-root > div > div",
+        "#dc-root > div > div > section:nth-of-type(2)"
+      ],
+      "sources": [
+        "beverages.html",
+        "blog.html",
+        "cafe.html",
+        "index.html",
+        "landing.html",
+        "machines.html",
+        "/"
+      ],
+      "usedAs": [
+        "background"
+      ],
+      "token": "--paper"
+    },
+    {
+      "role": "surface",
+      "value": "#f3ede3",
+      "oklch": "oklch(0.948 0.015 78)",
+      "occurrences": 19632,
+      "sourceSelectors": [
+        "#dc-root > div > div > section:nth-of-type(1)",
+        "#dc-root > div > div > section:nth-of-type(3)",
+        "#dc-root > div > div > section:nth-of-type(1)"
+      ],
+      "sources": [
+        "beverages.html",
+        "blog.html",
+        "cafe.html",
+        "index.html",
+        "landing.html",
+        "machines.html",
+        "/"
+      ],
+      "usedAs": [
+        "background"
+      ],
+      "token": "--paper-2"
+    },
+    {
+      "role": "text-primary",
+      "value": "#2d221b",
+      "oklch": "oklch(0.262 0.021 52)",
+      "occurrences": 1070,
+      "sourceSelectors": [
+        "nav > a:nth-of-type(1)",
+        "nav > a:nth-of-type(2)",
+        "nav > a:nth-of-type(3)"
+      ],
+      "sources": [
+        "beverages.html",
+        "blog.html",
+        "cafe.html",
+        "index.html",
+        "landing.html",
+        "machines.html",
+        "/"
+      ],
+      "usedAs": [
+        "text"
+      ],
+      "token": "--ink"
+    },
+    {
+      "role": "heading",
+      "value": "#5f201e",
+      "oklch": "oklch(0.34 0.093 25)",
+      "occurrences": 1531,
+      "sourceSelectors": [
+        "#dc-root > div > div > section:nth-of-type(1) > div > h1",
+        "#dc-root > div > div > section:nth-of-type(2) > div > div > div:nth-of-type(2) > h2",
+        "#dc-root > div > div > section:nth-of-type(3) > div > div > div:nth-of-type(1) > h2"
+      ],
+      "sources": [
+        "beverages.html",
+        "blog.html",
+        "cafe.html",
+        "index.html",
+        "landing.html",
+        "machines.html",
+        "/"
+      ],
+      "usedAs": [
+        "text",
+        "background",
+        "border"
+      ],
+      "token": "--burgundy"
+    },
+    {
+      "role": "primary",
+      "value": "#ba6945",
+      "oklch": "oklch(0.605 0.116 44)",
+      "occurrences": 1529,
+      "sourceSelectors": [
+        "div > section:nth-of-type(2) > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div > a",
+        "div > section:nth-of-type(3) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div > a",
+        "div > section:nth-of-type(4) > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div > a"
+      ],
+      "sources": [
+        "beverages.html",
+        "blog.html",
+        "cafe.html",
+        "index.html",
+        "landing.html",
+        "machines.html",
+        "/"
+      ],
+      "usedAs": [
+        "background",
+        "text",
+        "border"
+      ],
+      "token": "--terracotta"
+    },
+    {
+      "role": "surface-dark",
+      "value": "#211914",
+      "oklch": "oklch(0.222 0.016 52)",
+      "occurrences": 10268,
+      "sourceSelectors": [
+        "#dc-root > div > div > section:nth-of-type(5)",
+        "footer",
+        "footer"
+      ],
+      "sources": [
+        "beverages.html",
+        "blog.html",
+        "cafe.html",
+        "index.html",
+        "landing.html",
+        "machines.html",
+        "/"
+      ],
+      "usedAs": [
+        "background"
+      ],
+      "token": "--charcoal"
+    },
+    {
+      "role": "text-secondary",
+      "value": "#5a4d45",
+      "oklch": "oklch(0.43 0.022 52)",
+      "occurrences": 2500,
+      "sourceSelectors": [
+        "#dc-root > div > div > section:nth-of-type(1) > div > p",
+        "#dc-root > div > div > section:nth-of-type(2) > div > div > div:nth-of-type(2) > p",
+        "div > div > section:nth-of-type(2) > div > div > div:nth-of-type(2) > div:nth-of-type(1) > span"
+      ],
+      "sources": [
+        "beverages.html",
+        "blog.html",
+        "cafe.html",
+        "index.html",
+        "landing.html",
+        "machines.html",
+        "/"
+      ],
+      "usedAs": [
+        "text"
+      ],
+      "token": "--ink-soft"
+    },
+    {
+      "role": "border",
+      "value": "#d8cdc3",
+      "oklch": "oklch(0.855 0.018 68)",
+      "occurrences": 1185,
+      "sourceSelectors": [
+        "#dc-root > div > div > section:nth-of-type(2) > div > div > div:nth-of-type(1)",
+        "div > section:nth-of-type(2) > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > span:nth-of-type(1)",
+        "div > section:nth-of-type(2) > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > span:nth-of-type(2)"
+      ],
+      "sources": [
+        "beverages.html",
+        "blog.html",
+        "cafe.html",
+        "index.html",
+        "landing.html",
+        "machines.html",
+        "/"
+      ],
+      "usedAs": [
+        "border"
+      ],
+      "token": "--line"
+    }
+  ],
+  "type": {
+    "headingFamily": {
+      "name": "Schibsted Grotesk",
+      "stack": "\"Schibsted Grotesk\", system-ui, sans-serif",
+      "weights": [
+        700,
+        800
+      ],
+      "sizes": [
+        "clamp(2.9rem, 1.7rem + 4.6vw, 5.4rem)",
+        "clamp(2.1rem, 1.45rem + 2.6vw, 3.5rem)",
+        "clamp(1.6rem, 1.25rem + 1.4vw, 2.3rem)",
+        "clamp(1.25rem, 1.08rem + 0.7vw, 1.6rem)"
+      ],
+      "measuredAt1440": {
+        "h1": "57.6–64px",
+        "h2": "56px",
+        "h3": "19.2–24px",
+        "h4": "25.6px"
+      },
+      "lineHeights": [
+        1.03,
+        1.08,
+        1.15
+      ],
+      "letterSpacing": [
+        "-0.02em"
+      ],
+      "sourceSelectors": [
+        "#main > section:nth-of-type(1) > div:nth-of-type(2) > h1",
+        "#intro > div > div:nth-of-type(1) > h2",
+        "#learn > div > div:nth-of-type(1) > h2"
+      ]
+    },
+    "bodyFamily": {
+      "name": "Hanken Grotesk",
+      "stack": "\"Hanken Grotesk\", system-ui, sans-serif",
+      "weights": [
+        400,
+        500,
+        600
+      ],
+      "sizes": [
+        "1.0625rem",
+        "clamp(1.125rem, 0.98rem + 0.5vw, 1.3125rem)",
+        "0.9375rem",
+        "0.75rem"
+      ],
+      "lineHeights": [
+        1.55,
+        1.62
+      ],
+      "letterSpacing": [
+        "normal",
+        "0.2em (eyebrows, uppercase)"
+      ],
+      "sourceSelectors": [
+        "#main > section:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(2)",
+        "#intro > div > div:nth-of-type(1) > p",
+        "#intro > div > div:nth-of-type(2) > p"
+      ]
+    },
+    "monoFamily": {
+      "name": "Hanken Grotesk",
+      "stack": "\"Hanken Grotesk\", system-ui, sans-serif",
+      "note": "--font-mono role is mapped to Hanken Grotesk (uppercase tracked labels)"
+    },
+    "scaleRatio": null,
+    "scaleAudit": {
+      "kind": "ad-hoc",
+      "ratios": [
+        1.14,
+        2.92,
+        0.75
+      ],
+      "matchedScale": null,
+      "note": "fluid clamp() scale per level; measured h1 64 / h2 56 / h4 25.6 / h3 19.2 at 1440"
+    },
+    "levels": {
+      "h1": {
+        "fontSize": 57.6,
+        "fontWeight": "800",
+        "count": 3,
+        "score": 199.53
+      },
+      "h2": {
+        "fontSize": 56,
+        "fontWeight": "800",
+        "count": 10,
+        "score": 354.18
+      },
+      "h3": {
+        "fontSize": 19.2,
+        "fontWeight": "700",
+        "count": 52,
+        "score": 242.29
+      },
+      "h4": {
+        "fontSize": 25.6,
+        "fontWeight": "800",
+        "count": 5,
+        "score": 114.49
+      }
+    },
+    "loadStrategy": "swap",
+    "files": [
+      {
+        "url": "https://fonts.googleapis.com/css2 (variable face, latin-ext)",
+        "family": "Hanken Grotesk",
+        "weight": "400",
+        "style": "italic",
+        "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-0",
+        "localPath": "stardust/current/assets/fonts/HankenGrotesk-italic-latin-ext.woff2",
+        "sourceCssRule": "@import fonts.googleapis.com/css2?family=Hanken+Grotesk…&family=Schibsted+Grotesk… (tokens/fonts.css; <link> on index.html)",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2 (variable face, latin)",
+        "family": "Hanken Grotesk",
+        "weight": "400",
+        "style": "italic",
+        "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02D",
+        "localPath": "stardust/current/assets/fonts/HankenGrotesk-italic-latin.woff2",
+        "sourceCssRule": "@import fonts.googleapis.com/css2?family=Hanken+Grotesk…&family=Schibsted+Grotesk… (tokens/fonts.css; <link> on index.html)",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2 (variable face, latin-ext)",
+        "family": "Hanken Grotesk",
+        "weight": "500",
+        "style": "italic",
+        "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-0",
+        "localPath": "stardust/current/assets/fonts/HankenGrotesk-italic-latin-ext.woff2",
+        "sourceCssRule": "@import fonts.googleapis.com/css2?family=Hanken+Grotesk…&family=Schibsted+Grotesk… (tokens/fonts.css; <link> on index.html)",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2 (variable face, latin)",
+        "family": "Hanken Grotesk",
+        "weight": "500",
+        "style": "italic",
+        "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02D",
+        "localPath": "stardust/current/assets/fonts/HankenGrotesk-italic-latin.woff2",
+        "sourceCssRule": "@import fonts.googleapis.com/css2?family=Hanken+Grotesk…&family=Schibsted+Grotesk… (tokens/fonts.css; <link> on index.html)",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2 (variable face, latin-ext)",
+        "family": "Hanken Grotesk",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-0",
+        "localPath": "stardust/current/assets/fonts/HankenGrotesk-normal-latin-ext.woff2",
+        "sourceCssRule": "@import fonts.googleapis.com/css2?family=Hanken+Grotesk…&family=Schibsted+Grotesk… (tokens/fonts.css; <link> on index.html)",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2 (variable face, latin)",
+        "family": "Hanken Grotesk",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02D",
+        "localPath": "stardust/current/assets/fonts/HankenGrotesk-normal-latin.woff2",
+        "sourceCssRule": "@import fonts.googleapis.com/css2?family=Hanken+Grotesk…&family=Schibsted+Grotesk… (tokens/fonts.css; <link> on index.html)",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2 (variable face, latin-ext)",
+        "family": "Hanken Grotesk",
+        "weight": "500",
+        "style": "normal",
+        "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-0",
+        "localPath": "stardust/current/assets/fonts/HankenGrotesk-normal-latin-ext.woff2",
+        "sourceCssRule": "@import fonts.googleapis.com/css2?family=Hanken+Grotesk…&family=Schibsted+Grotesk… (tokens/fonts.css; <link> on index.html)",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2 (variable face, latin)",
+        "family": "Hanken Grotesk",
+        "weight": "500",
+        "style": "normal",
+        "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02D",
+        "localPath": "stardust/current/assets/fonts/HankenGrotesk-normal-latin.woff2",
+        "sourceCssRule": "@import fonts.googleapis.com/css2?family=Hanken+Grotesk…&family=Schibsted+Grotesk… (tokens/fonts.css; <link> on index.html)",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2 (variable face, latin-ext)",
+        "family": "Hanken Grotesk",
+        "weight": "600",
+        "style": "normal",
+        "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-0",
+        "localPath": "stardust/current/assets/fonts/HankenGrotesk-normal-latin-ext.woff2",
+        "sourceCssRule": "@import fonts.googleapis.com/css2?family=Hanken+Grotesk…&family=Schibsted+Grotesk… (tokens/fonts.css; <link> on index.html)",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2 (variable face, latin)",
+        "family": "Hanken Grotesk",
+        "weight": "600",
+        "style": "normal",
+        "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02D",
+        "localPath": "stardust/current/assets/fonts/HankenGrotesk-normal-latin.woff2",
+        "sourceCssRule": "@import fonts.googleapis.com/css2?family=Hanken+Grotesk…&family=Schibsted+Grotesk… (tokens/fonts.css; <link> on index.html)",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2 (variable face, latin-ext)",
+        "family": "Hanken Grotesk",
+        "weight": "700",
+        "style": "normal",
+        "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-0",
+        "localPath": "stardust/current/assets/fonts/HankenGrotesk-normal-latin-ext.woff2",
+        "sourceCssRule": "@import fonts.googleapis.com/css2?family=Hanken+Grotesk…&family=Schibsted+Grotesk… (tokens/fonts.css; <link> on index.html)",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2 (variable face, latin)",
+        "family": "Hanken Grotesk",
+        "weight": "700",
+        "style": "normal",
+        "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02D",
+        "localPath": "stardust/current/assets/fonts/HankenGrotesk-normal-latin.woff2",
+        "sourceCssRule": "@import fonts.googleapis.com/css2?family=Hanken+Grotesk…&family=Schibsted+Grotesk… (tokens/fonts.css; <link> on index.html)",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2 (variable face, latin-ext)",
+        "family": "Schibsted Grotesk",
+        "weight": "500",
+        "style": "italic",
+        "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-0",
+        "localPath": "stardust/current/assets/fonts/SchibstedGrotesk-italic-latin-ext.woff2",
+        "sourceCssRule": "@import fonts.googleapis.com/css2?family=Hanken+Grotesk…&family=Schibsted+Grotesk… (tokens/fonts.css; <link> on index.html)",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2 (variable face, latin)",
+        "family": "Schibsted Grotesk",
+        "weight": "500",
+        "style": "italic",
+        "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02D",
+        "localPath": "stardust/current/assets/fonts/SchibstedGrotesk-italic-latin.woff2",
+        "sourceCssRule": "@import fonts.googleapis.com/css2?family=Hanken+Grotesk…&family=Schibsted+Grotesk… (tokens/fonts.css; <link> on index.html)",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2 (variable face, latin-ext)",
+        "family": "Schibsted Grotesk",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-0",
+        "localPath": "stardust/current/assets/fonts/SchibstedGrotesk-normal-latin-ext.woff2",
+        "sourceCssRule": "@import fonts.googleapis.com/css2?family=Hanken+Grotesk…&family=Schibsted+Grotesk… (tokens/fonts.css; <link> on index.html)",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2 (variable face, latin)",
+        "family": "Schibsted Grotesk",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02D",
+        "localPath": "stardust/current/assets/fonts/SchibstedGrotesk-normal-latin.woff2",
+        "sourceCssRule": "@import fonts.googleapis.com/css2?family=Hanken+Grotesk…&family=Schibsted+Grotesk… (tokens/fonts.css; <link> on index.html)",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2 (variable face, latin-ext)",
+        "family": "Schibsted Grotesk",
+        "weight": "500",
+        "style": "normal",
+        "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-0",
+        "localPath": "stardust/current/assets/fonts/SchibstedGrotesk-normal-latin-ext.woff2",
+        "sourceCssRule": "@import fonts.googleapis.com/css2?family=Hanken+Grotesk…&family=Schibsted+Grotesk… (tokens/fonts.css; <link> on index.html)",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2 (variable face, latin)",
+        "family": "Schibsted Grotesk",
+        "weight": "500",
+        "style": "normal",
+        "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02D",
+        "localPath": "stardust/current/assets/fonts/SchibstedGrotesk-normal-latin.woff2",
+        "sourceCssRule": "@import fonts.googleapis.com/css2?family=Hanken+Grotesk…&family=Schibsted+Grotesk… (tokens/fonts.css; <link> on index.html)",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2 (variable face, latin-ext)",
+        "family": "Schibsted Grotesk",
+        "weight": "600",
+        "style": "normal",
+        "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-0",
+        "localPath": "stardust/current/assets/fonts/SchibstedGrotesk-normal-latin-ext.woff2",
+        "sourceCssRule": "@import fonts.googleapis.com/css2?family=Hanken+Grotesk…&family=Schibsted+Grotesk… (tokens/fonts.css; <link> on index.html)",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2 (variable face, latin)",
+        "family": "Schibsted Grotesk",
+        "weight": "600",
+        "style": "normal",
+        "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02D",
+        "localPath": "stardust/current/assets/fonts/SchibstedGrotesk-normal-latin.woff2",
+        "sourceCssRule": "@import fonts.googleapis.com/css2?family=Hanken+Grotesk…&family=Schibsted+Grotesk… (tokens/fonts.css; <link> on index.html)",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2 (variable face, latin-ext)",
+        "family": "Schibsted Grotesk",
+        "weight": "700",
+        "style": "normal",
+        "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-0",
+        "localPath": "stardust/current/assets/fonts/SchibstedGrotesk-normal-latin-ext.woff2",
+        "sourceCssRule": "@import fonts.googleapis.com/css2?family=Hanken+Grotesk…&family=Schibsted+Grotesk… (tokens/fonts.css; <link> on index.html)",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2 (variable face, latin)",
+        "family": "Schibsted Grotesk",
+        "weight": "700",
+        "style": "normal",
+        "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02D",
+        "localPath": "stardust/current/assets/fonts/SchibstedGrotesk-normal-latin.woff2",
+        "sourceCssRule": "@import fonts.googleapis.com/css2?family=Hanken+Grotesk…&family=Schibsted+Grotesk… (tokens/fonts.css; <link> on index.html)",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2 (variable face, latin-ext)",
+        "family": "Schibsted Grotesk",
+        "weight": "800",
+        "style": "normal",
+        "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-0",
+        "localPath": "stardust/current/assets/fonts/SchibstedGrotesk-normal-latin-ext.woff2",
+        "sourceCssRule": "@import fonts.googleapis.com/css2?family=Hanken+Grotesk…&family=Schibsted+Grotesk… (tokens/fonts.css; <link> on index.html)",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2 (variable face, latin)",
+        "family": "Schibsted Grotesk",
+        "weight": "800",
+        "style": "normal",
+        "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02D",
+        "localPath": "stardust/current/assets/fonts/SchibstedGrotesk-normal-latin.woff2",
+        "sourceCssRule": "@import fonts.googleapis.com/css2?family=Hanken+Grotesk…&family=Schibsted+Grotesk… (tokens/fonts.css; <link> on index.html)",
+        "licensingFlag": "open"
+      }
+    ]
+  },
+  "spacing": {
+    "baseUnit": 4,
+    "scale": [
+      4,
+      8,
+      12,
+      16,
+      24,
+      40,
+      64,
+      96
+    ],
+    "sectionPadding": "clamp(4.5rem, 3rem + 6vw, 9.5rem)",
+    "sectionPaddingAt1440": "134.4px (measured 72–166px per section)",
+    "containerMaxWidth": "1120px",
+    "containerWide": "1320px",
+    "containerNarrow": "760px",
+    "gutter": "clamp(1.25rem, 0.4rem + 3vw, 3rem)",
+    "gridGap": "80px",
+    "gridGapSource": "atelier.css gap: clamp(2rem, 6vw, 5rem) (5 rules) at 1440"
+  },
+  "motifs": {
+    "borderRadius": {
+      "primary": "22px",
+      "secondary": "32px",
+      "pill": "999px",
+      "primarySources": [
+        "#feed > div > div:nth-of-type(2) > article:nth-of-type(1)",
+        "#feed > div > div:nth-of-type(2) > article:nth-of-type(2)",
+        "#feed > div > div:nth-of-type(2) > article:nth-of-type(3)",
+        "#dc-root > div > div > section:nth-of-type(3) > div > div:nth-of-type(2) > a:nth-of-type(1) > div",
+        "#dc-root > div > div > section:nth-of-type(3) > div > div:nth-of-type(2) > a:nth-of-type(2) > div"
+      ],
+      "occurrences": {
+        "999px": 318,
+        "22px": 116,
+        "50%": 101,
+        "32px": 42,
+        "11px": 28,
+        "14px": 18,
+        "8px": 4
+      }
+    },
+    "shadows": [
+      {
+        "value": "0 1px 2px oklch(0.3 0.03 50 / 0.06), 0 2px 8px oklch(0.3 0.03 50 / 0.05)",
+        "uses": "buttons",
+        "token": "--shadow-sm",
+        "count": 36
+      },
+      {
+        "value": "0 4px 14px oklch(0.3 0.03 50 / 0.07), 0 14px 34px oklch(0.3 0.03 50 / 0.08)",
+        "uses": "cards",
+        "token": "--shadow-md",
+        "count": 58
+      },
+      {
+        "value": "0 14px 34px oklch(0.26 0.03 50 / 0.10), 0 34px 80px oklch(0.26 0.03 50 / 0.13)",
+        "uses": "modals",
+        "token": "--shadow-lg",
+        "count": 13
+      }
+    ],
+    "gradients": [
+      {
+        "value": "linear-gradient(92deg, oklch(0.16 0.02 40 / 0.8) 0%, oklch(0.16 0.02 40 / 0.42) 46%, rgba(0, 0, 0, 0) 78%)",
+        "uses": "hero-photo-scrim",
+        "source": {
+          "url": "https://markszulc.github.io/frescopa-atelier/",
+          "selector": "#cafe > div:nth-of-type(1) > div"
+        }
+      },
+      {
+        "value": "linear-gradient(92deg, oklch(0.18 0.02 45 / 0.82) 0%, oklch(0.18 0.02 45 / 0.5) 34%, rgba(0, 0, 0, 0) 64%), linear-gradient(0deg, oklch(0.16 0.02 45 / 0.6) 0%, rgba(0, 0, 0, 0) 42%), linear-gradient(oklch(0.16 0.02 45 / 0.4) 0%, rgba(0, 0,…",
+        "uses": "hero-photo-scrim",
+        "source": {
+          "url": "https://markszulc.github.io/frescopa-atelier/",
+          "selector": "#main > section:nth-of-type(1) > div:nth-of-type(1) > div"
+        }
+      },
+      {
+        "value": "linear-gradient(0deg, oklch(0.16 0.02 45 / 0.5), oklch(0.16 0.02 45 / 0.15))",
+        "uses": "hero-photo-scrim",
+        "source": {
+          "url": "https://markszulc.github.io/frescopa-atelier/landing.html",
+          "selector": "#dc-root > div > div > section:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div"
+        }
+      },
+      {
+        "value": "linear-gradient(90deg, oklch(0.18 0.02 45 / 0.8) 0%, oklch(0.18 0.02 45 / 0.42) 46%, rgba(0, 0, 0, 0) 74%)",
+        "uses": "hero-photo-scrim",
+        "source": {
+          "url": "https://markszulc.github.io/frescopa-atelier/landing.html",
+          "selector": "#dc-root > div > div > section:nth-of-type(6) > div:nth-of-type(1)"
+        }
+      },
+      {
+        "value": "linear-gradient(90deg, rgba(30, 18, 15, 0.82) 0%, rgba(30, 18, 15, 0.5) 45%, rgba(30, 18, 15, 0.15) 100%)",
+        "uses": "hero-photo-scrim",
+        "source": {
+          "url": "https://markszulc.github.io/frescopa-atelier/cafe.html",
+          "selector": "#dc-root > div > div > section:nth-of-type(1) > div:nth-of-type(1)"
+        }
+      }
+    ],
+    "patterns": [
+      {
+        "name": "hero-with-image",
+        "evidence": "full-bleed photo hero with left scrim on home, landing, cafe"
+      },
+      {
+        "name": "eyebrow-headline",
+        "evidence": "uppercase tracked terracotta eyebrow above every h2 (all pages)"
+      },
+      {
+        "name": "card-grid",
+        "evidence": "3-up cards on home feed, blog grid, cafe events/locations, machines product cards"
+      },
+      {
+        "name": "media-split",
+        "evidence": "image + copy alternating rows on beverages (3) and cafe experience (3)"
+      },
+      {
+        "name": "cta-band",
+        "evidence": "dark charcoal closing band with amber radial glow on home, landing, beverages, cafe"
+      },
+      {
+        "name": "footer-mega",
+        "evidence": "3-column link footer + newsletter on every page"
+      },
+      {
+        "name": "chip-filter",
+        "evidence": "pill filter chips on blog and machines"
+      }
+    ]
+  },
+  "componentStyle": {
+    "buttons": {
+      "primary": {
+        "background": "#ba6945",
+        "color": "#f3ece1",
+        "borderRadius": "999px",
+        "padding": "14.25px 24px",
+        "fontWeight": 600,
+        "fontSize": "15px",
+        "shadow": null,
+        "hoverDelta": "background → --terracotta-deep #9a4f35, shadow-md",
+        "source": "#main > section:nth-of-type(1) > div:nth-of-type(2) > div > a:nth-of-type(1)"
+      },
+      "secondary": {
+        "background": "#f8f5ee",
+        "color": "#5f201e",
+        "borderRadius": "999px",
+        "padding": "14.25px 24px",
+        "fontWeight": 600,
+        "shadow": "0 1px 2px oklch(0.3 0.03 50 / 0.06), 0 2px 8px oklch(0.3 0.03 50 / 0.05)",
+        "source": "#cafe > div:nth-of-type(2) > a"
+      },
+      "ghost": {
+        "background": "transparent",
+        "color": "#f3ece1",
+        "border": "1px solid oklch(0.945 0.016 80 / 0.42)",
+        "borderRadius": "999px",
+        "padding": "14.25px 24px",
+        "fontWeight": 600,
+        "source": "#main > section:nth-of-type(1) > div:nth-of-type(2) > div > a:nth-of-type(2)"
+      }
+    },
+    "dualCTAPattern": "primary-then-ghost",
+    "cards": {
+      "background": "#f8f5ee",
+      "borderRadius": "22px",
+      "padding": "24px",
+      "shadow": "0 4px 14px oklch(0.3 0.03 50 / 0.07), 0 14px 34px oklch(0.3 0.03 50 / 0.08)",
+      "border": null,
+      "source": "#feed > div > div:nth-of-type(2) > article:nth-of-type(1)"
+    },
+    "inputs": {
+      "borderRadius": "999px",
+      "padding": "12px 20px",
+      "border": "1px solid #51453e",
+      "background": "#322721",
+      "focusRing": "2px solid #ba6945",
+      "source": "footer #email"
+    }
+  },
+  "systemComponents": [
+    {
+      "name": "site-header",
+      "kind": "header",
+      "occurrences": 7,
+      "headingSequence": [],
+      "ctaLabels": [
+        "The Atelier",
+        "Machines",
+        "Beverages",
+        "Café",
+        "Journal"
+      ],
+      "exampleSlug": "frescopa-atelier-blog-html",
+      "exampleSelector": "header.fr-hdr",
+      "examplePages": [
+        "frescopa-atelier",
+        "frescopa-atelier-index-html",
+        "frescopa-atelier-landing-html",
+        "frescopa-atelier-blog-html",
+        "frescopa-atelier-machines-html",
+        "frescopa-atelier-beverages-html",
+        "frescopa-atelier-cafe-html"
+      ],
+      "note": "fixed; transparent over dark heroes (light logo), paper fill once scrolled (is-scrolled); search, account, bag icon buttons"
+    },
+    {
+      "name": "site-footer",
+      "kind": "footer",
+      "occurrences": 7,
+      "headingSequence": [
+        "Shop",
+        "Company",
+        "Support"
+      ],
+      "ctaLabels": [
+        "Sign up"
+      ],
+      "exampleSlug": "frescopa-atelier-blog-html",
+      "exampleSelector": "footer",
+      "examplePages": [
+        "frescopa-atelier",
+        "frescopa-atelier-index-html",
+        "frescopa-atelier-landing-html",
+        "frescopa-atelier-blog-html",
+        "frescopa-atelier-machines-html",
+        "frescopa-atelier-beverages-html",
+        "frescopa-atelier-cafe-html"
+      ]
+    },
+    {
+      "name": "closing-cta-band",
+      "kind": "cta-band",
+      "occurrences": 4,
+      "headingSequence": [
+        "Taste the whole range at a café.",
+        "The kettle’s on. The door’s open."
+      ],
+      "ctaLabels": [],
+      "exampleSlug": "frescopa-atelier-beverages-html",
+      "exampleSelector": "#dc-root > div > div > section:nth-of-type(5)",
+      "examplePages": [
+        "frescopa-atelier",
+        "frescopa-atelier-landing-html",
+        "frescopa-atelier-beverages-html",
+        "frescopa-atelier-cafe-html"
+      ]
+    }
+  ],
+  "iconFont": null,
+  "voice": {
+    "heroHeadline": "Every morning, perfected.",
+    "heroSubcopy": "The first Fréscopa machine with a feel for your mornings. It learns what you love, softens or sharpens to match your mood, and quietly takes care of the rest. Barista craft, kept warm by a little intelligence.",
+    "heroImage": {
+      "url": "https://markszulc.github.io/frescopa-atelier/assets/images/hero-machine.jpg",
+      "alt": "The Fréscopa Atelier on a sunlit kitchen counter, steam rising from a freshly pulled cup.",
+      "source": "img",
+      "domPath": "#main > section:nth-of-type(1)",
+      "localPath": null,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 900
+      }
+    },
+    "heroMedium": null,
+    "primaryCTALabel": "Meet your coffee agent →",
+    "ctaSamples": [
+      "Meet your coffee agent →",
+      "Explore taste profiles",
+      "See how it learns →",
+      "Find a café near you →",
+      "Order the Atelier"
+    ],
+    "navItems": [
+      "The Atelier",
+      "Machines",
+      "Beverages",
+      "Café",
+      "Journal"
+    ],
+    "footerHeadings": [
+      "Shop",
+      "Company",
+      "Support"
+    ],
+    "firstParagraph": "The first Fréscopa machine with a feel for your mornings. It learns what you love, softens or sharpens to match your mood, and quietly takes care of the rest. Barista craft, kept warm by a little intelligence.",
+    "tone": {
+      "guess": "professional-warm",
+      "evidence": "short sensory sentences, second-person address, gentle wit (\"It reads the room. And the calendar.\"), British spelling (favourites, flavour)"
+    }
+  },
+  "crossPromo": null,
+  "register": "brand"
+}

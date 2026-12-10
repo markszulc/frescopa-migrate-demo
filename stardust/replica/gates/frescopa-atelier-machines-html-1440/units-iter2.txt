@@ -1,0 +1,96 @@
+origin: cached frescopa-atelier-machines-html-1440-units (2026-12-10T00:19:28.239Z)
+unit-geometry @ 1440px, tol 4px — https://markszulc.github.io/frescopa-atelier/machines.html vs http://localhost:8791/frescopa-atelier-machines-html-proposed.html
+unit 1 of ds-footer-col (required) .fr-ftr__cols > .fr-ftr__col=.footer__cols > .footer__col: origin 660,3826 175×265 vs served 660,3826 175×265 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "shop" | 0,0 175×13 | 0,0 175×13 | 0 | 0 | 0 | 0 | ✓ |
+| link "coffee" | 0,29 175×36 | 0,29 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "tea" | 0,65 175×36 | 0,65 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "cold-pressed juice" | 0,101 175×36 | 0,101 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "machines" | 0,138 175×36 | 0,138 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "accessories" | 0,174 175×36 | 0,174 175×36 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of ds-footer-col (required) .fr-ftr__cols > .fr-ftr__col=.footer__cols > .footer__col: origin 859,3826 175×265 vs served 859,3826 175×265 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "company" | 0,0 175×13 | 0,0 175×13 | 0 | 0 | 0 | 0 | ✓ |
+| link "our story" | 0,29 175×36 | 0,29 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "sustainability" | 0,65 175×36 | 0,65 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "fréscopa café" | 0,101 175×36 | 0,101 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "careers" | 0,138 175×36 | 0,138 175×36 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of ds-footer-col (required) .fr-ftr__cols > .fr-ftr__col=.footer__cols > .footer__col: origin 1057,3826 175×265 vs served 1057,3826 175×265 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "support" | 0,0 175×13 | 0,0 175×13 | 0 | 0 | 0 | 0 | ✓ |
+| link "contact us" | 0,29 175×36 | 0,29 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "delivery & returns" | 0,65 175×36 | 0,65 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "register your atelier" | 0,101 175×36 | 0,101 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "help centre" | 0,138 175×36 | 0,138 175×36 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of machines-chip (required) section:nth-of-type(2) button=.mx-filter__bar > .chip: origin 208,406 119×41 vs served 208,406 119×41 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "all machines" | 19,11 82×18 | 19,11 82×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of machines-chip (required) section:nth-of-type(2) button=.mx-filter__bar > .chip: origin 337,406 116×41 vs served 337,406 116×41 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "bean-to-cup" | 19,11 79×18 | 19,11 79×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of machines-chip (required) section:nth-of-type(2) button=.mx-filter__bar > .chip: origin 462,406 96×41 vs served 462,406 96×41 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "espresso" | 19,11 59×18 | 19,11 59×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of machines-chip (required) section:nth-of-type(2) button=.mx-filter__bar > .chip: origin 568,406 71×41 vs served 568,406 71×41 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "filter" | 19,11 34×18 | 19,11 34×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 5 of machines-chip (required) section:nth-of-type(2) button=.mx-filter__bar > .chip: origin 648,406 104×41 vs served 648,406 104×41 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "cold brew" | 19,11 67×18 | 19,11 67×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of machines-card (required) section:nth-of-type(4) article=section:nth-of-type(4) .mx-card: origin 208,1803 322×460 vs served 208,1803 322×460 → Δx 0 Δy 0 Δw 0 Δh 0; 13 elements: 13 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div#1" | 1,1 320×240 | 1,1 320×240 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.frame#1" | 1,1 320×240 | 1,1 320×240 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.ring#1" | 1,1 320×240 | 1,1 320×240 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 147,96 28×28 | 147,96 28×28 | 0 | 0 | 0 | 0 | ✓ |
+| text "the barista" | 128,130 66×17 | 128,130 66×17 | 0 | 0 | 0 | 0 | ✓ |
+| text "espresso" | 23,263 62×14 | 23,263 62×14 | 0 | 0 | 0 | 0 | ✓ |
+| heading "the barista" | 23,288 275×28 | 23,288 275×28 | 0 | 0 | 0 | 0 | ✓ |
+| text "a hands-on machine for the morning r" | 23,324 185×43 | 23,324 185×43 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div#2" | 23,389 275×48 | 23,389 275×48 | 0 | 0 | 0 | 0 | ✓ |
+| text "$899" | 23,407 50×25 | 23,407 50×25 | 0 | 0 | 0 | 0 | ✓ |
+| link "join the list →" | 208,408 91×24 | 208,408 91×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "join the list" | 208,408 71×22 | 208,408 71×22 | 0 | 0 | 0 | 0 | ✓ |
+| text "→" | 285,408 14×22 | 285,408 14×22 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of machines-card (required) section:nth-of-type(4) article=section:nth-of-type(4) .mx-card: origin 559,1803 322×460 vs served 559,1803 322×460 → Δx 0 Δy 0 Δw 0 Δh 0; 13 elements: 13 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div#1" | 1,1 320×240 | 1,1 320×240 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.frame#1" | 1,1 320×240 | 1,1 320×240 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.ring#1" | 1,1 320×240 | 1,1 320×240 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 147,96 28×28 | 147,96 28×28 | 0 | 0 | 0 | 0 | ✓ |
+| text "the everyday" | 124,130 75×17 | 124,130 75×17 | 0 | 0 | 0 | 0 | ✓ |
+| text "espresso" | 23,263 62×14 | 23,263 62×14 | 0 | 0 | 0 | 0 | ✓ |
+| heading "the everyday" | 23,288 275×28 | 23,288 275×28 | 0 | 0 | 0 | 0 | ✓ |
+| text "honest espresso, every single mornin" | 23,324 262×20 | 23,324 262×20 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div#2" | 23,389 275×48 | 23,389 275×48 | 0 | 0 | 0 | 0 | ✓ |
+| text "$499" | 23,407 50×25 | 23,407 50×25 | 0 | 0 | 0 | 0 | ✓ |
+| link "join the list →" | 208,408 91×24 | 208,408 91×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "join the list" | 208,408 71×22 | 208,408 71×22 | 0 | 0 | 0 | 0 | ✓ |
+| text "→" | 285,408 14×22 | 285,408 14×22 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of machines-feature-point (required) section:nth-of-type(3) article li=.mx-points > li: origin 762,994 428×24 vs served 762,994 428×24 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "→" | 0,0 16×24 | 0,0 16×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "learns your taste cup by cup, no dia" | 25,1 295×21 | 25,1 295×21 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of machines-feature-point (required) section:nth-of-type(3) article li=.mx-points > li: origin 762,1026 428×24 vs served 762,1026 428×24 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "→" | 0,0 16×24 | 0,0 16×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "reads your calendar and mood to pace" | 25,1 364×21 | 25,1 364×21 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of machines-feature-point (required) section:nth-of-type(3) article li=.mx-points > li: origin 762,1059 428×24 vs served 762,1059 428×24 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "→" | 0,0 16×24 | 0,0 16×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "reorders beans before you run out" | 25,1 244×21 | 25,1 244×21 | 0 | 0 | 0 | 0 | ✓ |
+Units: 13 compared; elements within 53, off 0, hidden 0, missing 0 → PASS
+json → stardust/replica/gates/frescopa-atelier-machines-html-1440/units-iter2.json

@@ -1,0 +1,15 @@
+{
+ "pages": 6,
+ "vendors": [
+  {
+   "host": "markszulc.github.io",
+   "pages": 6,
+   "firstParty": true,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  }
+ ],
+ "inline": {},
+ "cspHosts": []
+}

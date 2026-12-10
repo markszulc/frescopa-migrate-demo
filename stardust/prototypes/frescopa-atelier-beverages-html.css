@@ -1,0 +1,45 @@
+/* Beverages (category) — archetype-only sections; shared layers come from canon.css. */
+.page-intro--bev h1 { max-width: 18ch; }
+.page-intro--bev .page-intro__lede { max-width: 56ch; }
+
+.bev-row { background: var(--paper); padding: clamp(2.8rem, 2rem + 3vw, 4.5rem) 0; }
+.bev-row--alt { background: var(--paper-2); }
+.bev-row__grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: clamp(1.8rem, 1rem + 3vw, 3.8rem); align-items: center;
+}
+.bev-row__media {
+  border-radius: var(--r-xl); overflow: hidden; border: 1px solid var(--line);
+  box-shadow: var(--shadow-md); aspect-ratio: 5 / 4; background: var(--paper-3);
+}
+.bev-row__media img { width: 100%; height: 100%; object-fit: cover; }
+.bev-row__media--second { order: 2; }
+.bev-row__body { display: flex; flex-direction: column; gap: 0.9rem; }
+.bev-row__body--first { order: 1; }
+.bev-row__eyebrow { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.72rem; color: var(--terracotta); }
+.bev-row__title { font-family: var(--font-display); font-weight: 800; letter-spacing: -0.02em; font-size: clamp(1.8rem, 1.3rem + 1.8vw, 2.7rem); color: var(--burgundy); line-height: 1.08; margin: 0; }
+.bev-row__text { color: var(--ink-soft); font-size: 1.06rem; line-height: 1.65; margin: 0; }
+.bev-row__picks { display: flex; flex-direction: column; gap: 0.6rem; margin-top: 0.4rem; }
+.bev-row__label { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.66rem; color: var(--ink-soft); }
+.bev-row__chips { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.bev-chip { font-size: 0.9rem; color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-pill); padding: 0.42rem 0.9rem; }
+.bev-row__foot { display: flex; align-items: center; gap: 1.2rem; flex-wrap: wrap; margin-top: 1rem; }
+.bev-row__meta { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.68rem; color: var(--ink-soft); }
+.bev-row .btn, .bev-cta .btn { line-height: 1; transition: transform var(--dur-1) var(--ease-quint), background-color var(--dur-1) var(--ease-quint), box-shadow var(--dur-1) var(--ease-quint), color var(--dur-1) var(--ease-quint), border-color var(--dur-1) var(--ease-quint); }
+.bev-row .btn:active, .bev-cta .btn:active { transform: translateY(0); }
+
+.bev-cta { position: relative; background: var(--charcoal); overflow: hidden; padding: clamp(3.5rem, 2.5rem + 4vw, 6rem) 0; }
+.bev-cta__glow {
+  position: absolute; top: -20%; right: -10%; width: 55%; height: 140%; pointer-events: none;
+  background: radial-gradient(circle, color-mix(in oklch, var(--amber) 24%, transparent) 0%, transparent 62%);
+}
+.bev-cta__inner { position: relative; text-align: center; }
+.bev-cta__eyebrow { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.16em; font-size: 0.74rem; color: var(--amber); }
+.bev-cta__title { font-family: var(--font-display); font-weight: 800; letter-spacing: -0.02em; font-size: clamp(1.9rem, 1.4rem + 2.4vw, 3rem); color: var(--cream); margin: 1rem auto 0; max-width: 20ch; line-height: 1.06; }
+.bev-cta__text { color: rgba(255, 248, 240, 0.82); font-size: 1.08rem; line-height: 1.6; margin: 1rem auto 0; max-width: 44ch; }
+.bev-cta__action { margin-top: 1.7rem; }
+
+/* The design-system pages declare no smooth scrolling (home's atelier.css does). */
+html { scroll-behavior: auto; }
+/* Source: the global `a:hover { color: var(--terracotta-deep) }` outranks .fr-btn's colour, so button text darkens on hover. */
+.bev-row a.btn:hover, .bev-cta a.btn:hover { color: var(--terracotta-deep); }

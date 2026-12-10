@@ -1,0 +1,11 @@
+{
+  "writtenBy": "gate.sh --gate-against-baseline",
+  "origin": "baseline",
+  "url": "https://markszulc.github.io/frescopa-atelier/machines.html",
+  "width": 1440,
+  "at": "2026-12-10T00:18:06.925Z",
+  "originBaseline": {
+    "capturedAt": "2026-12-10T00:18:06.925Z",
+    "height": 4234
+  }
+}

@@ -1,0 +1,466 @@
+[live-session] waiting to pace live navigations to markszulc.github.io (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 795 ms
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/frescopa-atelier-machines-html-360/vdiff-iter2/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 1000,
+  "textLen": 2500,
+  "images": [
+   {
+    "src": "frescopa-logo-light.svg",
+    "natural": "1391x378",
+    "rendered": "110x30",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa-logo.svg",
+    "natural": "1391x378",
+    "rendered": "110x30",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hero-machine.jpg",
+    "natural": "1408x768",
+    "rendered": "320x340",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa-logo-light.svg",
+    "natural": "1391x378",
+    "rendered": "140x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Made in the workshop.",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "35.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "The thinking machines",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "27.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Atelier",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "30.4px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Atelier Mini",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "21.6px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "For the hands-on ritual",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "27.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Barista",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "24px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Everyday",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "24px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Slow and even",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "27.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Slow Pour",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "27.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Ready by morning",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "27.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Carafe",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "27.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Shop",
+    "color": "oklch(0.79 0.128 74)",
+    "fontSize": "11.52px",
+    "family": "Hanken Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "color": "oklch(0.79 0.128 74)",
+    "fontSize": "11.52px",
+    "family": "Hanken Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Support",
+    "color": "oklch(0.79 0.128 74)",
+    "fontSize": "11.52px",
+    "family": "Hanken Grotesk",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "/",
+    "color": "oklch(0.43 0.022 52)"
+   },
+   {
+    "text": "Machines",
+    "color": "oklch(0.262 0.021 52)"
+   },
+   {
+    "text": "Bean-to-cup · Premium",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "How they differ",
+    "color": "oklch(0.43 0.022 52)"
+   },
+   {
+    "text": "New",
+    "color": "oklch(0.945 0.016 80)"
+   },
+   {
+    "text": "The flagship",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "Also in this family",
+    "color": "oklch(0.43 0.022 52)"
+   },
+   {
+    "text": "Bean-to-cup",
+    "color": "oklch(0.605 0.116 44)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "fr-ftr__brand",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "fr-ftr__cols",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "fr-ftr__legal",
+    "width": 360,
+    "left": 0
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 6543,
+  "textLen": 2500,
+  "images": [
+   {
+    "src": "frescopa-logo-light.svg",
+    "natural": "1391x378",
+    "rendered": "110x30",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa-logo.svg",
+    "natural": "1391x378",
+    "rendered": "110x30",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hero-machine.jpg",
+    "natural": "1408x768",
+    "rendered": "320x340",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa-logo-light.svg",
+    "natural": "1391x378",
+    "rendered": "140x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Made in the workshop.",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "35.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "The thinking machines",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "27.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Atelier",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "30.4px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Atelier Mini",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "21.6px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "For the hands-on ritual",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "27.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Barista",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "24px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Everyday",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "24px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Slow and even",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "27.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Slow Pour",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "27.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Ready by morning",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "27.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Carafe",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "27.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Shop",
+    "color": "oklch(0.79 0.128 74)",
+    "fontSize": "11.52px",
+    "family": "Hanken Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "color": "oklch(0.79 0.128 74)",
+    "fontSize": "11.52px",
+    "family": "Hanken Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Support",
+    "color": "oklch(0.79 0.128 74)",
+    "fontSize": "11.52px",
+    "family": "Hanken Grotesk",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "/",
+    "color": "oklch(0.43 0.022 52)"
+   },
+   {
+    "text": "Machines",
+    "color": "oklch(0.262 0.021 52)"
+   },
+   {
+    "text": "Bean-to-cup · Premium",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "How they differ",
+    "color": "oklch(0.43 0.022 52)"
+   },
+   {
+    "text": "New",
+    "color": "oklch(0.945 0.016 80)"
+   },
+   {
+    "text": "The flagship",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "Also in this family",
+    "color": "oklch(0.43 0.022 52)"
+   },
+   {
+    "text": "Bean-to-cup",
+    "color": "oklch(0.605 0.116 44)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "container",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "mx-band__note",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "mx-feature__body",
+    "width": 320,
+    "left": 21
+   },
+   {
+    "sel": "mx-row__body",
+    "width": 245,
+    "left": 94
+   },
+   {
+    "sel": "mx-band__note",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "mx-card__body",
+    "width": 318,
+    "left": 21
+   },
+   {
+    "sel": "mx-card__body",
+    "width": 318,
+    "left": 21
+   },
+   {
+    "sel": "mx-band__note",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "mx-solo__body",
+    "width": 318,
+    "left": 21
+   },
+   {
+    "sel": "mx-band__note",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "mx-solo__body",
+    "width": 318,
+    "left": 21
+   },
+   {
+    "sel": "footer__brand",
+    "width": 320,
+    "left": 20
+   }
+  ]
+ }
+}

@@ -143,6 +143,31 @@ function decorateButtons(main) {
 }
 
 /**
+ * Scroll reveal for the page's authored default content (blocks reveal their own units):
+ * `.reveal` fades and lifts an element in once it enters the viewport (styles.css).
+ * @param {Element} main The main element
+ */
+function decorateReveal(main) {
+  const els = [...main.querySelectorAll('.section > .default-content-wrapper > *')];
+  if (!els.length) return;
+  els.forEach((el) => el.classList.add('reveal'));
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || !('IntersectionObserver' in window)) {
+    els.forEach((el) => el.classList.add('is-in'));
+    return;
+  }
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.14, rootMargin: '0px 0px -8% 0px' });
+  els.forEach((el) => io.observe(el));
+}
+
+/**
  * Decorates the main element.
  * @param {Element} main The main element
  */
@@ -160,11 +185,13 @@ export function decorateMain(main) {
  * @param {Element} doc The container element
  */
 async function loadEager(doc) {
+  import('./martech.js').then((m) => m.loadConsent());
   document.documentElement.lang = 'en';
   decorateTemplateAndTheme();
   const main = doc.querySelector('main');
   if (main) {
     decorateMain(main);
+    decorateReveal(main);
     document.body.classList.add('appear');
     await loadSection(main.querySelector('.section'), waitForFirstImage);
   }

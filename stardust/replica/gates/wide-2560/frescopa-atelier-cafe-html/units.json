@@ -1,0 +1,4923 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-10T03:45:56.918Z",
+  "tol": 4,
+  "n": 5,
+  "width": 2560,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://markszulc.github.io/frescopa-atelier/cafe.html",
+  "at": "2026-12-10T03:45:33.400Z",
+  "docH": 7424
+ },
+ "eds": {
+  "url": "https://main--bc0af512--aemcoder.aem.live/frescopa-atelier/cafe",
+  "at": "2026-12-10T03:45:56.788Z",
+  "docH": 7424
+ },
+ "results": [
+  {
+   "sel": ".fr-ftr__cols > .fr-ftr__col=.footer-cols > .footer-col",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.fr-ftr__inner > nav.fr-ftr__cols > div.fr-ftr__col"
+     },
+     "eds": {
+      "path": "div.footer-inner > nav.footer-cols > div.footer-col"
+     },
+     "rows": [
+      {
+       "key": "heading:shop",
+       "role": "heading",
+       "text": "shop",
+       "edsText": "shop",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 175,
+        "h": 13
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 175,
+        "h": 13,
+        "sel": "h3#shop",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/13/500",
+        "eds": "12/13/500"
+       }
+      },
+      {
+       "key": "link:coffee",
+       "role": "link",
+       "text": "coffee",
+       "edsText": "coffee",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 29,
+        "w": 175,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 29,
+        "w": 175,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      },
+      {
+       "key": "link:tea",
+       "role": "link",
+       "text": "tea",
+       "edsText": "tea",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 65,
+        "w": 175,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 65,
+        "w": 175,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      },
+      {
+       "key": "link:cold-pressed juice",
+       "role": "link",
+       "text": "cold-pressed juice",
+       "edsText": "cold-pressed juice",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 101,
+        "w": 175,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 101,
+        "w": 175,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      },
+      {
+       "key": "link:machines",
+       "role": "link",
+       "text": "machines",
+       "edsText": "machines",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 138,
+        "w": 175,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 138,
+        "w": 175,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      },
+      {
+       "key": "link:accessories",
+       "role": "link",
+       "text": "accessories",
+       "edsText": "accessories",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 174,
+        "w": 175,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 174,
+        "w": 175,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1220,
+       "y": 7015,
+       "w": 175,
+       "h": 265
+      },
+      "eds": {
+       "x": 1220,
+       "y": 7015,
+       "w": 175,
+       "h": 265
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.fr-ftr__inner > nav.fr-ftr__cols > div.fr-ftr__col"
+     },
+     "eds": {
+      "path": "div.footer-inner > nav.footer-cols > div.footer-col"
+     },
+     "rows": [
+      {
+       "key": "heading:company",
+       "role": "heading",
+       "text": "company",
+       "edsText": "company",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 175,
+        "h": 13
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 175,
+        "h": 13,
+        "sel": "h3#company",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/13/500",
+        "eds": "12/13/500"
+       }
+      },
+      {
+       "key": "link:our story",
+       "role": "link",
+       "text": "our story",
+       "edsText": "our story",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 29,
+        "w": 175,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 29,
+        "w": 175,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      },
+      {
+       "key": "link:sustainability",
+       "role": "link",
+       "text": "sustainability",
+       "edsText": "sustainability",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 65,
+        "w": 175,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 65,
+        "w": 175,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      },
+      {
+       "key": "link:fréscopa café",
+       "role": "link",
+       "text": "fréscopa café",
+       "edsText": "fréscopa café",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 101,
+        "w": 175,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 101,
+        "w": 175,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      },
+      {
+       "key": "link:careers",
+       "role": "link",
+       "text": "careers",
+       "edsText": "careers",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 138,
+        "w": 175,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 138,
+        "w": 175,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1419,
+       "y": 7015,
+       "w": 175,
+       "h": 265
+      },
+      "eds": {
+       "x": 1419,
+       "y": 7015,
+       "w": 175,
+       "h": 265
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.fr-ftr__inner > nav.fr-ftr__cols > div.fr-ftr__col"
+     },
+     "eds": {
+      "path": "div.footer-inner > nav.footer-cols > div.footer-col"
+     },
+     "rows": [
+      {
+       "key": "heading:support",
+       "role": "heading",
+       "text": "support",
+       "edsText": "support",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 175,
+        "h": 13
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 175,
+        "h": 13,
+        "sel": "h3#support",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/13/500",
+        "eds": "12/13/500"
+       }
+      },
+      {
+       "key": "link:contact us",
+       "role": "link",
+       "text": "contact us",
+       "edsText": "contact us",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 29,
+        "w": 175,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 29,
+        "w": 175,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      },
+      {
+       "key": "link:delivery & returns",
+       "role": "link",
+       "text": "delivery & returns",
+       "edsText": "delivery & returns",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 65,
+        "w": 175,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 65,
+        "w": 175,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      },
+      {
+       "key": "link:register your atelier",
+       "role": "link",
+       "text": "register your atelier",
+       "edsText": "register your atelier",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 101,
+        "w": 175,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 101,
+        "w": 175,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      },
+      {
+       "key": "link:help centre",
+       "role": "link",
+       "text": "help centre",
+       "edsText": "help centre",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 138,
+        "w": 175,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 138,
+        "w": 175,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1617,
+       "y": 7015,
+       "w": 175,
+       "h": 265
+      },
+      "eds": {
+       "x": 1617,
+       "y": 7015,
+       "w": 175,
+       "h": 265
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "section:has(+ #experience) > div > div > div=.card-grid.reasons .card-grid-items > .card-grid-card",
+   "family": null,
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div > div > div"
+     },
+     "eds": {
+      "path": "div.card-grid.reasons > div.card-grid-items > article.card-grid-card"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 30
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 30,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "heading:taste before you commit",
+       "role": "heading",
+       "text": "taste before you commit",
+       "edsText": "taste before you commit",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 41,
+        "w": 237,
+        "h": 23
+       },
+       "eds": {
+        "x": 0,
+        "y": 41,
+        "w": 237,
+        "h": 23,
+        "sel": "h3#taste-before-you-commit",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/23/700",
+        "eds": "20/23/700"
+       }
+      },
+      {
+       "key": "text:flight through the coffee, tea and cold-",
+       "role": "text",
+       "text": "flight through the coffee, tea and cold-press range at the b",
+       "edsText": "flight through the coffee, tea and cold-press range at the b",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 75,
+        "w": 237,
+        "h": 74
+       },
+       "eds": {
+        "x": 0,
+        "y": 75,
+        "w": 237,
+        "h": 74,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 768,
+       "y": 911,
+       "w": 237,
+       "h": 149
+      },
+      "eds": {
+       "x": 768,
+       "y": 911,
+       "w": 237,
+       "h": 149
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div > div > div"
+     },
+     "eds": {
+      "path": "div.card-grid.reasons > div.card-grid-items > article.card-grid-card"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 30
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 30,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "heading:meet the machines",
+       "role": "heading",
+       "text": "meet the machines",
+       "edsText": "meet the machines",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 41,
+        "w": 237,
+        "h": 23
+       },
+       "eds": {
+        "x": 0,
+        "y": 41,
+        "w": 237,
+        "h": 23,
+        "sel": "h3#meet-the-machines",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/23/700",
+        "eds": "20/23/700"
+       }
+      },
+      {
+       "key": "text:pull a shot on the atelier line yourself",
+       "role": "text",
+       "text": "pull a shot on the atelier line yourself. feel the differenc",
+       "edsText": "pull a shot on the atelier line yourself. feel the differenc",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 75,
+        "w": 237,
+        "h": 74
+       },
+       "eds": {
+        "x": 0,
+        "y": 75,
+        "w": 237,
+        "h": 74,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1030,
+       "y": 911,
+       "w": 237,
+       "h": 149
+      },
+      "eds": {
+       "x": 1030,
+       "y": 911,
+       "w": 237,
+       "h": 149
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div > div > div"
+     },
+     "eds": {
+      "path": "div.card-grid.reasons > div.card-grid-items > article.card-grid-card"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 30
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 30,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "heading:learn from the team",
+       "role": "heading",
+       "text": "learn from the team",
+       "edsText": "learn from the team",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 41,
+        "w": 237,
+        "h": 23
+       },
+       "eds": {
+        "x": 0,
+        "y": 41,
+        "w": 237,
+        "h": 23,
+        "sel": "h3#learn-from-the-team",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/23/700",
+        "eds": "20/23/700"
+       }
+      },
+      {
+       "key": "text:brewing classes, latte-art labs and cupp",
+       "role": "text",
+       "text": "brewing classes, latte-art labs and cuppings led by people w",
+       "edsText": "brewing classes, latte-art labs and cuppings led by people w",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 75,
+        "w": 237,
+        "h": 74
+       },
+       "eds": {
+        "x": 0,
+        "y": 75,
+        "w": 237,
+        "h": 74,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1293,
+       "y": 911,
+       "w": 237,
+       "h": 149
+      },
+      "eds": {
+       "x": 1293,
+       "y": 911,
+       "w": 237,
+       "h": 149
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div > div > div"
+     },
+     "eds": {
+      "path": "div.card-grid.reasons > div.card-grid-items > article.card-grid-card"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 30
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 30,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "heading:somewhere to linger",
+       "role": "heading",
+       "text": "somewhere to linger",
+       "edsText": "somewhere to linger",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 41,
+        "w": 237,
+        "h": 23
+       },
+       "eds": {
+        "x": 0,
+        "y": 41,
+        "w": 237,
+        "h": 23,
+        "sel": "h3#somewhere-to-linger",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/23/700",
+        "eds": "20/23/700"
+       }
+      },
+      {
+       "key": "text:a warm room to meet, work, or read the m",
+       "role": "text",
+       "text": "a warm room to meet, work, or read the morning away. come fo",
+       "edsText": "a warm room to meet, work, or read the morning away. come fo",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 75,
+        "w": 237,
+        "h": 74
+       },
+       "eds": {
+        "x": 0,
+        "y": 75,
+        "w": 237,
+        "h": 74,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1555,
+       "y": 911,
+       "w": 237,
+       "h": 149
+      },
+      "eds": {
+       "x": 1555,
+       "y": 911,
+       "w": 237,
+       "h": 149
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "#whatson article=.card-grid.events .card-grid-items > .card-grid-card",
+   "family": null,
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div > div > article"
+     },
+     "eds": {
+      "path": "div.card-grid.events > div.card-grid-items > article.card-grid-card"
+     },
+     "rows": [
+      {
+       "key": "text:tuesday",
+       "role": "text",
+       "text": "tuesday",
+       "edsText": "tuesday",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 24,
+        "w": 52,
+        "h": 14
+       },
+       "eds": {
+        "x": 25,
+        "y": 24,
+        "w": 52,
+        "h": 14,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/400",
+        "eds": "11/17/400"
+       }
+      },
+      {
+       "key": "heading:origins cupping",
+       "role": "heading",
+       "text": "origins cupping",
+       "edsText": "origins cupping",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 49,
+        "w": 274,
+        "h": 24
+       },
+       "eds": {
+        "x": 25,
+        "y": 49,
+        "w": 274,
+        "h": 24,
+        "sel": "h3#origins-cupping",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "21/24/700",
+        "eds": "21/24/700"
+       }
+      },
+      {
+       "key": "text:taste three single-origin lots side by s",
+       "role": "text",
+       "text": "taste three single-origin lots side by side and learn to nam",
+       "edsText": "taste three single-origin lots side by side and learn to nam",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 81,
+        "w": 266,
+        "h": 42
+       },
+       "eds": {
+        "x": 25,
+        "y": 81,
+        "w": 266,
+        "h": 42,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/23/400",
+        "eds": "15/23/400"
+       }
+      },
+      {
+       "key": "box:div#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 166,
+        "w": 274,
+        "h": 40
+       },
+       "eds": {
+        "x": 25,
+        "y": 166,
+        "w": 274,
+        "h": 40,
+        "sel": "div.card-grid-foot",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "text:free",
+       "role": "text",
+       "text": "free",
+       "edsText": "free",
+       "byPosition": false,
+       "origin": {
+        "x": 264,
+        "y": 182,
+        "w": 35,
+        "h": 20
+       },
+       "eds": {
+        "x": 264,
+        "y": 182,
+        "w": 35,
+        "h": 20,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/700",
+        "eds": "16/26/700"
+       }
+      },
+      {
+       "key": "text:6:30–7:30pm",
+       "role": "text",
+       "text": "6:30–7:30pm",
+       "edsText": "6:30–7:30pm",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 186,
+        "w": 69,
+        "h": 14
+       },
+       "eds": {
+        "x": 25,
+        "y": 186,
+        "w": 69,
+        "h": 14,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/400",
+        "eds": "11/17/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 768,
+       "y": 2981,
+       "w": 324,
+       "h": 230
+      },
+      "eds": {
+       "x": 768,
+       "y": 2981,
+       "w": 324,
+       "h": 230
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div > div > article"
+     },
+     "eds": {
+      "path": "div.card-grid.events > div.card-grid-items > article.card-grid-card"
+     },
+     "rows": [
+      {
+       "key": "text:wednesday",
+       "role": "text",
+       "text": "wednesday",
+       "edsText": "wednesday",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 24,
+        "w": 71,
+        "h": 14
+       },
+       "eds": {
+        "x": 25,
+        "y": 24,
+        "w": 71,
+        "h": 14,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/400",
+        "eds": "11/17/400"
+       }
+      },
+      {
+       "key": "heading:latte-art lab",
+       "role": "heading",
+       "text": "latte-art lab",
+       "edsText": "latte-art lab",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 49,
+        "w": 274,
+        "h": 24
+       },
+       "eds": {
+        "x": 25,
+        "y": 49,
+        "w": 274,
+        "h": 24,
+        "sel": "h3#latte-art-lab",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "21/24/700",
+        "eds": "21/24/700"
+       }
+      },
+      {
+       "key": "text:hands-on milk steaming and pour practice",
+       "role": "text",
+       "text": "hands-on milk steaming and pour practice on the atelier line",
+       "edsText": "hands-on milk steaming and pour practice on the atelier line",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 81,
+        "w": 211,
+        "h": 65
+       },
+       "eds": {
+        "x": 25,
+        "y": 81,
+        "w": 211,
+        "h": 65,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/23/400",
+        "eds": "15/23/400"
+       }
+      },
+      {
+       "key": "box:div#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 166,
+        "w": 274,
+        "h": 40
+       },
+       "eds": {
+        "x": 25,
+        "y": 166,
+        "w": 274,
+        "h": 40,
+        "sel": "div.card-grid-foot",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "text:$15",
+       "role": "text",
+       "text": "$15",
+       "edsText": "$15",
+       "byPosition": false,
+       "origin": {
+        "x": 273,
+        "y": 182,
+        "w": 26,
+        "h": 20
+       },
+       "eds": {
+        "x": 273,
+        "y": 182,
+        "w": 26,
+        "h": 20,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/700",
+        "eds": "16/26/700"
+       }
+      },
+      {
+       "key": "text:6:00–7:30pm",
+       "role": "text",
+       "text": "6:00–7:30pm",
+       "edsText": "6:00–7:30pm",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 186,
+        "w": 69,
+        "h": 14
+       },
+       "eds": {
+        "x": 25,
+        "y": 186,
+        "w": 69,
+        "h": 14,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/400",
+        "eds": "11/17/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1118,
+       "y": 2981,
+       "w": 324,
+       "h": 230
+      },
+      "eds": {
+       "x": 1118,
+       "y": 2981,
+       "w": 324,
+       "h": 230
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div > div > article"
+     },
+     "eds": {
+      "path": "div.card-grid.events > div.card-grid-items > article.card-grid-card"
+     },
+     "rows": [
+      {
+       "key": "text:thursday",
+       "role": "text",
+       "text": "thursday",
+       "edsText": "thursday",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 24,
+        "w": 60,
+        "h": 14
+       },
+       "eds": {
+        "x": 25,
+        "y": 24,
+        "w": 60,
+        "h": 14,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/400",
+        "eds": "11/17/400"
+       }
+      },
+      {
+       "key": "heading:home brewing 101",
+       "role": "heading",
+       "text": "home brewing 101",
+       "edsText": "home brewing 101",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 49,
+        "w": 274,
+        "h": 24
+       },
+       "eds": {
+        "x": 25,
+        "y": 49,
+        "w": 274,
+        "h": 24,
+        "sel": "h3#home-brewing-101",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "21/24/700",
+        "eds": "21/24/700"
+       }
+      },
+      {
+       "key": "text:dial in grind, dose and time for a filte",
+       "role": "text",
+       "text": "dial in grind, dose and time for a filter cup you can repeat",
+       "edsText": "dial in grind, dose and time for a filter cup you can repeat",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 81,
+        "w": 247,
+        "h": 42
+       },
+       "eds": {
+        "x": 25,
+        "y": 81,
+        "w": 247,
+        "h": 42,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/23/400",
+        "eds": "15/23/400"
+       }
+      },
+      {
+       "key": "box:div#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 166,
+        "w": 274,
+        "h": 40
+       },
+       "eds": {
+        "x": 25,
+        "y": 166,
+        "w": 274,
+        "h": 40,
+        "sel": "div.card-grid-foot",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "text:free",
+       "role": "text",
+       "text": "free",
+       "edsText": "free",
+       "byPosition": false,
+       "origin": {
+        "x": 264,
+        "y": 182,
+        "w": 35,
+        "h": 20
+       },
+       "eds": {
+        "x": 264,
+        "y": 182,
+        "w": 35,
+        "h": 20,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/700",
+        "eds": "16/26/700"
+       }
+      },
+      {
+       "key": "text:6:30–8:00pm",
+       "role": "text",
+       "text": "6:30–8:00pm",
+       "edsText": "6:30–8:00pm",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 186,
+        "w": 69,
+        "h": 14
+       },
+       "eds": {
+        "x": 25,
+        "y": 186,
+        "w": 69,
+        "h": 14,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/400",
+        "eds": "11/17/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1468,
+       "y": 2981,
+       "w": 324,
+       "h": 230
+      },
+      "eds": {
+       "x": 1468,
+       "y": 2981,
+       "w": 324,
+       "h": 230
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div > div > article"
+     },
+     "eds": {
+      "path": "div.card-grid.events > div.card-grid-items > article.card-grid-card"
+     },
+     "rows": [
+      {
+       "key": "text:saturday",
+       "role": "text",
+       "text": "saturday",
+       "edsText": "saturday",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 24,
+        "w": 58,
+        "h": 14
+       },
+       "eds": {
+        "x": 25,
+        "y": 24,
+        "w": 58,
+        "h": 14,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/400",
+        "eds": "11/17/400"
+       }
+      },
+      {
+       "key": "heading:slow morning cupping",
+       "role": "heading",
+       "text": "slow morning cupping",
+       "edsText": "slow morning cupping",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 49,
+        "w": 274,
+        "h": 24
+       },
+       "eds": {
+        "x": 25,
+        "y": 49,
+        "w": 274,
+        "h": 24,
+        "sel": "h3#slow-morning-cupping",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "21/24/700",
+        "eds": "21/24/700"
+       }
+      },
+      {
+       "key": "text:a relaxed community tasting over pastrie",
+       "role": "text",
+       "text": "a relaxed community tasting over pastries. drop in, no booki",
+       "edsText": "a relaxed community tasting over pastries. drop in, no booki",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 81,
+        "w": 245,
+        "h": 42
+       },
+       "eds": {
+        "x": 25,
+        "y": 81,
+        "w": 245,
+        "h": 42,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/23/400",
+        "eds": "15/23/400"
+       }
+      },
+      {
+       "key": "box:div#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 144,
+        "w": 274,
+        "h": 40
+       },
+       "eds": {
+        "x": 25,
+        "y": 144,
+        "w": 274,
+        "h": 40,
+        "sel": "div.card-grid-foot",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "text:free",
+       "role": "text",
+       "text": "free",
+       "edsText": "free",
+       "byPosition": false,
+       "origin": {
+        "x": 264,
+        "y": 159,
+        "w": 35,
+        "h": 20
+       },
+       "eds": {
+        "x": 264,
+        "y": 159,
+        "w": 35,
+        "h": 20,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/700",
+        "eds": "16/26/700"
+       }
+      },
+      {
+       "key": "text:9:00–11:00am",
+       "role": "text",
+       "text": "9:00–11:00am",
+       "edsText": "9:00–11:00am",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 163,
+        "w": 76,
+        "h": 14
+       },
+       "eds": {
+        "x": 25,
+        "y": 163,
+        "w": 76,
+        "h": 14,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/400",
+        "eds": "11/17/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 768,
+       "y": 3236,
+       "w": 324,
+       "h": 207
+      },
+      "eds": {
+       "x": 768,
+       "y": 3236,
+       "w": 324,
+       "h": 207
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "#locations > div > div:nth-of-type(1) > div=.card-grid.stats .card-grid-items > .card-grid-card",
+   "family": null,
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div > div > div"
+     },
+     "eds": {
+      "path": "div.card-grid.stats > div.card-grid-items > div.card-grid-card"
+     },
+     "rows": [
+      {
+       "key": "text:1,200+",
+       "role": "text",
+       "text": "1,200+",
+       "edsText": "1,200+",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": -6,
+        "w": 147,
+        "h": 57
+       },
+       "eds": {
+        "x": 0,
+        "y": -6,
+        "w": 147,
+        "h": 57,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "46/46/800",
+        "eds": "46/46/800"
+       }
+      },
+      {
+       "key": "text:cafés nationwide",
+       "role": "text",
+       "text": "cafés nationwide",
+       "edsText": "cafés nationwide",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 52,
+        "w": 121,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 52,
+        "w": 121,
+        "h": 14,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/18/400",
+        "eds": "11/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 768,
+       "y": 3925,
+       "w": 237,
+       "h": 69
+      },
+      "eds": {
+       "x": 768,
+       "y": 3925,
+       "w": 237,
+       "h": 69
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div > div > div"
+     },
+     "eds": {
+      "path": "div.card-grid.stats > div.card-grid-items > div.card-grid-card"
+     },
+     "rows": [
+      {
+       "key": "text:190",
+       "role": "text",
+       "text": "190",
+       "edsText": "190",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": -6,
+        "w": 77,
+        "h": 57
+       },
+       "eds": {
+        "x": 0,
+        "y": -6,
+        "w": 77,
+        "h": 57,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "46/46/800",
+        "eds": "46/46/800"
+       }
+      },
+      {
+       "key": "text:cities",
+       "role": "text",
+       "text": "cities",
+       "edsText": "cities",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 52,
+        "w": 40,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 52,
+        "w": 40,
+        "h": 14,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/18/400",
+        "eds": "11/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1030,
+       "y": 3925,
+       "w": 237,
+       "h": 69
+      },
+      "eds": {
+       "x": 1030,
+       "y": 3925,
+       "w": 237,
+       "h": 69
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div > div > div"
+     },
+     "eds": {
+      "path": "div.card-grid.stats > div.card-grid-items > div.card-grid-card"
+     },
+     "rows": [
+      {
+       "key": "text:48",
+       "role": "text",
+       "text": "48",
+       "edsText": "48",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": -6,
+        "w": 58,
+        "h": 57
+       },
+       "eds": {
+        "x": 0,
+        "y": -6,
+        "w": 58,
+        "h": 57,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "46/46/800",
+        "eds": "46/46/800"
+       }
+      },
+      {
+       "key": "text:states",
+       "role": "text",
+       "text": "states",
+       "edsText": "states",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 52,
+        "w": 44,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 52,
+        "w": 44,
+        "h": 14,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/18/400",
+        "eds": "11/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1293,
+       "y": 3925,
+       "w": 237,
+       "h": 69
+      },
+      "eds": {
+       "x": 1293,
+       "y": 3925,
+       "w": 237,
+       "h": 69
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div > div > div"
+     },
+     "eds": {
+      "path": "div.card-grid.stats > div.card-grid-items > div.card-grid-card"
+     },
+     "rows": [
+      {
+       "key": "text:12",
+       "role": "text",
+       "text": "12",
+       "edsText": "12",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": -6,
+        "w": 46,
+        "h": 57
+       },
+       "eds": {
+        "x": 0,
+        "y": -6,
+        "w": 46,
+        "h": 57,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "46/46/800",
+        "eds": "46/46/800"
+       }
+      },
+      {
+       "key": "text:flagship showrooms",
+       "role": "text",
+       "text": "flagship showrooms",
+       "edsText": "flagship showrooms",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 52,
+        "w": 144,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 52,
+        "w": 144,
+        "h": 14,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/18/400",
+        "eds": "11/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1555,
+       "y": 3925,
+       "w": 237,
+       "h": 69
+      },
+      "eds": {
+       "x": 1555,
+       "y": 3925,
+       "w": 237,
+       "h": 69
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "#locations > div > div:nth-of-type(2) > div:nth-of-type(2) > button=.card-grid.finder .card-grid-pills li",
+   "family": null,
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div > div > button"
+     },
+     "eds": {
+      "path": "div.card-grid-pills > ul > li"
+     },
+     "rows": [
+      {
+       "key": "text:all regions",
+       "role": "text",
+       "text": "all regions",
+       "edsText": "all regions",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 10,
+        "w": 66,
+        "h": 18
+       },
+       "eds": {
+        "x": 17,
+        "y": 10,
+        "w": 66,
+        "h": 18,
+        "sel": "span.card-grid-pill-label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/23/500",
+        "eds": "14/23/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 768,
+       "y": 4611,
+       "w": 100,
+       "h": 39
+      },
+      "eds": {
+       "x": 768,
+       "y": 4611,
+       "w": 100,
+       "h": 39
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div > div > button"
+     },
+     "eds": {
+      "path": "div.card-grid-pills > ul > li"
+     },
+     "rows": [
+      {
+       "key": "text:east",
+       "role": "text",
+       "text": "east",
+       "edsText": "east",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 10,
+        "w": 27,
+        "h": 18
+       },
+       "eds": {
+        "x": 17,
+        "y": 10,
+        "w": 27,
+        "h": 18,
+        "sel": "span.card-grid-pill-label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/23/500",
+        "eds": "14/23/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 876,
+       "y": 4611,
+       "w": 61,
+       "h": 39
+      },
+      "eds": {
+       "x": 876,
+       "y": 4611,
+       "w": 61,
+       "h": 39
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div > div > button"
+     },
+     "eds": {
+      "path": "div.card-grid-pills > ul > li"
+     },
+     "rows": [
+      {
+       "key": "text:midwest",
+       "role": "text",
+       "text": "midwest",
+       "edsText": "midwest",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 10,
+        "w": 53,
+        "h": 18
+       },
+       "eds": {
+        "x": 17,
+        "y": 10,
+        "w": 53,
+        "h": 18,
+        "sel": "span.card-grid-pill-label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/23/500",
+        "eds": "14/23/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 946,
+       "y": 4611,
+       "w": 87,
+       "h": 39
+      },
+      "eds": {
+       "x": 946,
+       "y": 4611,
+       "w": 87,
+       "h": 39
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div > div > button"
+     },
+     "eds": {
+      "path": "div.card-grid-pills > ul > li"
+     },
+     "rows": [
+      {
+       "key": "text:south",
+       "role": "text",
+       "text": "south",
+       "edsText": "south",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 10,
+        "w": 37,
+        "h": 18
+       },
+       "eds": {
+        "x": 17,
+        "y": 10,
+        "w": 37,
+        "h": 18,
+        "sel": "span.card-grid-pill-label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/23/500",
+        "eds": "14/23/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1041,
+       "y": 4611,
+       "w": 71,
+       "h": 39
+      },
+      "eds": {
+       "x": 1041,
+       "y": 4611,
+       "w": 71,
+       "h": 39
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div > div > button"
+     },
+     "eds": {
+      "path": "div.card-grid-pills > ul > li"
+     },
+     "rows": [
+      {
+       "key": "text:west",
+       "role": "text",
+       "text": "west",
+       "edsText": "west",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 10,
+        "w": 32,
+        "h": 18
+       },
+       "eds": {
+        "x": 17,
+        "y": 10,
+        "w": 32,
+        "h": 18,
+        "sel": "span.card-grid-pill-label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/23/500",
+        "eds": "14/23/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1120,
+       "y": 4611,
+       "w": 66,
+       "h": 39
+      },
+      "eds": {
+       "x": 1120,
+       "y": 4611,
+       "w": 66,
+       "h": 39
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "#locations article:has(> svg)=.card-grid.finder .card-grid-items > .card-grid-card",
+   "family": null,
+   "required": true,
+   "originMatches": 26,
+   "edsMatches": 26,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div > div > article"
+     },
+     "eds": {
+      "path": "div.card-grid-results > div.card-grid-items > article.card-grid-card"
+     },
+     "rows": [
+      {
+       "key": "heading:fréscopa williamsburg",
+       "role": "heading",
+       "text": "fréscopa williamsburg",
+       "edsText": "fréscopa williamsburg",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 19,
+        "w": 208,
+        "h": 22
+       },
+       "eds": {
+        "x": 60,
+        "y": 19,
+        "w": 208,
+        "h": 22,
+        "sel": "h3#fréscopa-williamsburg",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/22/700",
+        "eds": "19/22/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 22,
+        "y": 21,
+        "w": 22,
+        "h": 22
+       },
+       "eds": {
+        "x": 22,
+        "y": 21,
+        "w": 22,
+        "h": 22,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "text:brooklyn, ny",
+       "role": "text",
+       "text": "brooklyn, ny",
+       "edsText": "brooklyn, ny",
+       "byPosition": false,
+       "origin": {
+        "x": 380,
+        "y": 26,
+        "w": 81,
+        "h": 13
+       },
+       "eds": {
+        "x": 380,
+        "y": 26,
+        "w": 81,
+        "h": 13,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/400",
+        "eds": "10/17/400"
+       }
+      },
+      {
+       "key": "text:134 n 6th st, brooklyn, ny",
+       "role": "text",
+       "text": "134 n 6th st, brooklyn, ny",
+       "edsText": "134 n 6th st, brooklyn, ny",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 48,
+        "w": 169,
+        "h": 18
+       },
+       "eds": {
+        "x": 60,
+        "y": 48,
+        "w": 169,
+        "h": 18,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "box:span#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": true,
+       "origin": {
+        "x": 60,
+        "y": 75,
+        "w": 46,
+        "h": 24
+       },
+       "eds": {
+        "x": 60,
+        "y": 75,
+        "w": 46,
+        "h": 24,
+        "sel": "li",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/16/400",
+        "eds": "10/16/400"
+       }
+      },
+      {
+       "key": "box:span#2",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": true,
+       "origin": {
+        "x": 112,
+        "y": 75,
+        "w": 82,
+        "h": 24
+       },
+       "eds": {
+        "x": 112,
+        "y": 75,
+        "w": 82,
+        "h": 24,
+        "sel": "li",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/16/400",
+        "eds": "10/16/400"
+       }
+      },
+      {
+       "key": "text:café",
+       "role": "text",
+       "text": "café",
+       "edsText": "café",
+       "byPosition": false,
+       "origin": {
+        "x": 70,
+        "y": 80,
+        "w": 27,
+        "h": 13
+       },
+       "eds": {
+        "x": 70,
+        "y": 80,
+        "w": 27,
+        "h": 13,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/16/400",
+        "eds": "10/16/400"
+       }
+      },
+      {
+       "key": "text:showroom",
+       "role": "text",
+       "text": "showroom",
+       "edsText": "showroom",
+       "byPosition": false,
+       "origin": {
+        "x": 122,
+        "y": 80,
+        "w": 62,
+        "h": 13
+       },
+       "eds": {
+        "x": 122,
+        "y": 80,
+        "w": 62,
+        "h": 13,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/16/400",
+        "eds": "10/16/400"
+       }
+      },
+      {
+       "key": "box:div#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 112,
+        "w": 402,
+        "h": 35
+       },
+       "eds": {
+        "x": 60,
+        "y": 112,
+        "w": 402,
+        "h": 35,
+        "sel": "div.card-grid-foot",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "link:directions →",
+       "role": "link",
+       "text": "directions →",
+       "edsText": "directions →",
+       "byPosition": false,
+       "origin": {
+        "x": 380,
+        "y": 123,
+        "w": 82,
+        "h": 24
+       },
+       "eds": {
+        "x": 379,
+        "y": 123,
+        "w": 82,
+        "h": 24,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/600",
+        "eds": "14/22/600"
+       }
+      },
+      {
+       "key": "text:→",
+       "role": "text",
+       "text": "→",
+       "edsText": "→",
+       "byPosition": false,
+       "origin": {
+        "x": 448,
+        "y": 123,
+        "w": 14,
+        "h": 22
+       },
+       "eds": {
+        "x": 447,
+        "y": 123,
+        "w": 14,
+        "h": 22,
+        "sel": "span.arrow",
+        "role": "text"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/600",
+        "eds": "14/22/600"
+       }
+      },
+      {
+       "key": "text:mon–sun · 7am–8pm",
+       "role": "text",
+       "text": "mon–sun · 7am–8pm",
+       "edsText": "mon–sun · 7am–8pm",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 128,
+        "w": 111,
+        "h": 13
+       },
+       "eds": {
+        "x": 60,
+        "y": 128,
+        "w": 111,
+        "h": 13,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/400",
+        "eds": "10/17/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1301,
+       "y": 4710,
+       "w": 483,
+       "h": 166
+      },
+      "eds": {
+       "x": 1301,
+       "y": 4710,
+       "w": 483,
+       "h": 166
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 12,
+      "within": 12,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div > div > article"
+     },
+     "eds": {
+      "path": "div.card-grid-results > div.card-grid-items > article.card-grid-card"
+     },
+     "rows": [
+      {
+       "key": "heading:fréscopa seaport",
+       "role": "heading",
+       "text": "fréscopa seaport",
+       "edsText": "fréscopa seaport",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 19,
+        "w": 161,
+        "h": 22
+       },
+       "eds": {
+        "x": 60,
+        "y": 19,
+        "w": 161,
+        "h": 22,
+        "sel": "h3#fréscopa-seaport",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/22/700",
+        "eds": "19/22/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 22,
+        "y": 21,
+        "w": 22,
+        "h": 22
+       },
+       "eds": {
+        "x": 22,
+        "y": 21,
+        "w": 22,
+        "h": 22,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "text:boston, ma",
+       "role": "text",
+       "text": "boston, ma",
+       "edsText": "boston, ma",
+       "byPosition": false,
+       "origin": {
+        "x": 391,
+        "y": 26,
+        "w": 70,
+        "h": 13
+       },
+       "eds": {
+        "x": 391,
+        "y": 26,
+        "w": 70,
+        "h": 13,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/400",
+        "eds": "10/17/400"
+       }
+      },
+      {
+       "key": "text:48 harbor way, boston, ma",
+       "role": "text",
+       "text": "48 harbor way, boston, ma",
+       "edsText": "48 harbor way, boston, ma",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 48,
+        "w": 178,
+        "h": 18
+       },
+       "eds": {
+        "x": 60,
+        "y": 48,
+        "w": 178,
+        "h": 18,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "box:span#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": true,
+       "origin": {
+        "x": 60,
+        "y": 75,
+        "w": 46,
+        "h": 24
+       },
+       "eds": {
+        "x": 60,
+        "y": 75,
+        "w": 46,
+        "h": 24,
+        "sel": "li",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/16/400",
+        "eds": "10/16/400"
+       }
+      },
+      {
+       "key": "box:span#2",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": true,
+       "origin": {
+        "x": 112,
+        "y": 75,
+        "w": 82,
+        "h": 24
+       },
+       "eds": {
+        "x": 112,
+        "y": 75,
+        "w": 82,
+        "h": 24,
+        "sel": "li",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/16/400",
+        "eds": "10/16/400"
+       }
+      },
+      {
+       "key": "text:café",
+       "role": "text",
+       "text": "café",
+       "edsText": "café",
+       "byPosition": false,
+       "origin": {
+        "x": 70,
+        "y": 80,
+        "w": 27,
+        "h": 13
+       },
+       "eds": {
+        "x": 70,
+        "y": 80,
+        "w": 27,
+        "h": 13,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/16/400",
+        "eds": "10/16/400"
+       }
+      },
+      {
+       "key": "text:showroom",
+       "role": "text",
+       "text": "showroom",
+       "edsText": "showroom",
+       "byPosition": false,
+       "origin": {
+        "x": 122,
+        "y": 80,
+        "w": 62,
+        "h": 13
+       },
+       "eds": {
+        "x": 122,
+        "y": 80,
+        "w": 62,
+        "h": 13,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/16/400",
+        "eds": "10/16/400"
+       }
+      },
+      {
+       "key": "box:div#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 112,
+        "w": 402,
+        "h": 35
+       },
+       "eds": {
+        "x": 60,
+        "y": 112,
+        "w": 402,
+        "h": 35,
+        "sel": "div.card-grid-foot",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "link:directions →",
+       "role": "link",
+       "text": "directions →",
+       "edsText": "directions →",
+       "byPosition": false,
+       "origin": {
+        "x": 380,
+        "y": 123,
+        "w": 82,
+        "h": 24
+       },
+       "eds": {
+        "x": 379,
+        "y": 123,
+        "w": 82,
+        "h": 24,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/600",
+        "eds": "14/22/600"
+       }
+      },
+      {
+       "key": "text:→",
+       "role": "text",
+       "text": "→",
+       "edsText": "→",
+       "byPosition": false,
+       "origin": {
+        "x": 448,
+        "y": 123,
+        "w": 14,
+        "h": 22
+       },
+       "eds": {
+        "x": 447,
+        "y": 123,
+        "w": 14,
+        "h": 22,
+        "sel": "span.arrow",
+        "role": "text"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/600",
+        "eds": "14/22/600"
+       }
+      },
+      {
+       "key": "text:mon–sun · 7am–7pm",
+       "role": "text",
+       "text": "mon–sun · 7am–7pm",
+       "edsText": "mon–sun · 7am–7pm",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 128,
+        "w": 111,
+        "h": 13
+       },
+       "eds": {
+        "x": 60,
+        "y": 128,
+        "w": 111,
+        "h": 13,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/400",
+        "eds": "10/17/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1301,
+       "y": 4890,
+       "w": 483,
+       "h": 166
+      },
+      "eds": {
+       "x": 1301,
+       "y": 4890,
+       "w": 483,
+       "h": 166
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 12,
+      "within": 12,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div > div > article"
+     },
+     "eds": {
+      "path": "div.card-grid-results > div.card-grid-items > article.card-grid-card"
+     },
+     "rows": [
+      {
+       "key": "heading:fréscopa back bay",
+       "role": "heading",
+       "text": "fréscopa back bay",
+       "edsText": "fréscopa back bay",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 19,
+        "w": 172,
+        "h": 22
+       },
+       "eds": {
+        "x": 60,
+        "y": 19,
+        "w": 172,
+        "h": 22,
+        "sel": "h3#fréscopa-back-bay",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/22/700",
+        "eds": "19/22/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 22,
+        "y": 21,
+        "w": 22,
+        "h": 22
+       },
+       "eds": {
+        "x": 22,
+        "y": 21,
+        "w": 22,
+        "h": 22,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "text:boston, ma",
+       "role": "text",
+       "text": "boston, ma",
+       "edsText": "boston, ma",
+       "byPosition": false,
+       "origin": {
+        "x": 391,
+        "y": 26,
+        "w": 70,
+        "h": 13
+       },
+       "eds": {
+        "x": 391,
+        "y": 26,
+        "w": 70,
+        "h": 13,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/400",
+        "eds": "10/17/400"
+       }
+      },
+      {
+       "key": "text:221 newbury st, boston, ma",
+       "role": "text",
+       "text": "221 newbury st, boston, ma",
+       "edsText": "221 newbury st, boston, ma",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 48,
+        "w": 183,
+        "h": 18
+       },
+       "eds": {
+        "x": 60,
+        "y": 48,
+        "w": 183,
+        "h": 18,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "box:span#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": true,
+       "origin": {
+        "x": 60,
+        "y": 75,
+        "w": 46,
+        "h": 24
+       },
+       "eds": {
+        "x": 60,
+        "y": 75,
+        "w": 46,
+        "h": 24,
+        "sel": "li",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/16/400",
+        "eds": "10/16/400"
+       }
+      },
+      {
+       "key": "text:café",
+       "role": "text",
+       "text": "café",
+       "edsText": "café",
+       "byPosition": false,
+       "origin": {
+        "x": 70,
+        "y": 80,
+        "w": 27,
+        "h": 13
+       },
+       "eds": {
+        "x": 70,
+        "y": 80,
+        "w": 27,
+        "h": 13,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/16/400",
+        "eds": "10/16/400"
+       }
+      },
+      {
+       "key": "box:div#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 112,
+        "w": 402,
+        "h": 35
+       },
+       "eds": {
+        "x": 60,
+        "y": 112,
+        "w": 402,
+        "h": 35,
+        "sel": "div.card-grid-foot",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "link:directions →",
+       "role": "link",
+       "text": "directions →",
+       "edsText": "directions →",
+       "byPosition": false,
+       "origin": {
+        "x": 380,
+        "y": 123,
+        "w": 82,
+        "h": 24
+       },
+       "eds": {
+        "x": 379,
+        "y": 123,
+        "w": 82,
+        "h": 24,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/600",
+        "eds": "14/22/600"
+       }
+      },
+      {
+       "key": "text:→",
+       "role": "text",
+       "text": "→",
+       "edsText": "→",
+       "byPosition": false,
+       "origin": {
+        "x": 448,
+        "y": 123,
+        "w": 14,
+        "h": 22
+       },
+       "eds": {
+        "x": 447,
+        "y": 123,
+        "w": 14,
+        "h": 22,
+        "sel": "span.arrow",
+        "role": "text"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/600",
+        "eds": "14/22/600"
+       }
+      },
+      {
+       "key": "text:mon–sun · 6:30am–7pm",
+       "role": "text",
+       "text": "mon–sun · 6:30am–7pm",
+       "edsText": "mon–sun · 6:30am–7pm",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 128,
+        "w": 127,
+        "h": 13
+       },
+       "eds": {
+        "x": 60,
+        "y": 128,
+        "w": 127,
+        "h": 13,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/400",
+        "eds": "10/17/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1301,
+       "y": 5070,
+       "w": 483,
+       "h": 166
+      },
+      "eds": {
+       "x": 1301,
+       "y": 5070,
+       "w": 483,
+       "h": 166
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 10,
+      "within": 10,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div > div > article"
+     },
+     "eds": {
+      "path": "div.card-grid-results > div.card-grid-items > article.card-grid-card"
+     },
+     "rows": [
+      {
+       "key": "heading:fréscopa rittenhouse",
+       "role": "heading",
+       "text": "fréscopa rittenhouse",
+       "edsText": "fréscopa rittenhouse",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 19,
+        "w": 197,
+        "h": 22
+       },
+       "eds": {
+        "x": 60,
+        "y": 19,
+        "w": 197,
+        "h": 22,
+        "sel": "h3#fréscopa-rittenhouse",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/22/700",
+        "eds": "19/22/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 22,
+        "y": 21,
+        "w": 22,
+        "h": 22
+       },
+       "eds": {
+        "x": 22,
+        "y": 21,
+        "w": 22,
+        "h": 22,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "text:philadelphia, pa",
+       "role": "text",
+       "text": "philadelphia, pa",
+       "edsText": "philadelphia, pa",
+       "byPosition": false,
+       "origin": {
+        "x": 362,
+        "y": 26,
+        "w": 99,
+        "h": 13
+       },
+       "eds": {
+        "x": 362,
+        "y": 26,
+        "w": 99,
+        "h": 13,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/400",
+        "eds": "10/17/400"
+       }
+      },
+      {
+       "key": "text:1820 walnut st, philadelphia, pa",
+       "role": "text",
+       "text": "1820 walnut st, philadelphia, pa",
+       "edsText": "1820 walnut st, philadelphia, pa",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 48,
+        "w": 206,
+        "h": 18
+       },
+       "eds": {
+        "x": 60,
+        "y": 48,
+        "w": 206,
+        "h": 18,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "box:span#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": true,
+       "origin": {
+        "x": 60,
+        "y": 75,
+        "w": 46,
+        "h": 24
+       },
+       "eds": {
+        "x": 60,
+        "y": 75,
+        "w": 46,
+        "h": 24,
+        "sel": "li",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/16/400",
+        "eds": "10/16/400"
+       }
+      },
+      {
+       "key": "box:span#2",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": true,
+       "origin": {
+        "x": 112,
+        "y": 75,
+        "w": 84,
+        "h": 24
+       },
+       "eds": {
+        "x": 112,
+        "y": 75,
+        "w": 84,
+        "h": 24,
+        "sel": "li",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/16/400",
+        "eds": "10/16/400"
+       }
+      },
+      {
+       "key": "text:café",
+       "role": "text",
+       "text": "café",
+       "edsText": "café",
+       "byPosition": false,
+       "origin": {
+        "x": 70,
+        "y": 80,
+        "w": 27,
+        "h": 13
+       },
+       "eds": {
+        "x": 70,
+        "y": 80,
+        "w": 27,
+        "h": 13,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/16/400",
+        "eds": "10/16/400"
+       }
+      },
+      {
+       "key": "text:workshops",
+       "role": "text",
+       "text": "workshops",
+       "edsText": "workshops",
+       "byPosition": false,
+       "origin": {
+        "x": 122,
+        "y": 80,
+        "w": 64,
+        "h": 13
+       },
+       "eds": {
+        "x": 122,
+        "y": 80,
+        "w": 64,
+        "h": 13,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/16/400",
+        "eds": "10/16/400"
+       }
+      },
+      {
+       "key": "box:div#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 112,
+        "w": 402,
+        "h": 35
+       },
+       "eds": {
+        "x": 60,
+        "y": 112,
+        "w": 402,
+        "h": 35,
+        "sel": "div.card-grid-foot",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "link:directions →",
+       "role": "link",
+       "text": "directions →",
+       "edsText": "directions →",
+       "byPosition": false,
+       "origin": {
+        "x": 380,
+        "y": 123,
+        "w": 82,
+        "h": 24
+       },
+       "eds": {
+        "x": 379,
+        "y": 123,
+        "w": 82,
+        "h": 24,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/600",
+        "eds": "14/22/600"
+       }
+      },
+      {
+       "key": "text:→",
+       "role": "text",
+       "text": "→",
+       "edsText": "→",
+       "byPosition": false,
+       "origin": {
+        "x": 448,
+        "y": 123,
+        "w": 14,
+        "h": 22
+       },
+       "eds": {
+        "x": 447,
+        "y": 123,
+        "w": 14,
+        "h": 22,
+        "sel": "span.arrow",
+        "role": "text"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/600",
+        "eds": "14/22/600"
+       }
+      },
+      {
+       "key": "text:mon–sun · 7am–7pm",
+       "role": "text",
+       "text": "mon–sun · 7am–7pm",
+       "edsText": "mon–sun · 7am–7pm",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 128,
+        "w": 111,
+        "h": 13
+       },
+       "eds": {
+        "x": 60,
+        "y": 128,
+        "w": 111,
+        "h": 13,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/400",
+        "eds": "10/17/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1301,
+       "y": 5250,
+       "w": 483,
+       "h": 166
+      },
+      "eds": {
+       "x": 1301,
+       "y": 5250,
+       "w": 483,
+       "h": 166
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 12,
+      "within": 12,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div > div > article"
+     },
+     "eds": {
+      "path": "div.card-grid-results > div.card-grid-items > article.card-grid-card"
+     },
+     "rows": [
+      {
+       "key": "heading:fréscopa georgetown",
+       "role": "heading",
+       "text": "fréscopa georgetown",
+       "edsText": "fréscopa georgetown",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 19,
+        "w": 199,
+        "h": 22
+       },
+       "eds": {
+        "x": 60,
+        "y": 19,
+        "w": 199,
+        "h": 22,
+        "sel": "h3#fréscopa-georgetown",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/22/700",
+        "eds": "19/22/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 22,
+        "y": 21,
+        "w": 22,
+        "h": 22
+       },
+       "eds": {
+        "x": 22,
+        "y": 21,
+        "w": 22,
+        "h": 22,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "text:washington, dc",
+       "role": "text",
+       "text": "washington, dc",
+       "edsText": "washington, dc",
+       "byPosition": false,
+       "origin": {
+        "x": 363,
+        "y": 26,
+        "w": 99,
+        "h": 13
+       },
+       "eds": {
+        "x": 363,
+        "y": 26,
+        "w": 99,
+        "h": 13,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/400",
+        "eds": "10/17/400"
+       }
+      },
+      {
+       "key": "text:3040 m st nw, washington, dc",
+       "role": "text",
+       "text": "3040 m st nw, washington, dc",
+       "edsText": "3040 m st nw, washington, dc",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 48,
+        "w": 200,
+        "h": 18
+       },
+       "eds": {
+        "x": 60,
+        "y": 48,
+        "w": 200,
+        "h": 18,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "box:span#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": true,
+       "origin": {
+        "x": 60,
+        "y": 75,
+        "w": 46,
+        "h": 24
+       },
+       "eds": {
+        "x": 60,
+        "y": 75,
+        "w": 46,
+        "h": 24,
+        "sel": "li",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/16/400",
+        "eds": "10/16/400"
+       }
+      },
+      {
+       "key": "box:span#2",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": true,
+       "origin": {
+        "x": 112,
+        "y": 75,
+        "w": 82,
+        "h": 24
+       },
+       "eds": {
+        "x": 112,
+        "y": 75,
+        "w": 82,
+        "h": 24,
+        "sel": "li",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/16/400",
+        "eds": "10/16/400"
+       }
+      },
+      {
+       "key": "text:café",
+       "role": "text",
+       "text": "café",
+       "edsText": "café",
+       "byPosition": false,
+       "origin": {
+        "x": 70,
+        "y": 80,
+        "w": 27,
+        "h": 13
+       },
+       "eds": {
+        "x": 70,
+        "y": 80,
+        "w": 27,
+        "h": 13,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/16/400",
+        "eds": "10/16/400"
+       }
+      },
+      {
+       "key": "text:showroom",
+       "role": "text",
+       "text": "showroom",
+       "edsText": "showroom",
+       "byPosition": false,
+       "origin": {
+        "x": 122,
+        "y": 80,
+        "w": 62,
+        "h": 13
+       },
+       "eds": {
+        "x": 122,
+        "y": 80,
+        "w": 62,
+        "h": 13,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/16/400",
+        "eds": "10/16/400"
+       }
+      },
+      {
+       "key": "box:div#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 112,
+        "w": 402,
+        "h": 35
+       },
+       "eds": {
+        "x": 60,
+        "y": 112,
+        "w": 402,
+        "h": 35,
+        "sel": "div.card-grid-foot",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "link:directions →",
+       "role": "link",
+       "text": "directions →",
+       "edsText": "directions →",
+       "byPosition": false,
+       "origin": {
+        "x": 380,
+        "y": 123,
+        "w": 82,
+        "h": 24
+       },
+       "eds": {
+        "x": 379,
+        "y": 123,
+        "w": 82,
+        "h": 24,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/600",
+        "eds": "14/22/600"
+       }
+      },
+      {
+       "key": "text:→",
+       "role": "text",
+       "text": "→",
+       "edsText": "→",
+       "byPosition": false,
+       "origin": {
+        "x": 448,
+        "y": 123,
+        "w": 14,
+        "h": 22
+       },
+       "eds": {
+        "x": 447,
+        "y": 123,
+        "w": 14,
+        "h": 22,
+        "sel": "span.arrow",
+        "role": "text"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/600",
+        "eds": "14/22/600"
+       }
+      },
+      {
+       "key": "text:mon–sun · 7am–7pm",
+       "role": "text",
+       "text": "mon–sun · 7am–7pm",
+       "edsText": "mon–sun · 7am–7pm",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 128,
+        "w": 111,
+        "h": 13
+       },
+       "eds": {
+        "x": 60,
+        "y": 128,
+        "w": 111,
+        "h": 13,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/400",
+        "eds": "10/17/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1301,
+       "y": 5430,
+       "w": 483,
+       "h": 166
+      },
+      "eds": {
+       "x": 1301,
+       "y": 5430,
+       "w": 483,
+       "h": 166
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 12,
+      "within": 12,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 25,
+  "within": 123,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

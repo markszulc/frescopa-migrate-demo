@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-10T00:19:44.090Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-10T00:24:48.780Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-10T02-58-45-784Z",
+          "at": "2026-12-10T02:59:58.097Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-10T03-01-20-375Z",
+          "at": "2026-12-10T03:02:32.953Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T03-04-50-332Z",
+          "at": "2026-12-10T03:06:00.691Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T03-07-30-134Z",
+          "at": "2026-12-10T03:08:40.321Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T03-15-15-067Z",
+          "at": "2026-12-10T03:16:26.731Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-10T03-31-14-792Z",
+          "at": "2026-12-10T03:33:59.832Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T04-59-12-761Z",
+          "at": "2026-12-10T05:00:25.259Z",
+          "verdict": "pass",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "extend",
+          "reason": "round 2 (all-2026-12-10T03-01-20-375Z) measured a CDN-cached page-intro.css: its pixel stage repeated round 1's 9px step / Δh -9 while its own unit stage, seconds later, read docH 4234 = origin (round2-stale-cdn.log)",
+          "at": "2026-12-10T03:07:27.295Z",
+          "counted": 3
+        }
+      ]
+    }
+  }
+}

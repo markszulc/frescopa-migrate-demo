@@ -1,0 +1,79 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "film-band",
+  "title": "Film band",
+  "looks": [
+    {
+      "name": "default",
+      "description": "charcoal band, amber glow from the top, centred 960px column, 16:9 rounded frame with a decorative play mark"
+    }
+  ],
+  "properties": [
+    {
+      "name": "eyebrow",
+      "type": "text",
+      "part": "eyebrow"
+    },
+    {
+      "name": "heading",
+      "type": "text",
+      "required": true,
+      "part": "title"
+    },
+    {
+      "name": "poster",
+      "type": "image",
+      "required": true,
+      "part": "media"
+    },
+    {
+      "name": "time",
+      "type": "text",
+      "part": "time",
+      "description": "running time m:ss, shown on the frame"
+    },
+    {
+      "name": "note",
+      "type": "text",
+      "part": "note"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "glow",
+      "selector": ".film-band-glow"
+    },
+    {
+      "part": "inner",
+      "selector": ".film-band-inner"
+    },
+    {
+      "part": "eyebrow",
+      "selector": ".film-band-eyebrow"
+    },
+    {
+      "part": "title",
+      "selector": ".film-band-title"
+    },
+    {
+      "part": "frame",
+      "selector": ".film-band-frame"
+    },
+    {
+      "part": "media",
+      "selector": ".film-band-media"
+    },
+    {
+      "part": "play",
+      "selector": ".film-band-play"
+    },
+    {
+      "part": "time",
+      "selector": ".film-band-time"
+    },
+    {
+      "part": "note",
+      "selector": ".film-band-note"
+    }
+  ]
+}

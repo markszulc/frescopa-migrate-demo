@@ -1,0 +1,499 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-09T23:27:52.729Z",
+    "stardustVersion": "0.55.0"
+  },
+  "modules": [
+    {
+      "id": "site-header",
+      "slots": [
+        {
+          "name": "logo",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "nav-links",
+          "type": "link-list",
+          "required": true
+        },
+        {
+          "name": "utility-icons",
+          "type": "icon-list",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "frescopa-atelier",
+          "selector": "header"
+        },
+        {
+          "slug": "frescopa-atelier-index-html",
+          "selector": "header"
+        },
+        {
+          "slug": "frescopa-atelier-landing-html",
+          "selector": "header"
+        },
+        {
+          "slug": "frescopa-atelier-blog-html",
+          "selector": "header"
+        },
+        {
+          "slug": "frescopa-atelier-machines-html",
+          "selector": "header"
+        },
+        {
+          "slug": "frescopa-atelier-beverages-html",
+          "selector": "header"
+        },
+        {
+          "slug": "frescopa-atelier-cafe-html",
+          "selector": "header"
+        }
+      ],
+      "status": "candidate",
+      "signals": [
+        "nav labels identical on 7/7 pages"
+      ]
+    },
+    {
+      "id": "site-footer",
+      "slots": [
+        {
+          "name": "logo",
+          "type": "image",
+          "required": false
+        },
+        {
+          "name": "blurb",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "newsletter-heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "newsletter-form",
+          "type": "form",
+          "required": false
+        },
+        {
+          "name": "link-columns",
+          "type": "link-list",
+          "required": true
+        },
+        {
+          "name": "legal",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "social-links",
+          "type": "link-list",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "frescopa-atelier",
+          "selector": "footer"
+        },
+        {
+          "slug": "frescopa-atelier-index-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "frescopa-atelier-landing-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "frescopa-atelier-blog-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "frescopa-atelier-machines-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "frescopa-atelier-beverages-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "frescopa-atelier-cafe-html",
+          "selector": "footer"
+        }
+      ],
+      "status": "candidate",
+      "signals": [
+        "headings Shop/Company/Support on 7/7",
+        "form email on 7/7"
+      ]
+    },
+    {
+      "id": "photo-hero",
+      "slots": [
+        {
+          "name": "eyebrow",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "lede",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "primary-cta",
+          "type": "link",
+          "required": false
+        },
+        {
+          "name": "secondary-cta",
+          "type": "link",
+          "required": false
+        },
+        {
+          "name": "background-image",
+          "type": "image",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "frescopa-atelier",
+          "selector": "#main > section:nth-of-type(1)"
+        },
+        {
+          "slug": "frescopa-atelier-index-html",
+          "selector": "#main > section:nth-of-type(1)"
+        },
+        {
+          "slug": "frescopa-atelier-landing-html",
+          "selector": "#dc-root > div > div > section:nth-of-type(1)"
+        },
+        {
+          "slug": "frescopa-atelier-cafe-html",
+          "selector": "#dc-root > div > div > section:nth-of-type(1)"
+        }
+      ],
+      "status": "candidate",
+      "signals": [
+        "full-bleed photo + scrim gradient + h1 + dual CTA"
+      ]
+    },
+    {
+      "id": "page-intro",
+      "slots": [
+        {
+          "name": "eyebrow",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "lede",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "frescopa-atelier-blog-html",
+          "selector": "#dc-root > div > div > section:nth-of-type(1)"
+        },
+        {
+          "slug": "frescopa-atelier-machines-html",
+          "selector": "#dc-root > div > div > section:nth-of-type(1)"
+        },
+        {
+          "slug": "frescopa-atelier-beverages-html",
+          "selector": "#dc-root > div > div > section:nth-of-type(1)"
+        }
+      ],
+      "status": "candidate",
+      "signals": [
+        "paper-2 band, eyebrow + h1 + lede, no image"
+      ]
+    },
+    {
+      "id": "closing-cta-band",
+      "slots": [
+        {
+          "name": "eyebrow",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "body",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "ctas",
+          "type": "link-list",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "frescopa-atelier",
+          "selector": "#main > section:nth-of-type(9)"
+        },
+        {
+          "slug": "frescopa-atelier-landing-html",
+          "selector": "#dc-root > div > div > section:nth-of-type(10)"
+        },
+        {
+          "slug": "frescopa-atelier-beverages-html",
+          "selector": "#dc-root > div > div > section:nth-of-type(5)"
+        },
+        {
+          "slug": "frescopa-atelier-cafe-html",
+          "selector": "#dc-root > div > div > section:nth-of-type(7)"
+        }
+      ],
+      "status": "candidate",
+      "signals": [
+        "charcoal band + amber radial glow, centred heading + CTAs, last section"
+      ]
+    },
+    {
+      "id": "media-split",
+      "slots": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "eyebrow",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "body",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "chips",
+          "type": "text-list",
+          "required": false
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "frescopa-atelier-beverages-html",
+          "selector": "#dc-root > div > div > section:nth-of-type(2)"
+        },
+        {
+          "slug": "frescopa-atelier-beverages-html",
+          "selector": "#dc-root > div > div > section:nth-of-type(3)"
+        },
+        {
+          "slug": "frescopa-atelier-beverages-html",
+          "selector": "#dc-root > div > div > section:nth-of-type(4)"
+        },
+        {
+          "slug": "frescopa-atelier-cafe-html",
+          "selector": "#dc-root > div > div > section:nth-of-type(3)"
+        }
+      ],
+      "status": "candidate",
+      "signals": [
+        "rounded image + copy column, alternating sides"
+      ]
+    },
+    {
+      "id": "flavour-dna",
+      "slots": [
+        {
+          "name": "eyebrow",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "body",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "radar-card",
+          "type": "widget",
+          "required": false
+        },
+        {
+          "name": "mode-chips",
+          "type": "button-list",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "frescopa-atelier",
+          "selector": "#main > section:nth-of-type(3)"
+        },
+        {
+          "slug": "frescopa-atelier-landing-html",
+          "selector": "#dc-root > div > div > section:nth-of-type(4)"
+        }
+      ],
+      "status": "candidate",
+      "signals": [
+        "identical heading \"Your taste, drawn one cup at a time.\" + radar chart widget"
+      ]
+    },
+    {
+      "id": "card-grid",
+      "slots": [
+        {
+          "name": "eyebrow",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "cards",
+          "type": "card-list",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "frescopa-atelier",
+          "selector": "#main > section:nth-of-type(5)"
+        },
+        {
+          "slug": "frescopa-atelier-blog-html",
+          "selector": "#dc-root > div > div > section:nth-of-type(3)"
+        },
+        {
+          "slug": "frescopa-atelier-cafe-html",
+          "selector": "#dc-root > div > div > section:nth-of-type(4)"
+        },
+        {
+          "slug": "frescopa-atelier-cafe-html",
+          "selector": "#dc-root > div > div > section:nth-of-type(2)"
+        }
+      ],
+      "status": "candidate",
+      "signals": [
+        "repeating 22px-radius cards with image/eyebrow/h3/meta"
+      ]
+    },
+    {
+      "id": "product-family",
+      "slots": [
+        {
+          "name": "eyebrow",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "lede",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "how-it-differs",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "products",
+          "type": "card-list",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "frescopa-atelier-machines-html",
+          "selector": "#dc-root > div > div > section:nth-of-type(3)"
+        },
+        {
+          "slug": "frescopa-atelier-machines-html",
+          "selector": "#dc-root > div > div > section:nth-of-type(4)"
+        },
+        {
+          "slug": "frescopa-atelier-machines-html",
+          "selector": "#dc-root > div > div > section:nth-of-type(5)"
+        },
+        {
+          "slug": "frescopa-atelier-machines-html",
+          "selector": "#dc-root > div > div > section:nth-of-type(6)"
+        }
+      ],
+      "status": "candidate",
+      "signals": [
+        "repeat group ×4 on machines: heading + \"How they differ\" aside + product cards"
+      ]
+    },
+    {
+      "id": "chip-filter",
+      "slots": [
+        {
+          "name": "chips",
+          "type": "button-list",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "frescopa-atelier-machines-html",
+          "selector": "#dc-root > div > div > section:nth-of-type(2)"
+        },
+        {
+          "slug": "frescopa-atelier-blog-html",
+          "selector": "#dc-root > div > div > section:nth-of-type(3) [role=tablist], #dc-root > div > div > section:nth-of-type(3) > div:first-child"
+        }
+      ],
+      "status": "candidate",
+      "signals": [
+        "pill filter chips, first active burgundy"
+      ]
+    }
+  ]
+}

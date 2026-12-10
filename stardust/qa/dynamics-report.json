@@ -1,0 +1,191 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics check",
+  "writtenAt": "2026-12-10T05:09:29.582Z",
+  "origin": "https://main--bc0af512--aemcoder.aem.live",
+  "parity": "stardust/dynamics/parity.json",
+  "contract": "stardust/martech-contract.json"
+ },
+ "results": [
+  {
+   "feature": "client-rendered design-system pages",
+   "id": "cr-main-empty-at-load-filled-after-client-rendered-page",
+   "class": "CR",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × main h1 (min 1)",
+   "thirdParty": "",
+   "ms": 2497,
+   "environmentLimit": null
+  },
+  {
+   "feature": "client-rendered design-system pages",
+   "id": "cr-main-empty-at-load-filled-after-client-rendered-page",
+   "class": "CR",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × main h1 (min 1)",
+   "thirdParty": "",
+   "ms": 2141,
+   "environmentLimit": null
+  },
+  {
+   "feature": "client-rendered design-system pages",
+   "id": "cr-main-empty-at-load-filled-after-client-rendered-page",
+   "class": "CR",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × main h1 (min 1)",
+   "thirdParty": "",
+   "ms": 2408,
+   "environmentLimit": null
+  },
+  {
+   "feature": "client-rendered design-system pages",
+   "id": "cr-main-empty-at-load-filled-after-client-rendered-page",
+   "class": "CR",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × main h1 (min 1)",
+   "thirdParty": "",
+   "ms": 2150,
+   "environmentLimit": null
+  },
+  {
+   "feature": "client-rendered design-system pages",
+   "id": "cr-main-empty-at-load-filled-after-client-rendered-page",
+   "class": "CR",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × main h1 (min 1)",
+   "thirdParty": "",
+   "ms": 2099,
+   "environmentLimit": null
+  },
+  {
+   "feature": "client-rendered design-system pages",
+   "id": "cr-main-empty-at-load-filled-after-client-rendered-page",
+   "class": "CR",
+   "status": "done",
+   "type": "no-page-errors",
+   "pass": true,
+   "detail": "none on 6 page(s)",
+   "thirdParty": "",
+   "ms": 12934,
+   "environmentLimit": null
+  },
+  {
+   "feature": "footer newsletter signup (rows 2 + 3 merged)",
+   "id": "f-form-fr-ftr-signup-no-action-js-wired-1-fields",
+   "class": "F",
+   "status": "interim",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × form.signup input[type=email] (min 1)",
+   "thirdParty": "",
+   "ms": 2428,
+   "environmentLimit": null
+  },
+  {
+   "feature": "footer newsletter signup (rows 2 + 3 merged)",
+   "id": "f-form-fr-ftr-signup-no-action-js-wired-1-fields",
+   "class": "F",
+   "status": "interim",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × form.signup input[type=email] (min 1)",
+   "thirdParty": "",
+   "ms": 2070,
+   "environmentLimit": null
+  },
+  {
+   "feature": "café tour request widget",
+   "id": "f-form-less-control-group-in-section-8-controls-submit-reque",
+   "class": "F",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "5 × .widget form, .widget button (min 5)",
+   "thirdParty": "",
+   "ms": 2235,
+   "environmentLimit": null
+  },
+  {
+   "feature": "flavour-DNA radar, morning calendar, chip filters",
+   "id": "client-widgets",
+   "class": "W",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × .flavour-dna svg (min 1)",
+   "thirdParty": "",
+   "ms": 2257,
+   "environmentLimit": null
+  },
+  {
+   "feature": "flavour-DNA radar, morning calendar, chip filters",
+   "id": "client-widgets",
+   "class": "W",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × .flavour-dna.calendar (min 1)",
+   "thirdParty": "",
+   "ms": 2221,
+   "environmentLimit": null
+  },
+  {
+   "feature": "flavour-DNA radar, morning calendar, chip filters",
+   "id": "client-widgets",
+   "class": "W",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × .flavour-dna svg (min 1)",
+   "thirdParty": "",
+   "ms": 2103,
+   "environmentLimit": null
+  },
+  {
+   "feature": "flavour-DNA radar, morning calendar, chip filters",
+   "id": "client-widgets",
+   "class": "W",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "6 × .chip-filter-bar [role=button] (min 6)",
+   "thirdParty": "",
+   "ms": 2128,
+   "environmentLimit": null
+  },
+  {
+   "feature": "flavour-DNA radar, morning calendar, chip filters",
+   "id": "client-widgets",
+   "class": "W",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "5 × .chip-filter-bar [role=button] (min 5)",
+   "thirdParty": "",
+   "ms": 2093,
+   "environmentLimit": null
+  },
+  {
+   "feature": "martech: consent + tag routing",
+   "id": "martech",
+   "class": "T",
+   "status": "scaffolded-off",
+   "type": "martech",
+   "pass": true,
+   "detail": "no tag host requested (0 gated · 0 cross-site host(s) blocked)",
+   "thirdParty": "",
+   "ms": 6271,
+   "environmentLimit": null
+  }
+ ]
+}

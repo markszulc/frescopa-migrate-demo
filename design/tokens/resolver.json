@@ -1,0 +1,47 @@
+{
+  "version": "2025.10",
+  "sets": {
+    "base": {
+      "sources": [
+        {
+          "$ref": "tokens.json"
+        }
+      ]
+    }
+  },
+  "modifiers": {
+    "scope": {
+      "contexts": {
+        "none": [],
+        "btn-cream": [
+          {
+            "btn": {
+              "bg": {
+                "$value": "{paper.default}"
+              },
+              "fg": {
+                "$value": "{burgundy.default}"
+              }
+            }
+          }
+        ]
+      },
+      "default": "none",
+      "$extensions": {
+        "com.stardust": {
+          "conditions": {
+            "btn-cream": ".btn-cream"
+          }
+        }
+      }
+    }
+  },
+  "resolutionOrder": [
+    {
+      "$ref": "#/sets/base"
+    },
+    {
+      "$ref": "#/modifiers/scope"
+    }
+  ]
+}

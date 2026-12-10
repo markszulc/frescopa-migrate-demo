@@ -1,0 +1,276 @@
+/* cafe-tour — lifted from frescopa-atelier-cafe-html.css (.cf-tour), mobile-first */
+main > .section.cafe-tour-container {
+  padding-block: clamp(3rem, 2rem + 3vw, 5rem);
+}
+
+.cafe-tour {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: clamp(2rem, 1rem + 4vw, 4rem);
+  align-items: start;
+}
+
+.cafe-tour .cafe-tour-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.cafe-tour .cafe-tour-intro p {
+  margin: 0;
+}
+
+.cafe-tour .cafe-tour-intro p:has(+ h2) {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+}
+
+.cafe-tour .cafe-tour-intro h2 {
+  max-width: 18ch;
+  margin: 0;
+  font-size: clamp(1.9rem, 1.4rem + 2vw, 2.8rem);
+  font-weight: 800;
+  line-height: 1.06;
+  letter-spacing: -0.02em;
+  color: var(--burgundy);
+}
+
+.cafe-tour .cafe-tour-intro h2 + p {
+  max-width: 46ch;
+  margin-top: 0.2rem;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: var(--ink-soft);
+}
+
+.cafe-tour .cafe-tour-intro ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  margin: 0.6rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cafe-tour .cafe-tour-intro li {
+  display: flex;
+  gap: 0.7rem;
+  align-items: baseline;
+  font-size: 1rem;
+  color: var(--ink);
+}
+
+.cafe-tour .cafe-tour-arrow {
+  font-weight: 700;
+  color: var(--terracotta);
+}
+
+.cafe-tour .cafe-tour-card {
+  padding: clamp(1.5rem, 1rem + 2vw, 2.4rem);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--r-xl);
+  box-shadow: var(--shadow-md);
+}
+
+.cafe-tour .cafe-tour-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.cafe-tour .cafe-tour-form[hidden],
+.cafe-tour .cafe-tour-done[hidden] {
+  display: none;
+}
+
+.cafe-tour .cafe-tour-formtitle {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--burgundy);
+}
+
+.cafe-tour .cafe-tour-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.cafe-tour .cafe-tour-field-interests {
+  gap: 0.5rem;
+}
+
+.cafe-tour .cafe-tour-field-label {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.cafe-tour .cafe-tour-field-opt {
+  letter-spacing: 0;
+  text-transform: none;
+  opacity: 0.7;
+}
+
+.cafe-tour .cafe-tour-field-opt-soft {
+  color: var(--ink-soft);
+}
+
+.cafe-tour .cafe-tour-field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.9rem;
+}
+
+.cafe-tour .cafe-tour-input {
+  width: 100%;
+  padding: 0.75rem 0.95rem;
+  font-family: var(--font-body);
+  font-size: 0.98rem;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  outline: none;
+}
+
+.cafe-tour .cafe-tour-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.cafe-tour .cafe-tour-pill {
+  padding: 0.42rem 0.85rem;
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  font-weight: 500;
+  line-height: var(--lh-body);
+  color: var(--ink);
+  cursor: pointer;
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: var(--r-pill);
+  transition: all 0.2s var(--ease-quint);
+}
+
+.cafe-tour .cafe-tour-pill.is-active {
+  color: var(--cream);
+  background: var(--burgundy);
+  border-color: var(--burgundy);
+}
+
+.cafe-tour .cafe-tour-error {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--terracotta-deep);
+}
+
+.cafe-tour .cafe-tour-submit {
+  margin-top: 0.3rem;
+}
+
+.cafe-tour .btn {
+  line-height: 1;
+  transition:
+    transform var(--dur-1) var(--ease-quint),
+    background-color var(--dur-1) var(--ease-quint),
+    box-shadow var(--dur-1) var(--ease-quint),
+    color var(--dur-1) var(--ease-quint),
+    border-color var(--dur-1) var(--ease-quint);
+}
+
+.cafe-tour .btn:active {
+  transform: translateY(0);
+}
+
+.cafe-tour .btn .arrow {
+  transition: transform var(--dur-1) var(--ease-quint);
+}
+
+.cafe-tour .btn:hover .arrow {
+  transform: translateX(3px);
+}
+
+.cafe-tour .btn-terracotta {
+  --btn-bg: var(--terracotta);
+}
+
+.cafe-tour .btn-terracotta:hover {
+  --btn-bg: var(--terracotta-deep);
+}
+
+.cafe-tour .btn-ghost {
+  --btn-fg: currentcolor;
+
+  background: transparent;
+  border-color: color-mix(in oklch, currentcolor 32%, transparent);
+}
+
+.cafe-tour .btn-ghost:hover {
+  background: color-mix(in oklch, currentcolor 8%, transparent);
+  border-color: color-mix(in oklch, currentcolor 55%, transparent);
+  box-shadow: none;
+}
+
+.cafe-tour .cafe-tour-fine {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+
+.cafe-tour .cafe-tour-done {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem 0.5rem;
+  text-align: center;
+}
+
+.cafe-tour .cafe-tour-tick {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  margin: 0 auto;
+  background: color-mix(in oklch, var(--amber) 24%, transparent);
+  border-radius: var(--r-pill);
+}
+
+.cafe-tour .cafe-tour-donetitle {
+  margin: 0;
+  font-size: 1.7rem;
+  font-weight: 800;
+  color: var(--burgundy);
+}
+
+.cafe-tour .cafe-tour-summary {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--ink);
+}
+
+.cafe-tour .cafe-tour-sent {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+
+.cafe-tour .cafe-tour-sent strong {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.cafe-tour .cafe-tour-again {
+  margin-top: 0.6rem;
+}

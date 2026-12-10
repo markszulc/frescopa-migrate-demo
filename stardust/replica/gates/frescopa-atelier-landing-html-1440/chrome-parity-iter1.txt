@@ -1,0 +1,13 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://markszulc.github.io/frescopa-atelier/landing.html (live side from cache stardust/replica/gates/frescopa-atelier-landing-html-1440/chrome-live.json, probed 2026-12-10T00:27:06.525Z — delete the file to re-probe)
+  build: http://localhost:8791/frescopa-atelier-landing-html-proposed.html
+
+■ header: ✓ parity — 5 paired of 5/5 texts, 4/4 icons
+  region live:  header.fr-hdr — outermost <header>, box 0,0 1440×75; selector #dc-root > div > div > div:nth-of-type(1) > header
+  region build: header.header.header--solid — outermost <header>, box 0,0 1440×75; selector body > div > header
+
+■ footer: ✓ parity — 20 paired of 20/20 texts, 4/4 icons
+  region live:  footer.fr-ftr — outermost <footer>, box 0,7970 1440×495; selector #dc-root > div > div > div:nth-of-type(2) > footer
+  region build: footer.footer.footer--ds — outermost <footer>, box 0,7970 1440×495; selector body > div > footer
+
+✓ chrome parity within tolerance — run crop-compare (pass bar item 5) to confirm in pixels.

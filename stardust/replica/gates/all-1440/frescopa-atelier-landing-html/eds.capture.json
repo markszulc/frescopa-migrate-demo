@@ -1,0 +1,27 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://main--bc0af512--aemcoder.aem.live/frescopa-atelier/landing",
+  "width": 1440,
+  "vh": 900,
+  "height": 8465,
+  "chunks": 10,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 1,
+    "intervals": 0,
+    "chains": 1,
+    "delays": [
+      3000
+    ]
+  },
+  "at": "2026-12-10T03:32:42.583Z"
+}

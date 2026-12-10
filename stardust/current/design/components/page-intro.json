@@ -1,0 +1,20 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "page-intro",
+  "title": "Page intro",
+  "properties": [
+    {
+      "name": "eyebrow",
+      "type": "text"
+    },
+    {
+      "name": "heading",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "lede",
+      "type": "text"
+    }
+  ]
+}

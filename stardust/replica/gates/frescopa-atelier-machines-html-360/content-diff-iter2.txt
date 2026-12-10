@@ -1,0 +1,14 @@
+[live-session] waiting to pace live navigations to markszulc.github.io (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 863 ms
+
+Content diff @ 360px (profile "generic", roots: .sc-host, header, footer)
+root ".sc-host"
+  source: 93 text nodes — 4 headings, 18 eyebrows, 25 CTAs, 46 body; 4 img
+  build: 93 text nodes — 4 headings, 18 eyebrows, 25 CTAs, 46 body; 4 img
+  editable texts (outermost h*/p/ul/ol): source 32 / build 32
+  attributes (placeholder/aria-label/title): source 16 / build 17; icons: source 6 / build 6
+root "header": absent on both sides (no <header> / [role="banner"] outside the main root(s)) — not compared
+root "footer": absent on both sides (no <footer> / [role="contentinfo"] outside the main root(s)) — not compared
+
+Findings: 1 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 1
+  🟡 EXTRA ARIA-LABEL [.sc-host]: build <nav> aria-label="Breadcrumb" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).

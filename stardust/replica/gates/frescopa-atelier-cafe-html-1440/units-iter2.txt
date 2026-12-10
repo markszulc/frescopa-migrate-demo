@@ -1,0 +1,202 @@
+[live-session] waiting to pace live navigations to markszulc.github.io (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 212 ms
+unit-geometry @ 1440px, tol 4px — https://markszulc.github.io/frescopa-atelier/cafe.html vs http://localhost:8791/frescopa-atelier-cafe-html-proposed.html
+unit 1 of ds-footer-col (required) .fr-ftr__cols > .fr-ftr__col=.footer__cols > .footer__col: origin 660,6946 175×265 vs served 660,6946 175×265 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "shop" | 0,0 175×13 | 0,0 175×13 | 0 | 0 | 0 | 0 | ✓ |
+| link "coffee" | 0,29 175×36 | 0,29 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "tea" | 0,65 175×36 | 0,65 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "cold-pressed juice" | 0,101 175×36 | 0,101 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "machines" | 0,138 175×36 | 0,138 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "accessories" | 0,174 175×36 | 0,174 175×36 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of ds-footer-col (required) .fr-ftr__cols > .fr-ftr__col=.footer__cols > .footer__col: origin 859,6946 175×265 vs served 859,6946 175×265 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "company" | 0,0 175×13 | 0,0 175×13 | 0 | 0 | 0 | 0 | ✓ |
+| link "our story" | 0,29 175×36 | 0,29 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "sustainability" | 0,65 175×36 | 0,65 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "fréscopa café" | 0,101 175×36 | 0,101 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "careers" | 0,138 175×36 | 0,138 175×36 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of ds-footer-col (required) .fr-ftr__cols > .fr-ftr__col=.footer__cols > .footer__col: origin 1057,6946 175×265 vs served 1057,6946 175×265 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "support" | 0,0 175×13 | 0,0 175×13 | 0 | 0 | 0 | 0 | ✓ |
+| link "contact us" | 0,29 175×36 | 0,29 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "delivery & returns" | 0,65 175×36 | 0,65 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "register your atelier" | 0,101 175×36 | 0,101 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "help centre" | 0,138 175×36 | 0,138 175×36 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of cafe-reason (required) section:has(+ #experience) > div > div > div=.cf-reasons > .cf-reason: origin 208,906 237×149 vs served 208,906 237×149 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:svg#1" | 0,0 30×30 | 0,0 30×30 | 0 | 0 | 0 | 0 | ✓ |
+| heading "taste before you commit" | 0,41 237×23 | 0,41 237×23 | 0 | 0 | 0 | 0 | ✓ |
+| text "flight through the coffee, tea and c" | 0,75 237×74 | 0,75 237×74 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of cafe-reason (required) section:has(+ #experience) > div > div > div=.cf-reasons > .cf-reason: origin 470,906 237×149 vs served 470,906 237×149 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:svg#1" | 0,0 30×30 | 0,0 30×30 | 0 | 0 | 0 | 0 | ✓ |
+| heading "meet the machines" | 0,41 237×23 | 0,41 237×23 | 0 | 0 | 0 | 0 | ✓ |
+| text "pull a shot on the atelier line your" | 0,75 237×74 | 0,75 237×74 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of cafe-reason (required) section:has(+ #experience) > div > div > div=.cf-reasons > .cf-reason: origin 733,906 237×149 vs served 733,906 237×149 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:svg#1" | 0,0 30×30 | 0,0 30×30 | 0 | 0 | 0 | 0 | ✓ |
+| heading "learn from the team" | 0,41 237×23 | 0,41 237×23 | 0 | 0 | 0 | 0 | ✓ |
+| text "brewing classes, latte-art labs and " | 0,75 237×74 | 0,75 237×74 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of cafe-reason (required) section:has(+ #experience) > div > div > div=.cf-reasons > .cf-reason: origin 995,906 237×149 vs served 995,906 237×149 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:svg#1" | 0,0 30×30 | 0,0 30×30 | 0 | 0 | 0 | 0 | ✓ |
+| heading "somewhere to linger" | 0,41 237×23 | 0,41 237×23 | 0 | 0 | 0 | 0 | ✓ |
+| text "a warm room to meet, work, or read t" | 0,75 237×74 | 0,75 237×74 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of cafe-event (required) #whatson article=.cf-events > .cf-event: origin 208,2951 324×230 vs served 208,2951 324×230 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "tuesday" | 25,24 52×14 | 25,24 52×14 | 0 | 0 | 0 | 0 | ✓ |
+| heading "origins cupping" | 25,49 274×24 | 25,49 274×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "taste three single-origin lots side " | 25,81 266×42 | 25,81 266×42 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div#1" | 25,166 274×40 | 25,166 274×40 | 0 | 0 | 0 | 0 | ✓ |
+| text "free" | 264,182 35×20 | 264,182 35×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "6:30–7:30pm" | 25,186 69×14 | 25,186 69×14 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of cafe-event (required) #whatson article=.cf-events > .cf-event: origin 558,2951 324×230 vs served 558,2951 324×230 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "wednesday" | 25,24 71×14 | 25,24 71×14 | 0 | 0 | 0 | 0 | ✓ |
+| heading "latte-art lab" | 25,49 274×24 | 25,49 274×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "hands-on milk steaming and pour prac" | 25,81 211×65 | 25,81 211×65 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div#1" | 25,166 274×40 | 25,166 274×40 | 0 | 0 | 0 | 0 | ✓ |
+| text "$15" | 273,182 26×20 | 273,182 26×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "6:00–7:30pm" | 25,186 69×14 | 25,186 69×14 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of cafe-event (required) #whatson article=.cf-events > .cf-event: origin 908,2951 324×230 vs served 908,2951 324×230 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "thursday" | 25,24 60×14 | 25,24 60×14 | 0 | 0 | 0 | 0 | ✓ |
+| heading "home brewing 101" | 25,49 274×24 | 25,49 274×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "dial in grind, dose and time for a f" | 25,81 247×42 | 25,81 247×42 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div#1" | 25,166 274×40 | 25,166 274×40 | 0 | 0 | 0 | 0 | ✓ |
+| text "free" | 264,182 35×20 | 264,182 35×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "6:30–8:00pm" | 25,186 69×14 | 25,186 69×14 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of cafe-event (required) #whatson article=.cf-events > .cf-event: origin 208,3206 324×207 vs served 208,3206 324×207 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "saturday" | 25,24 58×14 | 25,24 58×14 | 0 | 0 | 0 | 0 | ✓ |
+| heading "slow morning cupping" | 25,49 274×24 | 25,49 274×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "a relaxed community tasting over pas" | 25,81 245×42 | 25,81 245×42 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div#1" | 25,144 274×40 | 25,144 274×40 | 0 | 0 | 0 | 0 | ✓ |
+| text "free" | 264,159 35×20 | 264,159 35×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "9:00–11:00am" | 25,163 76×14 | 25,163 76×14 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of cafe-stat (required) #locations > div > div:nth-of-type(1) > div=.cf-stats > .cf-stat: origin 208,3885 237×69 vs served 208,3885 237×69 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "1,200+" | 0,-6 147×57 | 0,-6 147×57 | 0 | 0 | 0 | 0 | ✓ |
+| text "cafés nationwide" | 0,52 121×14 | 0,52 121×14 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of cafe-stat (required) #locations > div > div:nth-of-type(1) > div=.cf-stats > .cf-stat: origin 470,3885 237×69 vs served 470,3885 237×69 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "190" | 0,-6 77×57 | 0,-6 77×57 | 0 | 0 | 0 | 0 | ✓ |
+| text "cities" | 0,52 40×14 | 0,52 40×14 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of cafe-stat (required) #locations > div > div:nth-of-type(1) > div=.cf-stats > .cf-stat: origin 733,3885 237×69 vs served 733,3885 237×69 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "48" | 0,-6 58×57 | 0,-6 58×57 | 0 | 0 | 0 | 0 | ✓ |
+| text "states" | 0,52 44×14 | 0,52 44×14 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of cafe-stat (required) #locations > div > div:nth-of-type(1) > div=.cf-stats > .cf-stat: origin 995,3885 237×69 vs served 995,3885 237×69 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "12" | 0,-6 46×57 | 0,-6 46×57 | 0 | 0 | 0 | 0 | ✓ |
+| text "flagship showrooms" | 0,52 144×14 | 0,52 144×14 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of cafe-region-pill (required) #locations > div > div:nth-of-type(2) > div:nth-of-type(2) > button=#locations .cf-pills > .cf-pill: origin 208,4571 100×39 vs served 208,4571 100×39 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "all regions" | 17,10 66×18 | 17,10 66×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of cafe-region-pill (required) #locations > div > div:nth-of-type(2) > div:nth-of-type(2) > button=#locations .cf-pills > .cf-pill: origin 316,4571 61×39 vs served 316,4571 61×39 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "east" | 17,10 27×18 | 17,10 27×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of cafe-region-pill (required) #locations > div > div:nth-of-type(2) > div:nth-of-type(2) > button=#locations .cf-pills > .cf-pill: origin 386,4571 87×39 vs served 386,4571 87×39 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "midwest" | 17,10 53×18 | 17,10 53×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of cafe-region-pill (required) #locations > div > div:nth-of-type(2) > div:nth-of-type(2) > button=#locations .cf-pills > .cf-pill: origin 481,4571 71×39 vs served 481,4571 71×39 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "south" | 17,10 37×18 | 17,10 37×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 5 of cafe-region-pill (required) #locations > div > div:nth-of-type(2) > div:nth-of-type(2) > button=#locations .cf-pills > .cf-pill: origin 560,4571 66×39 vs served 560,4571 66×39 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "west" | 17,10 32×18 | 17,10 32×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of cafe-location (required) #locations article:has(> svg)=.cf-results__list > .cf-loc: origin 741,4670 483×166 vs served 741,4670 483×166 → Δx 0 Δy 0 Δw 0 Δh 0; 12 elements: 12 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "fréscopa williamsburg" | 60,19 208×22 | 60,19 208×22 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 22,21 22×22 | 22,21 22×22 | 0 | 0 | 0 | 0 | ✓ |
+| text "brooklyn, ny" | 380,26 81×13 | 380,26 81×13 | 0 | 0 | 0 | 0 | ✓ |
+| text "134 n 6th st, brooklyn, ny" | 60,48 169×18 | 60,48 169×18 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span#1" | 60,75 46×24 | 60,75 46×24 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span#2" | 112,75 82×24 | 112,75 82×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "café" | 70,80 27×13 | 70,80 27×13 | 0 | 0 | 0 | 0 | ✓ |
+| text "showroom" | 122,80 62×13 | 122,80 62×13 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div#1" | 60,112 402×35 | 60,112 402×35 | 0 | 0 | 0 | 0 | ✓ |
+| link "directions →" | 380,123 82×24 | 380,123 82×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "→" | 448,123 14×22 | 448,123 14×22 | 0 | 0 | 0 | 0 | ✓ |
+| text "mon–sun · 7am–8pm" | 60,128 111×13 | 60,128 111×13 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of cafe-location (required) #locations article:has(> svg)=.cf-results__list > .cf-loc: origin 741,4850 483×166 vs served 741,4850 483×166 → Δx 0 Δy 0 Δw 0 Δh 0; 12 elements: 12 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "fréscopa seaport" | 60,19 161×22 | 60,19 161×22 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 22,21 22×22 | 22,21 22×22 | 0 | 0 | 0 | 0 | ✓ |
+| text "boston, ma" | 391,26 70×13 | 391,26 70×13 | 0 | 0 | 0 | 0 | ✓ |
+| text "48 harbor way, boston, ma" | 60,48 178×18 | 60,48 178×18 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span#1" | 60,75 46×24 | 60,75 46×24 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span#2" | 112,75 82×24 | 112,75 82×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "café" | 70,80 27×13 | 70,80 27×13 | 0 | 0 | 0 | 0 | ✓ |
+| text "showroom" | 122,80 62×13 | 122,80 62×13 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div#1" | 60,112 402×35 | 60,112 402×35 | 0 | 0 | 0 | 0 | ✓ |
+| link "directions →" | 380,123 82×24 | 380,123 82×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "→" | 448,123 14×22 | 448,123 14×22 | 0 | 0 | 0 | 0 | ✓ |
+| text "mon–sun · 7am–7pm" | 60,128 111×13 | 60,128 111×13 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of cafe-location (required) #locations article:has(> svg)=.cf-results__list > .cf-loc: origin 741,5030 483×166 vs served 741,5030 483×166 → Δx 0 Δy 0 Δw 0 Δh 0; 10 elements: 10 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "fréscopa back bay" | 60,19 172×22 | 60,19 172×22 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 22,21 22×22 | 22,21 22×22 | 0 | 0 | 0 | 0 | ✓ |
+| text "boston, ma" | 391,26 70×13 | 391,26 70×13 | 0 | 0 | 0 | 0 | ✓ |
+| text "221 newbury st, boston, ma" | 60,48 183×18 | 60,48 183×18 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span#1" | 60,75 46×24 | 60,75 46×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "café" | 70,80 27×13 | 70,80 27×13 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div#1" | 60,112 402×35 | 60,112 402×35 | 0 | 0 | 0 | 0 | ✓ |
+| link "directions →" | 380,123 82×24 | 380,123 82×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "→" | 448,123 14×22 | 448,123 14×22 | 0 | 0 | 0 | 0 | ✓ |
+| text "mon–sun · 6:30am–7pm" | 60,128 127×13 | 60,128 127×13 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of cafe-location (required) #locations article:has(> svg)=.cf-results__list > .cf-loc: origin 741,5210 483×166 vs served 741,5210 483×166 → Δx 0 Δy 0 Δw 0 Δh 0; 12 elements: 12 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "fréscopa rittenhouse" | 60,19 197×22 | 60,19 197×22 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 22,21 22×22 | 22,21 22×22 | 0 | 0 | 0 | 0 | ✓ |
+| text "philadelphia, pa" | 362,26 99×13 | 362,26 99×13 | 0 | 0 | 0 | 0 | ✓ |
+| text "1820 walnut st, philadelphia, pa" | 60,48 206×18 | 60,48 206×18 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span#1" | 60,75 46×24 | 60,75 46×24 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span#2" | 112,75 84×24 | 112,75 84×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "café" | 70,80 27×13 | 70,80 27×13 | 0 | 0 | 0 | 0 | ✓ |
+| text "workshops" | 122,80 64×13 | 122,80 64×13 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div#1" | 60,112 402×35 | 60,112 402×35 | 0 | 0 | 0 | 0 | ✓ |
+| link "directions →" | 380,123 82×24 | 380,123 82×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "→" | 448,123 14×22 | 448,123 14×22 | 0 | 0 | 0 | 0 | ✓ |
+| text "mon–sun · 7am–7pm" | 60,128 111×13 | 60,128 111×13 | 0 | 0 | 0 | 0 | ✓ |
+unit 5 of cafe-location (required) #locations article:has(> svg)=.cf-results__list > .cf-loc: origin 741,5390 483×166 vs served 741,5390 483×166 → Δx 0 Δy 0 Δw 0 Δh 0; 12 elements: 12 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "fréscopa georgetown" | 60,19 199×22 | 60,19 199×22 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 22,21 22×22 | 22,21 22×22 | 0 | 0 | 0 | 0 | ✓ |
+| text "washington, dc" | 363,26 99×13 | 363,26 99×13 | 0 | 0 | 0 | 0 | ✓ |
+| text "3040 m st nw, washington, dc" | 60,48 200×18 | 60,48 200×18 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span#1" | 60,75 46×24 | 60,75 46×24 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span#2" | 112,75 82×24 | 112,75 82×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "café" | 70,80 27×13 | 70,80 27×13 | 0 | 0 | 0 | 0 | ✓ |
+| text "showroom" | 122,80 62×13 | 122,80 62×13 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div#1" | 60,112 402×35 | 60,112 402×35 | 0 | 0 | 0 | 0 | ✓ |
+| link "directions →" | 380,123 82×24 | 380,123 82×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "→" | 448,123 14×22 | 448,123 14×22 | 0 | 0 | 0 | 0 | ✓ |
+| text "mon–sun · 7am–7pm" | 60,128 111×13 | 60,128 111×13 | 0 | 0 | 0 | 0 | ✓ |
+Units: 25 compared; elements within 123, off 0, hidden 0, missing 0 → PASS
+json → stardust/replica/gates/frescopa-atelier-cafe-html-1440/units-iter2.json

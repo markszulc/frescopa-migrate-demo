@@ -1,0 +1,103 @@
+{
+  "live": "stardust/replica/motion/frescopa-atelier-blog-html.live.json",
+  "build": "stardust/replica/motion/frescopa-atelier-blog-html.proto.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 0,
+  "counts": {
+    "behaviors": 12,
+    "parity": 6,
+    "missing": 0,
+    "extra": 0,
+    "tolerance": 0,
+    "dead": 5,
+    "advisory": 1
+  },
+  "verdicts": [
+    {
+      "cls": "header",
+      "name": "scroll-morph",
+      "state": "dead",
+      "note": "header static across the scroll traversal on both sides",
+      "line": "motion header scroll-morph: dead on live — not required (header static across the scroll traversal on both sides)"
+    },
+    {
+      "cls": "widget",
+      "name": "section:nth-of-type(3) button:nth-of-type(3)",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget section:nth-of-type(3) button:nth-of-type(3): dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "hover",
+      "name": "section:nth-of-type(3) a",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover section:nth-of-type(3) a: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": "section:nth-of-type(2) a",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover section:nth-of-type(2) a: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": "section:nth-of-type(3) button",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover section:nth-of-type(3) button: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "transition",
+      "name": "background-color",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 250ms",
+      "line": "motion transition background-color: parity (2 event(s) on live, 2 on build, 250ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-bottom-color",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 250ms",
+      "line": "motion transition border-bottom-color: parity (2 event(s) on live, 2 on build, 250ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-left-color",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 250ms",
+      "line": "motion transition border-left-color: parity (2 event(s) on live, 2 on build, 250ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-right-color",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 250ms",
+      "line": "motion transition border-right-color: parity (2 event(s) on live, 2 on build, 250ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-top-color",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 250ms",
+      "line": "motion transition border-top-color: parity (2 event(s) on live, 2 on build, 250ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "color",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 250ms",
+      "line": "motion transition color: parity (2 event(s) on live, 2 on build, 250ms)"
+    },
+    {
+      "cls": "class",
+      "name": "is-active",
+      "state": "advisory",
+      "note": "added 1× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-active: extra on build — advisory (added 1× on build, never on live — check it drives no invented behavior)"
+    }
+  ]
+}

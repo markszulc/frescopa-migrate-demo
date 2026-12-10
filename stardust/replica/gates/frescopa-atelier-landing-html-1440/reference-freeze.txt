@@ -1,0 +1,1 @@
+reference: frozen 1440×8465, primed, noise floor 0.00%, no variable region; timers held: 1

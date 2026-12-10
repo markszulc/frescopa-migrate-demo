@@ -1,0 +1,36 @@
+{
+ "url": "https://main--bc0af512--aemcoder.aem.live/frescopa-atelier/landing",
+ "at": "2026-12-10T03:41:55.999Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 0,
+  "offPage": 5,
+  "textNodes": 125,
+  "controls": 39,
+  "total": 0
+ },
+ "groups": [],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 5,
+   "textNodes": 117,
+   "controls": 39,
+   "total": 0
+  }
+ }
+}

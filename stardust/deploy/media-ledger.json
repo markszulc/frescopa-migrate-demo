@@ -1,0 +1,74 @@
+{
+  "media/frescopa/cafe-interior.jpg": {
+    "status": "uploaded",
+    "file": "stardust/migrated/assets/images/cafe-interior.jpg",
+    "size": 331926,
+    "sha256": "00d80d96e0f51e47ad027e422734768a4fc389bcbaf9532c22dd2b92b7d165e5",
+    "contentType": "image/jpeg",
+    "source": null,
+    "contentUrl": "https://content.da.live/aemcoder/bc0af512/media/frescopa/cafe-interior.jpg",
+    "httpStatus": 201,
+    "attempts": 1,
+    "ts": "2026-12-10T01:15:56.290Z"
+  },
+  "media/frescopa/citrus-juice.jpg": {
+    "status": "uploaded",
+    "file": "stardust/migrated/assets/images/citrus-juice.jpg",
+    "size": 215396,
+    "sha256": "b671e654503163ca4b346114e2469971303a6ca97a2b948339655e20c93e3ec9",
+    "contentType": "image/jpeg",
+    "source": null,
+    "contentUrl": "https://content.da.live/aemcoder/bc0af512/media/frescopa/citrus-juice.jpg",
+    "httpStatus": 201,
+    "attempts": 1,
+    "ts": "2026-12-10T01:15:57.134Z"
+  },
+  "media/frescopa/hero-machine.jpg": {
+    "status": "uploaded",
+    "file": "stardust/migrated/assets/images/hero-machine.jpg",
+    "size": 236780,
+    "sha256": "0f06b4d86a3fef425d14ec09a892121b9b34ceb010a3e97053bf342328387ccd",
+    "contentType": "image/jpeg",
+    "source": null,
+    "contentUrl": "https://content.da.live/aemcoder/bc0af512/media/frescopa/hero-machine.jpg",
+    "httpStatus": 201,
+    "attempts": 1,
+    "ts": "2026-12-10T01:15:57.312Z"
+  },
+  "media/frescopa/espresso-pour.jpg": {
+    "status": "uploaded",
+    "file": "stardust/migrated/assets/images/espresso-pour.jpg",
+    "size": 244380,
+    "sha256": "e5d583bde17147681e395ee2598b8c51127251bbcb717d57b2c1120d9b3699dd",
+    "contentType": "image/jpeg",
+    "source": null,
+    "contentUrl": "https://content.da.live/aemcoder/bc0af512/media/frescopa/espresso-pour.jpg",
+    "httpStatus": 201,
+    "attempts": 1,
+    "ts": "2026-12-10T01:15:57.675Z"
+  },
+  "media/frescopa/sustainability.jpg": {
+    "status": "uploaded",
+    "file": "stardust/migrated/assets/images/sustainability.jpg",
+    "size": 262737,
+    "sha256": "b86ad35bcaf28464f320582ae8c03ee29e6addcd1b80326c433327c7342753d6",
+    "contentType": "image/jpeg",
+    "source": null,
+    "contentUrl": "https://content.da.live/aemcoder/bc0af512/media/frescopa/sustainability.jpg",
+    "httpStatus": 201,
+    "attempts": 1,
+    "ts": "2026-12-10T01:15:57.723Z"
+  },
+  "media/frescopa/tea-moment.jpg": {
+    "status": "uploaded",
+    "file": "stardust/migrated/assets/images/tea-moment.jpg",
+    "size": 274113,
+    "sha256": "0440af4e8a447233aa7395fb9239922a9c2bbb1835903a26c42a298bc6c6f0fb",
+    "contentType": "image/jpeg",
+    "source": null,
+    "contentUrl": "https://content.da.live/aemcoder/bc0af512/media/frescopa/tea-moment.jpg",
+    "httpStatus": 201,
+    "attempts": 1,
+    "ts": "2026-12-10T01:15:58.129Z"
+  }
+}

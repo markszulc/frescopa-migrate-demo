@@ -1,0 +1,52 @@
+{
+  "runtime": "vanilla-eds",
+  "probedFrom": ["scripts/scripts.js", "scripts/aem.js"],
+  "blockWrapperClass": "block",
+  "blockWrapper": "div.<name>-wrapper > div.<name>.block[data-block-name]; section gains .<name>-container",
+  "buttonClasses": ".button / .button.primary / .button.secondary / .button.accent, in p.button-wrapper",
+  "buttonization": "formatted-only",
+  "buttonMarks": {
+    "primary": "<strong><a> — terracotta pill + CSS arrow",
+    "secondary": "<em><a> — ghost pill in currentColor",
+    "accent": "<em><strong><a> — painted as primary"
+  },
+  "fragmentScriptPolicy": "inert-innerHTML",
+  "emptySectionCollapse": true,
+  "sectionMetadata": "server-side (pipeline): Style → class on the section div, Id → id attribute, other keys → data-*",
+  "sectionStyles": {
+    "tinted": "paper-2 ground",
+    "compact": "short band (padding-block --section-pad-compact)"
+  },
+  "sectionIds": "section-metadata `Id | <anchor>` gives in-page targets (#intro, #learn, #feed …)",
+  "icons": ":name: → span.icon.icon-<name> from /icons/<name>.svg; chrome draws them in currentColor via CSS mask",
+  "chrome": {
+    "nav": "/nav — section 1 brand link (:frescopa-logo-light: :frescopa-logo: + accessible name), section 2 primary nav <ul>, section 3 utility <ul> (:search: Search …); metadata Robots | noindex",
+    "footer": "/footer — section 1 brand (:frescopa-logo-light:, tagline, signup label, <code> placeholder, <strong> submit label), section 2 link columns (h3 + ul each), section 3 social <ul> (:instagram: Instagram …) + legal line; metadata Robots | noindex",
+    "headerFixed": "the header is position: fixed on every template and overlays the page; --nav-height is 0 (no reservation)",
+    "headerVariant": {
+      "metadataKey": "Header Style (page metadata → <meta name=\"header-style\">)",
+      "values": {
+        "overlay": "default — transparent over a photo hero, cream text + light logo; .is-scrolled past 12px (solid paper, ink, dark logo); .is-hidden while scrolling down past 480px. Source: home (.header, data-header)",
+        "solid": "always solid (.solid.is-scrolled), no scroll behaviour. Source: beverages / blog / machines (.header--solid.is-scrolled, data-header=solid)",
+        "scroll": "transparent at the top, .is-scrolled past 12px, never tucked away. Source: café (.header--solid, data-header-scroll)",
+        "ds": "design-system header: transparent until scrolled, never tucked away. Source: landing (.header--solid.header--ds, data-header=ds)"
+      },
+      "classes": "block root .header gains .solid (every non-overlay value), .ds, .is-scrolled, .is-hidden; data-header=<value>",
+      "activeLink": "the nav link whose path equals the page path gets .is-active + aria-current=page (underlined on desktop)"
+    },
+    "footerVariant": {
+      "metadataKey": "Footer Style (page metadata → <meta name=\"footer-style\">)",
+      "values": {
+        "default": "home footer (.footer)",
+        "ds": "inner pages (.footer--ds): 38px logo, button line-height 1"
+      }
+    },
+    "drawer": "below 900px the primary nav is an off-canvas drawer (.nav.is-open, html.nav-open scroll lock, Escape / link click close)"
+  },
+  "breakpoints": "source steps, mobile-first: (width > 560px), (width > 760px), (width > 900px), (width > 980px)",
+  "motion": "scroll reveal: styles.css .reveal/.is-in; scripts.js reveals default content, each block reveals its own units (self-contained IntersectionObserver, threshold 0.14, rootMargin 0 0 -8% 0)",
+  "tokens": "design/tokens → styles/tokens.css (design-tokens.mjs css), loaded before styles.css by head.html",
+  "fonts": "styles/fonts.css (self-hosted Hanken Grotesk + Schibsted Grotesk, /fonts/), metric-matched *-fallback faces in styles.css",
+  "favicon": "/favicon.svg via head.html",
+  "martech": "scripts/martech.js unchanged (loadConsent from loadEager; all parts disabled)"
+}

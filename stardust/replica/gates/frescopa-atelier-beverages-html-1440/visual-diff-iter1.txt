@@ -1,0 +1,372 @@
+[live-session] waiting to pace live navigations to markszulc.github.io (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 348 ms
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/frescopa-atelier-beverages-html-1440/vdiff-iter1/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 1000,
+  "textLen": 1747,
+  "images": [
+   {
+    "src": "frescopa-logo-light.svg",
+    "natural": "1391x378",
+    "rendered": "110x30",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa-logo.svg",
+    "natural": "1391x378",
+    "rendered": "110x30",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "espresso-pour.jpg",
+    "natural": "1408x768",
+    "rendered": "480x384",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tea-moment.jpg",
+    "natural": "1408x768",
+    "rendered": "480x384",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "citrus-juice.jpg",
+    "natural": "1408x768",
+    "rendered": "480x384",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa-logo-light.svg",
+    "natural": "1391x378",
+    "rendered": "140x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Three ways to fill a cup.",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "57.6px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Roasted for your ritual",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "43.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "A quieter kind of cup",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "43.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Bottled bright",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "43.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Taste the whole range at a café.",
+    "color": "oklch(0.945 0.016 80)",
+    "fontSize": "48px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Shop",
+    "color": "oklch(0.79 0.128 74)",
+    "fontSize": "11.52px",
+    "family": "Hanken Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "color": "oklch(0.79 0.128 74)",
+    "fontSize": "11.52px",
+    "family": "Hanken Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Support",
+    "color": "oklch(0.79 0.128 74)",
+    "fontSize": "11.52px",
+    "family": "Hanken Grotesk",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Beverages",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "Coffee",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "Worth starting with",
+    "color": "oklch(0.43 0.022 52)"
+   },
+   {
+    "text": "From $10 · 10 blends",
+    "color": "oklch(0.43 0.022 52)"
+   },
+   {
+    "text": "Tea",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "Worth starting with",
+    "color": "oklch(0.43 0.022 52)"
+   },
+   {
+    "text": "From $9 · 10 blends",
+    "color": "oklch(0.43 0.022 52)"
+   },
+   {
+    "text": "Cold-press juice",
+    "color": "oklch(0.605 0.116 44)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "fr-ftr__inner",
+    "width": 1120,
+    "left": 160
+   },
+   {
+    "sel": "fr-ftr__legal",
+    "width": 1120,
+    "left": 160
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 2986,
+  "textLen": 1747,
+  "images": [
+   {
+    "src": "frescopa-logo-light.svg",
+    "natural": "1391x378",
+    "rendered": "110x30",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa-logo.svg",
+    "natural": "1391x378",
+    "rendered": "110x30",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "espresso-pour.jpg",
+    "natural": "1408x768",
+    "rendered": "480x384",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tea-moment.jpg",
+    "natural": "1408x768",
+    "rendered": "480x384",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "citrus-juice.jpg",
+    "natural": "1408x768",
+    "rendered": "480x384",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa-logo-light.svg",
+    "natural": "1391x378",
+    "rendered": "140x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Three ways to fill a cup.",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "57.6px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Roasted for your ritual",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "43.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "A quieter kind of cup",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "43.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Bottled bright",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "43.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Taste the whole range at a café.",
+    "color": "oklch(0.945 0.016 80)",
+    "fontSize": "48px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Shop",
+    "color": "oklch(0.79 0.128 74)",
+    "fontSize": "11.52px",
+    "family": "Hanken Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "color": "oklch(0.79 0.128 74)",
+    "fontSize": "11.52px",
+    "family": "Hanken Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Support",
+    "color": "oklch(0.79 0.128 74)",
+    "fontSize": "11.52px",
+    "family": "Hanken Grotesk",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Beverages",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "Coffee",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "Worth starting with",
+    "color": "oklch(0.43 0.022 52)"
+   },
+   {
+    "text": "From $10 · 10 blends",
+    "color": "oklch(0.43 0.022 52)"
+   },
+   {
+    "text": "Tea",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "Worth starting with",
+    "color": "oklch(0.43 0.022 52)"
+   },
+   {
+    "text": "From $9 · 10 blends",
+    "color": "oklch(0.43 0.022 52)"
+   },
+   {
+    "text": "Cold-press juice",
+    "color": "oklch(0.605 0.116 44)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "container",
+    "width": 1120,
+    "left": 160
+   },
+   {
+    "sel": "bev-row__grid",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "bev-row__grid",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "bev-row__grid",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "container",
+    "width": 1120,
+    "left": 160
+   },
+   {
+    "sel": "container",
+    "width": 1120,
+    "left": 160
+   },
+   {
+    "sel": "container",
+    "width": 1120,
+    "left": 160
+   }
+  ]
+ }
+}

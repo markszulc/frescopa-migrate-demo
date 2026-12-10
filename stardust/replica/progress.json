@@ -1,0 +1,653 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:replica",
+    "writtenAt": "2026-12-10T00:45:21Z"
+  },
+  "types": {
+    "frescopa-atelier": {
+      "pageType": "landing",
+      "archetype": "frescopa-atelier",
+      "liveUrl": "https://markszulc.github.io/frescopa-atelier/",
+      "prototype": "stardust/prototypes/frescopa-atelier-proposed.html",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/frescopa-atelier.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js"
+      ],
+      "main": "main",
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "none",
+            "pixelPct": 0.02,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "units": "PASS (11 compared, 0 off)",
+            "chromeCrop": {
+              "header": "100.00%",
+              "footer": "99.99%"
+            },
+            "pass": true
+          },
+          "justified": [
+            {
+              "probe": "chrome-parity",
+              "flag": "header REGION STYLE background alpha + nav colour 4th-decimal",
+              "why": "transition-in-flight sampling; accept-residual recorded in rounds.json"
+            }
+          ],
+          "residuals": [
+            {
+              "region": "header",
+              "pct": 0,
+              "cause": "chrome-parity reads the transparent header mid CSS transition (background alpha <0.01, nav colour dL<0.003); same transition rule both sides; header crop-compare 100% match",
+              "evidence": "gates/frescopa-atelier-360/chrome-parity-iter3.txt",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "flavour-DNA radar and mood calendar demo autocycle (3 s) held by the gate timer hold",
+              "where": "learn, mood",
+              "restoreAtDelivery": "autocycle every 3 s once on screen, stops on click (implemented in canon.js)"
+            }
+          ]
+        },
+        "1440": {
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "none",
+            "pixelPct": 0.01,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "units": "PASS (11 compared, 0 off)",
+            "chromeCrop": {
+              "header": "100.00%",
+              "footer": "100.00%"
+            },
+            "pass": true
+          },
+          "justified": [
+            {
+              "probe": "chrome-parity",
+              "flag": "header REGION STYLE background alpha + nav colour 4th-decimal",
+              "why": "transition-in-flight sampling; accept-residual recorded in rounds.json"
+            }
+          ],
+          "residuals": [
+            {
+              "region": "header",
+              "pct": 0,
+              "cause": "chrome-parity reads the transparent header mid CSS transition (background alpha <0.01, nav colour dL<0.003); same transition rule both sides; header crop-compare 100% match",
+              "evidence": "gates/frescopa-atelier-1440/chrome-parity-iter3.txt",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "flavour-DNA radar and mood calendar demo autocycle (3 s) held by the gate timer hold",
+              "where": "learn, mood",
+              "restoreAtDelivery": "autocycle every 3 s once on screen, stops on click (implemented in canon.js)"
+            }
+          ]
+        }
+      },
+      "capProbe": "PASS at 2560 (0/10 rows failed)",
+      "motion": {
+        "observed": "stardust/replica/motion/frescopa-atelier.json",
+        "implemented": [
+          "scroll reveal (.reveal → .is-in, IO threshold 0.14, rootMargin -8%, 900ms expo)",
+          "header scroll morph (.is-scrolled >12px, .is-hidden >480px scrolling down)",
+          "card hover (lift + image scale)",
+          "link hover underline + arrow",
+          "parallax on hero/café photos (data-parallax 12/14)",
+          "flavour-DNA radar morph + 3 s autocycle",
+          "mood calendar day select + 3 s autocycle",
+          "mobile nav drawer"
+        ],
+        "dead": [
+          ".btn--terracotta hover",
+          ".nav a hover",
+          ".footer__col a hover",
+          ".dna__btn hover",
+          "widget pokes sampled no track/box change (class-toggle widgets; is-active parity 12/12)"
+        ],
+        "compare": "stardust/replica/motion/frescopa-atelier-compare.json — 18 parity, 0 missing, 0 extra"
+      },
+      "approvedBy": "hands-off",
+      "regressionChecks": [
+        {
+          "360": {
+            "pixelPct": 0.02,
+            "heightDelta": 0,
+            "pass": true
+          },
+          "1440": {
+            "pixelPct": 0.01,
+            "heightDelta": 0,
+            "pass": true
+          },
+          "at": "2026-12-10T00:11:03Z",
+          "after": "canon edits for listing archetype",
+          "method": "gate-all --stage prototype --only frescopa-atelier"
+        }
+      ]
+    },
+    "frescopa-atelier-blog-html": {
+      "pageType": "listing",
+      "archetype": "frescopa-atelier-blog-html",
+      "liveUrl": "https://markszulc.github.io/frescopa-atelier/blog.html",
+      "prototype": "stardust/prototypes/frescopa-atelier-blog-html-proposed.html",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/frescopa-atelier-blog-html.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js"
+      ],
+      "main": ".sc-host",
+      "mainNote": "source has no <main>; the content root .sc-host (React host) wraps header, sections and footer — the prototype adopts the class, sections sit directly under it (no <main> wrapper) so sections pair 1:1",
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "counted": "3 of 3 (first + 2 fix; iter3 PASS)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "none",
+            "pixelPct": 0.01,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "units": "PASS (15 compared, 0 off)",
+            "headerContract": "PASS (prototype stage)",
+            "chromeCrop": {
+              "header": "100.00%",
+              "footer": "99.96%"
+            },
+            "pass": true
+          },
+          "rounds": {
+            "iter1": "FAIL — content-diff 4 red (featured-card role swaps from split links; image-slot placeholder attribute); pixel 0.01",
+            "iter2": "FAIL — header contract not recorded (recorded with chrome-explore; build compared 0 errors)",
+            "iter3": "PASS"
+          },
+          "justified": [],
+          "residuals": [
+            {
+              "region": "footer",
+              "pct": 0,
+              "cause": "124 px in the signup input (placeholder/caret raster); footer crop 99.96%",
+              "evidence": "gates/frescopa-atelier-blog-html-360/diff-iter3.png",
+              "flaggedFor": "none"
+            }
+          ],
+          "captureState": []
+        },
+        "1440": {
+          "iterations": 3,
+          "counted": "3 of 3 (first + 2 fix; iter3 PASS)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "none",
+            "pixelPct": 0,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "units": "PASS (15 compared, 0 off)",
+            "headerContract": "PASS (prototype stage)",
+            "chromeCrop": {
+              "header": "100.00%",
+              "footer": "99.98%"
+            },
+            "pass": true
+          },
+          "rounds": {
+            "iter1": "FAIL — content-diff 4 red (featured-card role swaps from split links; image-slot placeholder attribute); pixel 0.0",
+            "iter2": "FAIL — header contract not recorded (recorded with chrome-explore; build compared 0 errors)",
+            "iter3": "PASS"
+          },
+          "justified": [],
+          "residuals": [
+            {
+              "region": "footer",
+              "pct": 0,
+              "cause": "107 px in the signup input (placeholder/caret raster); footer crop 99.98%",
+              "evidence": "gates/frescopa-atelier-blog-html-1440/diff-iter3.png",
+              "flaggedFor": "none"
+            }
+          ],
+          "captureState": []
+        }
+      },
+      "capProbe": "PASS at 2560 (0/5 rows failed)",
+      "motion": {
+        "observed": "stardust/replica/motion/frescopa-atelier-blog-html.live.json",
+        "implemented": [
+          "chip filter: click sets the active pill (0.25s colour/border transition) and filters posts by category"
+        ],
+        "dead": [
+          "header scroll-morph (always solid on inner pages)",
+          "card hovers",
+          "chip hovers"
+        ],
+        "compare": "6 parity, 0 missing, 0 extra, 1 advisory (is-active class vs inline style swap — mechanism only)"
+      },
+      "canonChanges": [
+        "header--solid variant (data-header=solid: always is-scrolled, 90% paper, 30px logo, no tracking, active underline)",
+        "footer--ds variant (38px logo, btn line-height 1)",
+        "page-intro",
+        "badge",
+        "chipbar/chip",
+        "post-grid/post",
+        "img-slot (shadow-rendered placeholder, canon.js)",
+        "nested link helper span[data-href] (canon.js)",
+        "chip filter (canon.js)",
+        "view-transition rules"
+      ],
+      "approvedBy": "hands-off",
+      "approvedAt": "2026-12-10T00:11:03Z"
+    },
+    "frescopa-atelier-machines-html": {
+      "pageType": "catalog",
+      "archetype": "frescopa-atelier-machines-html",
+      "liveUrl": "https://markszulc.github.io/frescopa-atelier/machines.html",
+      "prototype": "stardust/prototypes/frescopa-atelier-machines-html-proposed.html",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/frescopa-atelier-machines-html.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js",
+        "stardust/prototypes/frescopa-atelier-machines-html.js"
+      ],
+      "main": ".sc-host",
+      "mainNote": "sections directly under .sc-host (no wrapper) so the 6 bands pair 1:1; family bands carry data-cat for the canon chip filter; page JS re-stripes paper/paper-2 over the visible bands as the source re-indexes per filter",
+      "sourceSpec": {
+        "360": "compare exit 0",
+        "1440": "compare exit 0 (0 offset, 0 missing, 0 extra)"
+      },
+      "breakpoints": {
+        "360": {
+          "iterations": 2,
+          "counted": "2 of 3 (iter1 --full PASS; iter2 --full confirmation PASS after hover-colour fix)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "none",
+            "pixelPct": 0.03,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "units": "PASS (13 compared, 0 off)",
+            "headerContract": "no deltas (gate --full)",
+            "chromeCrop": {
+              "header": "100.00%",
+              "footer": "99.98%"
+            },
+            "pass": true
+          },
+          "rounds": {
+            "iter1": "PASS — pixel 0.03%, Δh 0, content 0 red / 0 lost",
+            "iter2": "PASS (confirmation)"
+          },
+          "justified": [],
+          "residuals": [],
+          "captureState": []
+        },
+        "1440": {
+          "iterations": 2,
+          "counted": "2 of 3 (iter1 --full PASS; iter2 --full confirmation PASS after hover-colour fix)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "none",
+            "pixelPct": 0.01,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "units": "PASS (13 compared, 0 off)",
+            "headerContract": "no deltas (gate --full)",
+            "chromeCrop": {
+              "header": "100.00%",
+              "footer": "99.98%"
+            },
+            "pass": true
+          },
+          "rounds": {
+            "iter1": "PASS — pixel 0.01%, Δh 0, content 0 red / 0 lost",
+            "iter2": "PASS (confirmation)"
+          },
+          "justified": [],
+          "residuals": [],
+          "captureState": []
+        }
+      },
+      "capProbe": "PASS at 2560 — 0 of 8 rows failed (advisory: live 6 vs build 8 top-level sections, header/footer wrapped in display:contents on live)",
+      "motion": {
+        "observed": [
+          "stardust/replica/motion/frescopa-atelier-machines-html.live.json",
+          "stardust/replica/motion/frescopa-atelier-machines-html.live-hover.json"
+        ],
+        "implemented": [
+          "chip filter: click sets the active pill (0.25s colour/border) and shows only that family band; visible bands re-striped",
+          "DS-page link hover: a:hover → terracotta-deep (buttons too), .link keeps terracotta with underline grow 0.6s + arrow 0.35s",
+          "button hover lift + shadow + bg deepen 0.35s (canon)"
+        ],
+        "dead": [
+          "header scroll-morph (always solid)",
+          "card hovers",
+          "chip hovers"
+        ],
+        "compare": "filter run: colour/border transitions parity; hover run: 7 parity, 0 missing, 0 extra (stardust/replica/motion/frescopa-atelier-machines-html.compare-hover.json)"
+      },
+      "canonRequests": "stardust/replica/canon-requests.md (img-slot aspect-ratio 3/2; DS-page a:hover colour) — both worked around page-locally",
+      "approvedBy": "hands-off"
+    },
+    "frescopa-atelier-beverages-html": {
+      "pageType": "category",
+      "archetype": "frescopa-atelier-beverages-html",
+      "liveUrl": "https://markszulc.github.io/frescopa-atelier/beverages.html",
+      "prototype": "stardust/prototypes/frescopa-atelier-beverages-html-proposed.html",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/frescopa-atelier-beverages-html.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js"
+      ],
+      "main": ".sc-host",
+      "breakpoints": {
+        "360": {
+          "iterations": 2,
+          "counted": "2 of 3 (iter1 full PASS; iter2 full confirmation PASS after motion fixes)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "none",
+            "pixelPct": 0.04,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "units": "PASS (9 compared, 0 off)",
+            "headerContract": "PASS (prototype stage, vs beverages live header: 0 errors, 1 warn link-href relative)",
+            "chromeCrop": {
+              "header": "100.00%",
+              "footer": "99.96%"
+            },
+            "pass": true
+          },
+          "rounds": {
+            "iter1": "PASS — pixel 0.04%, Δh 0, content 0/0",
+            "iter2": "PASS (confirmation) — pixel 0.04%, Δh 0"
+          },
+          "justified": [],
+          "residuals": [],
+          "captureState": []
+        },
+        "1440": {
+          "iterations": 2,
+          "counted": "2 of 3 (iter1 full PASS; iter2 full confirmation PASS after motion fixes)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "none",
+            "pixelPct": 0.02,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "units": "PASS (9 compared, 0 off)",
+            "headerContract": "PASS (prototype stage, vs beverages live header: 0 errors, 1 warn link-href relative)",
+            "chromeCrop": {
+              "header": "100.00%",
+              "footer": "100.00%"
+            },
+            "pass": true
+          },
+          "rounds": {
+            "iter1": "PASS — pixel 0.02%, Δh 0, content 0/0",
+            "iter2": "PASS (confirmation) — pixel 0.02%, Δh 0"
+          },
+          "justified": [],
+          "residuals": [],
+          "captureState": []
+        }
+      },
+      "capProbe": "PASS at 2560 (0/7 rows failed; advisory: live 5 vs build 7 top-level sections — header/footer counted on build)",
+      "motion": {
+        "observed": "stardust/replica/motion/frescopa-atelier-beverages-html.live.json",
+        "implemented": [
+          "button hover: lift + shadow + bg deepen + text colour to terracotta-deep (source global a:hover outranks .fr-btn colour)",
+          "footer link hover colour (canon) — reachable after page-local scroll-behavior:auto"
+        ],
+        "dead": [
+          "header scroll-morph (always solid on inner pages)",
+          "header nav hover (no measured diff)"
+        ],
+        "compare": "7 parity, 0 missing, 0 extra, 0 advisory"
+      },
+      "canonChanges": "none (frozen) — requests in stardust/replica/canon-requests.md",
+      "approvedBy": "hands-off",
+      "approvedAt": "2026-12-10T00:25:34.575Z"
+    },
+    "frescopa-atelier-landing-html": {
+      "pageType": "program",
+      "archetype": "frescopa-atelier-landing-html",
+      "liveUrl": "https://markszulc.github.io/frescopa-atelier/landing.html",
+      "prototype": "stardust/prototypes/frescopa-atelier-landing-html-proposed.html",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/frescopa-atelier-landing-html.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js"
+      ],
+      "main": ".sc-host",
+      "mainNote": "design-system page shell (no <main>); sections directly under .sc-host; header is the fr-hdr OVERLAY variant (transparent over the hero, solid once scrolled, never hidden) — header--solid + header--ds, data-header=\"ds\"",
+      "sourceSpec": {
+        "360": "compare: 0 offset, 0 missing, 0 extra; only the autocycling DNA profile state differs",
+        "1440": "compare: 0 offset, 0 missing, 0 extra; only the autocycling DNA profile state differs"
+      },
+      "breakpoints": {
+        "360": {
+          "iterations": 2,
+          "counted": "2 of 3 (iter1 --full PASS; iter2 --full confirmation PASS with unit families declared)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "none",
+            "pixelPct": 0.02,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "units": "PASS (24 compared, 0 off)",
+            "headerContract": "no deltas (gate --full)",
+            "chromeCrop": {
+              "header": "100.00%",
+              "footer": "99.96%"
+            },
+            "pass": true
+          },
+          "rounds": {
+            "iter1": "PASS — pixel 0.02%, Δh 0, content 0 red / 0 lost",
+            "iter2": "PASS (confirmation)"
+          },
+          "justified": [],
+          "residuals": [],
+          "captureState": [
+            {
+              "what": "flavour-DNA radar demo autocycle (3 s) held by the gate timer hold",
+              "where": "flavour DNA split",
+              "restoreAtDelivery": "autocycle every 3 s once on screen, stops on click (canon.js data-autocycle)"
+            }
+          ]
+        },
+        "1440": {
+          "iterations": 2,
+          "counted": "2 of 3 (iter1 --full PASS; iter2 --full confirmation PASS with unit families declared)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "none",
+            "pixelPct": 0.01,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "units": "PASS (24 compared, 0 off)",
+            "headerContract": "no deltas (gate --full)",
+            "chromeCrop": {
+              "header": "100.00%",
+              "footer": "100.00%"
+            },
+            "pass": true
+          },
+          "rounds": {
+            "iter1": "PASS — pixel 0.01%, Δh 0, content 0 red / 0 lost",
+            "iter2": "PASS (confirmation)"
+          },
+          "justified": [],
+          "residuals": [],
+          "captureState": [
+            {
+              "what": "flavour-DNA radar demo autocycle (3 s) held by the gate timer hold",
+              "where": "flavour DNA split",
+              "restoreAtDelivery": "autocycle every 3 s once on screen, stops on click (canon.js data-autocycle)"
+            }
+          ]
+        }
+      },
+      "capProbe": "PASS at 2560 — 0 of 12 rows failed (advisory: live 10 vs build 12 top-level sections, header/footer wrapped in display:contents on live); the 960px film-band cap kept as captured",
+      "motion": {
+        "observed": [
+          "stardust/replica/motion/frescopa-atelier-landing-html.live.json",
+          "stardust/replica/motion/frescopa-atelier-landing-html.proto.json",
+          "stardust/replica/motion/frescopa-atelier-landing-html.compare.json"
+        ],
+        "implemented": [
+          "header is-scrolled on scroll (no hide)",
+          "DNA profile buttons: is-active + radar morph + readout",
+          "DNA 3 s autocycle once on screen",
+          "mobile nav drawer open/close",
+          "button hover lift + darken (terracotta-deep link hover on DS pages)",
+          "link underline + arrow nudge"
+        ],
+        "dead": [
+          "film play button (no behaviour on live)",
+          "DNA button hover",
+          "header nav hover colour"
+        ],
+        "notes": "motion-compare 15 parity, 0 out of tolerance; fr-nav-open/nav-is-open MISSING are canon naming (html.nav-open + aria-expanded) with the same effect; is-hidden class from canon.js neutralised page-locally (transform: none)"
+      },
+      "approvedBy": "hands-off",
+      "approvedAt": "2026-12-10T00:40:21Z"
+    },
+    "frescopa-atelier-cafe-html": {
+      "pageType": "unique",
+      "archetype": "frescopa-atelier-cafe-html",
+      "liveUrl": "https://markszulc.github.io/frescopa-atelier/cafe.html",
+      "prototype": "stardust/prototypes/frescopa-atelier-cafe-html-proposed.html",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/frescopa-atelier-cafe-html.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js",
+        "stardust/prototypes/frescopa-atelier-cafe-html.js"
+      ],
+      "main": ".sc-host",
+      "mainNote": "design-system page shell (no <main>); fr-hdr OVERLAY over the photo hero: header--solid markup with data-header=solid (canon.js skips it) + page JS toggling is-scrolled at scrollY>12 (the source SiteHeader's own threshold; never hides). Conditional states (no-results, tour error, tour confirmation) live in <template> and are stamped on demand, as the source renders them only on state.",
+      "sourceSpec": {
+        "360": "compare: 0 sections with Δh, 0 offset, 0 off, 0 missing, 0 extra",
+        "1440": "compare: 0 sections with Δh, 0 offset, 0 off, 0 missing, 0 extra"
+      },
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "counted": "iter1 --full first PASS; iter2 --full PASS (conditional states moved to <template>); iter3 --full confirmation PASS (build-only aria-label removed)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "none",
+            "pixelPct": 0.02,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "units": "PASS (25 compared, 0 off)",
+            "headerContract": "PASS vs cafe's own live header (stardust/chrome/header-contract-cafe.json): 0 errors, 1 warning (relative nav hrefs resolve to localhost root)",
+            "chromeCrop": {
+              "header": "100.00%",
+              "footer": "99.98%"
+            },
+            "pass": true
+          },
+          "rounds": {
+            "iter1": "PASS — pixel 0.02%, Δh 0, content 0 red / 0 lost, 7 advisory EXTRA (hidden conditional states)",
+            "iter2": "PASS — 1 advisory (build-only aria-label)",
+            "iter3": "PASS (confirmation) — content-diff none"
+          },
+          "justified": [],
+          "residuals": []
+        },
+        "1440": {
+          "iterations": 3,
+          "counted": "iter1 --full first PASS; iter2 --full PASS (conditional states moved to <template>); iter3 --full confirmation PASS (build-only aria-label removed)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "none",
+            "pixelPct": 0.01,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "units": "PASS (25 compared, 0 off)",
+            "headerContract": "PASS vs cafe's own live header (stardust/chrome/header-contract-cafe.json): 0 errors, 1 warning (relative nav hrefs resolve to localhost root)",
+            "chromeCrop": {
+              "header": "100.00%",
+              "footer": "100.00%"
+            },
+            "pass": true
+          },
+          "rounds": {
+            "iter1": "PASS — pixel 0.01%, Δh 0, content 0 red / 0 lost, 7 advisory EXTRA (hidden conditional states)",
+            "iter2": "PASS — 1 advisory (build-only aria-label)",
+            "iter3": "PASS (confirmation) — content-diff none"
+          },
+          "justified": [],
+          "residuals": []
+        }
+      },
+      "capProbe": "PASS at 2560 — 0 of 9 rows failed (advisory: live 7 vs build 9 top-level sections — header/footer sit in display:contents wrappers on live)",
+      "motion": {
+        "observed": "stardust/replica/motion/frescopa-atelier-cafe-html.json",
+        "build": "stardust/replica/motion/frescopa-atelier-cafe-html.build.json",
+        "compare": "16 parity, 0 missing, 0 extra, 1 advisory (is-active class on build: the source restyles the region/interest pills inline on React state; same transitions fire — border/background/color counts equal)",
+        "implemented": [
+          "header is-scrolled at scrollY>12 (no hide)",
+          "button hovers (cream/ghost/terracotta: lift, shadow, a:hover terracotta-deep text, arrow nudge; ghost border 55%)",
+          "text-link underline grow + arrow nudge",
+          "region pill filter + search over the café list with count label and no-results state (source component logic)",
+          "interest chips toggle",
+          "tour request: in-page validation messages and confirmation state, posts nothing (no backend — D-1)"
+        ],
+        "dead": [
+          "event card hover",
+          "location card hover",
+          "nav link hover diff at 1440 (underline width transition only)",
+          "widget-sampler frames for pills/submit (React state change is not a carousel/track motion)"
+        ]
+      },
+      "approvedBy": "hands-off"
+    }
+  },
+  "siblings": {}
+}

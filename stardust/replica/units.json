@@ -1,0 +1,286 @@
+{
+  "feed-card": {
+    "origin": ".feed__grid > .card",
+    "build": ".card-grid-items > .card-grid-card",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "frescopa-atelier"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "learn-point": {
+    "origin": ".learn__points > li",
+    "build": ".flavour-dna-points ul > li",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "frescopa-atelier"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "voice-item": {
+    "origin": ".voices__grid > .voices__item",
+    "build": ".columns.quotes > div > div",
+    "n": 2,
+    "required": true,
+    "pages": [
+      "frescopa-atelier"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "footer-col": {
+    "origin": ".footer__cols > .footer__col",
+    "build": ".footer-cols > .footer-col",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "frescopa-atelier"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "journal-post": {
+    "origin": "section:nth-of-type(3) div > a[href]",
+    "build": ".card-grid.posts .card-grid-items > .card-grid-card",
+    "n": 6,
+    "required": true,
+    "pages": [
+      "frescopa-atelier-blog-html"
+    ],
+    "templates": [
+      "listing"
+    ]
+  },
+  "journal-chip": {
+    "origin": "section:nth-of-type(3) button",
+    "build": ".chip-filter-bar li",
+    "n": 6,
+    "required": true,
+    "pages": [
+      "frescopa-atelier-blog-html"
+    ],
+    "templates": [
+      "listing"
+    ]
+  },
+  "ds-footer-col": {
+    "origin": ".fr-ftr__cols > .fr-ftr__col",
+    "build": ".footer-cols > .footer-col",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "frescopa-atelier-blog-html",
+      "frescopa-atelier-beverages-html",
+      "frescopa-atelier-machines-html",
+      "frescopa-atelier-landing-html",
+      "frescopa-atelier-cafe-html"
+    ],
+    "templates": [
+      "listing",
+      "category",
+      "catalog",
+      "program",
+      "unique"
+    ]
+  },
+  "bev-chip": {
+    "origin": "section:nth-of-type(2) span[style*=\"--r-pill\"]",
+    "build": "main > div:nth-child(2) .media-split-chips li",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "frescopa-atelier-beverages-html"
+    ],
+    "templates": [
+      "category"
+    ]
+  },
+  "bev-row-media": {
+    "origin": "section div[style*=\"aspect-ratio: 5 / 4\"]",
+    "build": ".media-split-media",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "frescopa-atelier-beverages-html"
+    ],
+    "templates": [
+      "category"
+    ]
+  },
+  "machines-chip": {
+    "origin": "section:nth-of-type(2) button",
+    "build": ".chip-filter-bar li",
+    "n": 5,
+    "required": true,
+    "pages": [
+      "frescopa-atelier-machines-html"
+    ],
+    "templates": [
+      "catalog"
+    ]
+  },
+  "machines-card": {
+    "origin": "section:nth-of-type(4) article",
+    "build": ".product-family-grid > .product-family-card",
+    "n": 2,
+    "required": true,
+    "pages": [
+      "frescopa-atelier-machines-html"
+    ],
+    "templates": [
+      "catalog"
+    ]
+  },
+  "machines-feature-point": {
+    "origin": "section:nth-of-type(3) article li",
+    "build": ".product-family-points li",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "frescopa-atelier-machines-html"
+    ],
+    "templates": [
+      "catalog"
+    ]
+  },
+  "lp-learn-card": {
+    "origin": "#learn div[style*=\"minmax(258px\"] > div",
+    "build": "#learn .tile-grid-item",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "frescopa-atelier-landing-html"
+    ],
+    "templates": [
+      "program"
+    ]
+  },
+  "lp-how-step": {
+    "origin": "#how div[style*=\"minmax(240px\"] > div",
+    "build": "#how .tile-grid-item",
+    "n": 4,
+    "required": true,
+    "pages": [
+      "frescopa-atelier-landing-html"
+    ],
+    "templates": [
+      "program"
+    ]
+  },
+  "lp-review": {
+    "origin": "#reviews figure",
+    "build": "#reviews .tile-grid-item",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "frescopa-atelier-landing-html"
+    ],
+    "templates": [
+      "program"
+    ]
+  },
+  "lp-bundle": {
+    "origin": "#bundles div[style*=\"minmax(280px\"] > div",
+    "build": "#bundles .tile-grid-item",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "frescopa-atelier-landing-html"
+    ],
+    "templates": [
+      "program"
+    ]
+  },
+  "lp-dna-btn": {
+    "origin": ".fr-dna__btn",
+    "build": ".flavour-dna .dna-btn",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "frescopa-atelier-landing-html"
+    ],
+    "templates": [
+      "program"
+    ]
+  },
+  "lp-chip": {
+    "origin": ".fr-chips .fr-chip",
+    "build": ".chip-band li",
+    "n": 5,
+    "required": true,
+    "pages": [
+      "frescopa-atelier-landing-html"
+    ],
+    "templates": [
+      "program"
+    ]
+  },
+  "cafe-reason": {
+    "origin": "section:has(+ #experience) > div > div > div",
+    "build": ".card-grid.reasons .card-grid-items > .card-grid-card",
+    "n": 4,
+    "required": true,
+    "pages": [
+      "frescopa-atelier-cafe-html"
+    ],
+    "templates": [
+      "unique"
+    ]
+  },
+  "cafe-event": {
+    "origin": "#whatson article",
+    "build": ".card-grid.events .card-grid-items > .card-grid-card",
+    "n": 4,
+    "required": true,
+    "pages": [
+      "frescopa-atelier-cafe-html"
+    ],
+    "templates": [
+      "unique"
+    ]
+  },
+  "cafe-stat": {
+    "origin": "#locations > div > div:nth-of-type(1) > div",
+    "build": ".card-grid.stats .card-grid-items > .card-grid-card",
+    "n": 4,
+    "required": true,
+    "pages": [
+      "frescopa-atelier-cafe-html"
+    ],
+    "templates": [
+      "unique"
+    ]
+  },
+  "cafe-region-pill": {
+    "origin": "#locations > div > div:nth-of-type(2) > div:nth-of-type(2) > button",
+    "build": ".card-grid.finder .card-grid-pills li",
+    "n": 5,
+    "required": true,
+    "pages": [
+      "frescopa-atelier-cafe-html"
+    ],
+    "templates": [
+      "unique"
+    ]
+  },
+  "cafe-location": {
+    "origin": "#locations article:has(> svg)",
+    "build": ".card-grid.finder .card-grid-items > .card-grid-card",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "frescopa-atelier-cafe-html"
+    ],
+    "templates": [
+      "unique"
+    ]
+  }
+}

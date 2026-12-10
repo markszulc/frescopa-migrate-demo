@@ -1,0 +1,113 @@
+origin: cached frescopa-atelier-blog-html-1440-units (2026-12-10T00:02:01.330Z)
+unit-geometry @ 1440px, tol 4px — https://markszulc.github.io/frescopa-atelier/blog.html vs http://localhost:8791/frescopa-atelier-blog-html-proposed.html
+unit 1 of journal-post (required) section:nth-of-type(3) div > a[href]=.post-grid > .post: origin 208,1031 322×380 vs served 208,1031 322×380 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div#1" | 0,0 322×215 | 0,0 322×215 | 0 | 0 | 0 | 0 | ✓ |
+| image "in praise of the slow pour" | 1,1 320×213 | 1,1 320×213 | 0 | 0 | 0 | 0 | ✓ |
+| text "brewing" | 0,230 55×14 | 0,230 55×14 | 0 | 0 | 0 | 0 | ✓ |
+| heading "in praise of the slow pour" | 0,261 322×26 | 0,261 322×26 | 0 | 0 | 0 | 0 | ✓ |
+| text "why the unhurried cup rewards your p" | 0,302 315×44 | 0,302 315×44 | 0 | 0 | 0 | 0 | ✓ |
+| text "may 2026 · 4 min" | 0,364 100×14 | 0,364 100×14 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of journal-post (required) section:nth-of-type(3) div > a[href]=.post-grid > .post: origin 559,1031 322×380 vs served 559,1031 322×380 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div#1" | 0,0 322×215 | 0,0 322×215 | 0 | 0 | 0 | 0 | ✓ |
+| image "a morning in our soho café" | 1,1 320×213 | 1,1 320×213 | 0 | 0 | 0 | 0 | ✓ |
+| text "café life" | 0,230 60×14 | 0,230 60×14 | 0 | 0 | 0 | 0 | ✓ |
+| heading "a morning in our soho café" | 0,261 322×26 | 0,261 322×26 | 0 | 0 | 0 | 0 | ✓ |
+| text "doors at seven, the first grind at 7" | 0,302 299×44 | 0,302 299×44 | 0 | 0 | 0 | 0 | ✓ |
+| text "may 2026 · 3 min" | 0,364 100×14 | 0,364 100×14 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of journal-post (required) section:nth-of-type(3) div > a[href]=.post-grid > .post: origin 910,1031 322×380 vs served 910,1031 322×380 → Δx 0 Δy 0 Δw 0 Δh 0; 9 elements: 9 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div#1" | 0,0 322×215 | 0,0 322×215 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.frame#1" | 1,1 320×213 | 1,1 320×213 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.ring#1" | 1,1 320×213 | 1,1 320×213 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 147,82 28×28 | 147,82 28×28 | 0 | 0 | 0 | 0 | ✓ |
+| text "single origin, explained" | 94,116 134×17 | 94,116 134×17 | 0 | 0 | 0 | 0 | ✓ |
+| text "origins" | 0,230 49×14 | 0,230 49×14 | 0 | 0 | 0 | 0 | ✓ |
+| heading "single origin, explained" | 0,261 322×26 | 0,261 322×26 | 0 | 0 | 0 | 0 | ✓ |
+| text "what “traceable to a single farm” re" | 0,302 272×44 | 0,302 272×44 | 0 | 0 | 0 | 0 | ✓ |
+| text "apr 2026 · 5 min" | 0,364 98×14 | 0,364 98×14 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of journal-post (required) section:nth-of-type(3) div > a[href]=.post-grid > .post: origin 208,1443 322×406 vs served 208,1443 322×406 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div#1" | 0,0 322×215 | 0,0 322×215 | 0 | 0 | 0 | 0 | ✓ |
+| image "tea, and the quiet hour" | 1,1 320×213 | 1,1 320×213 | 0 | 0 | 0 | 0 | ✓ |
+| text "café life" | 0,230 60×14 | 0,230 60×14 | 0 | 0 | 0 | 0 | ✓ |
+| heading "tea, and the quiet hour" | 0,261 322×26 | 0,261 322×26 | 0 | 0 | 0 | 0 | ✓ |
+| text "a small case for slowing down in the" | 0,302 267×44 | 0,302 267×44 | 0 | 0 | 0 | 0 | ✓ |
+| text "apr 2026 · 3 min" | 0,390 98×14 | 0,390 98×14 | 0 | 0 | 0 | 0 | ✓ |
+unit 5 of journal-post (required) section:nth-of-type(3) div > a[href]=.post-grid > .post: origin 559,1443 322×406 vs served 559,1443 322×406 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div#1" | 0,0 322×215 | 0,0 322×215 | 0 | 0 | 0 | 0 | ✓ |
+| image "nothing wasted, right down to the gr" | 1,1 320×213 | 1,1 320×213 | 0 | 0 | 0 | 0 | ✓ |
+| text "sustainability" | 0,230 94×14 | 0,230 94×14 | 0 | 0 | 0 | 0 | ✓ |
+| heading "nothing wasted, right down to the gr" | 0,261 322×52 | 0,261 322×52 | 0 | 0 | 0 | 0 | ✓ |
+| text "where your spent coffee goes after t" | 0,328 318×44 | 0,328 318×44 | 0 | 0 | 0 | 0 | ✓ |
+| text "mar 2026 · 4 min" | 0,390 101×14 | 0,390 101×14 | 0 | 0 | 0 | 0 | ✓ |
+unit 6 of journal-post (required) section:nth-of-type(3) div > a[href]=.post-grid > .post: origin 910,1443 322×406 vs served 910,1443 322×406 → Δx 0 Δy 0 Δw 0 Δh 0; 9 elements: 9 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div#1" | 0,0 322×215 | 0,0 322×215 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.frame#1" | 1,1 320×213 | 1,1 320×213 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.ring#1" | 1,1 320×213 | 1,1 320×213 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 147,82 28×28 | 147,82 28×28 | 0 | 0 | 0 | 0 | ✓ |
+| text "dialling in your first espresso" | 76,116 169×17 | 76,116 169×17 | 0 | 0 | 0 | 0 | ✓ |
+| text "brewing" | 0,230 55×14 | 0,230 55×14 | 0 | 0 | 0 | 0 | ✓ |
+| heading "dialling in your first espresso" | 0,261 322×26 | 0,261 322×26 | 0 | 0 | 0 | 0 | ✓ |
+| text "grind, dose, time. the three dials t" | 0,302 302×44 | 0,302 302×44 | 0 | 0 | 0 | 0 | ✓ |
+| text "mar 2026 · 5 min" | 0,390 101×14 | 0,390 101×14 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of journal-chip (required) section:nth-of-type(3) button=.chipbar > .chip: origin 208,924 93×41 vs served 208,924 93×41 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "all posts" | 19,11 56×18 | 19,11 56×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of journal-chip (required) section:nth-of-type(3) button=.chipbar > .chip: origin 311,924 107×41 vs served 311,924 107×41 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "the atelier" | 19,11 70×18 | 19,11 70×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of journal-chip (required) section:nth-of-type(3) button=.chipbar > .chip: origin 428,924 89×41 vs served 428,924 89×41 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "brewing" | 19,11 52×18 | 19,11 52×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of journal-chip (required) section:nth-of-type(3) button=.chipbar > .chip: origin 526,924 83×41 vs served 526,924 83×41 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "origins" | 19,11 46×18 | 19,11 46×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 5 of journal-chip (required) section:nth-of-type(3) button=.chipbar > .chip: origin 618,924 91×41 vs served 618,924 91×41 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "café life" | 19,11 54×18 | 19,11 54×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 6 of journal-chip (required) section:nth-of-type(3) button=.chipbar > .chip: origin 719,924 124×41 vs served 719,924 124×41 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "sustainability" | 19,11 86×18 | 19,11 86×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of ds-footer-col (required) .fr-ftr__cols > .fr-ftr__col=.footer__cols > .footer__col: origin 660,2070 175×265 vs served 660,2070 175×265 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "shop" | 0,0 175×13 | 0,0 175×13 | 0 | 0 | 0 | 0 | ✓ |
+| link "coffee" | 0,29 175×36 | 0,29 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "tea" | 0,65 175×36 | 0,65 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "cold-pressed juice" | 0,101 175×36 | 0,101 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "machines" | 0,138 175×36 | 0,138 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "accessories" | 0,174 175×36 | 0,174 175×36 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of ds-footer-col (required) .fr-ftr__cols > .fr-ftr__col=.footer__cols > .footer__col: origin 859,2070 175×265 vs served 859,2070 175×265 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "company" | 0,0 175×13 | 0,0 175×13 | 0 | 0 | 0 | 0 | ✓ |
+| link "our story" | 0,29 175×36 | 0,29 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "sustainability" | 0,65 175×36 | 0,65 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "fréscopa café" | 0,101 175×36 | 0,101 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "careers" | 0,138 175×36 | 0,138 175×36 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of ds-footer-col (required) .fr-ftr__cols > .fr-ftr__col=.footer__cols > .footer__col: origin 1057,2070 175×265 vs served 1057,2070 175×265 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "support" | 0,0 175×13 | 0,0 175×13 | 0 | 0 | 0 | 0 | ✓ |
+| link "contact us" | 0,29 175×36 | 0,29 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "delivery & returns" | 0,65 175×36 | 0,65 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "register your atelier" | 0,101 175×36 | 0,101 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "help centre" | 0,138 175×36 | 0,138 175×36 | 0 | 0 | 0 | 0 | ✓ |
+Units: 15 compared; elements within 64, off 0, hidden 0, missing 0 → PASS
+json → stardust/replica/gates/frescopa-atelier-blog-html-1440/units-iter3.json

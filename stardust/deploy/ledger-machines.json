@@ -1,0 +1,11 @@
+{
+  "/frescopa-atelier/machines": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-10T02:58:28.513Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

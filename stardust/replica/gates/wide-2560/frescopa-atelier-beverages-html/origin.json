@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://markszulc.github.io/frescopa-atelier/beverages.html",
+  "reference": {
+    "dir": "stardust/replica/gates/wide-2560/frescopa-atelier-beverages-html",
+    "capturedAt": "2026-12-10T03:44:17.449Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "froze stardust/replica/gates/wide-2560/frescopa-atelier-beverages-html/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-10T03:44:50.976Z"
+}

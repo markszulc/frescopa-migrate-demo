@@ -1,0 +1,147 @@
+[live-session] waiting to pace live navigations to markszulc.github.io (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 102 ms
+unit-geometry @ 1440px, tol 4px — https://markszulc.github.io/frescopa-atelier/landing.html vs http://localhost:8791/frescopa-atelier-landing-html-proposed.html
+unit 1 of ds-footer-col (required) .fr-ftr__cols > .fr-ftr__col=.footer__cols > .footer__col: origin 660,8056 175×265 vs served 660,8056 175×265 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "shop" | 0,0 175×13 | 0,0 175×13 | 0 | 0 | 0 | 0 | ✓ |
+| link "coffee" | 0,29 175×36 | 0,29 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "tea" | 0,65 175×36 | 0,65 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "cold-pressed juice" | 0,101 175×36 | 0,101 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "machines" | 0,138 175×36 | 0,138 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "accessories" | 0,174 175×36 | 0,174 175×36 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of ds-footer-col (required) .fr-ftr__cols > .fr-ftr__col=.footer__cols > .footer__col: origin 859,8056 175×265 vs served 859,8056 175×265 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "company" | 0,0 175×13 | 0,0 175×13 | 0 | 0 | 0 | 0 | ✓ |
+| link "our story" | 0,29 175×36 | 0,29 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "sustainability" | 0,65 175×36 | 0,65 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "fréscopa café" | 0,101 175×36 | 0,101 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "careers" | 0,138 175×36 | 0,138 175×36 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of ds-footer-col (required) .fr-ftr__cols > .fr-ftr__col=.footer__cols > .footer__col: origin 1057,8056 175×265 vs served 1057,8056 175×265 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "support" | 0,0 175×13 | 0,0 175×13 | 0 | 0 | 0 | 0 | ✓ |
+| link "contact us" | 0,29 175×36 | 0,29 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "delivery & returns" | 0,65 175×36 | 0,65 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "register your atelier" | 0,101 175×36 | 0,101 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "help centre" | 0,138 175×36 | 0,138 175×36 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of lp-learn-card (required) #learn div[style*="minmax(258px"] > div=#learn .lp-card: origin 208,1183 322×214 vs served 208,1183 322×214 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "it learns you" | 33,33 256×28 | 33,33 256×28 | 0 | 0 | 0 | 0 | ✓ |
+| text "a cup or two in, it starts to memori" | 33,72 256×109 | 33,72 256×109 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of lp-learn-card (required) #learn div[style*="minmax(258px"] > div=#learn .lp-card: origin 559,1183 322×214 vs served 559,1183 322×214 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "it reads the room" | 33,33 256×28 | 33,33 256×28 | 0 | 0 | 0 | 0 | ✓ |
+| text "a slow sunday and a full calendar ca" | 33,72 256×109 | 33,72 256×109 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of lp-learn-card (required) #learn div[style*="minmax(258px"] > div=#learn .lp-card: origin 910,1183 322×214 vs served 910,1183 322×214 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "nothing wasted" | 33,33 256×28 | 33,33 256×28 | 0 | 0 | 0 | 0 | ✓ |
+| text "it reorders beans before you run out" | 33,72 256×109 | 33,72 256×109 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of lp-how-step (required) #how div[style*="minmax(240px"] > div=#how .lp-step: origin 208,1972 324×266 vs served 208,1972 324×266 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "1" | 30,30 46×46 | 30,30 46×46 | 0 | 0 | 0 | 0 | ✓ |
+| heading "it tastes every cup" | 30,93 265×25 | 30,93 265×25 | 0 | 0 | 0 | 0 | ✓ |
+| text "sensors read the grind, the flow, th" | 30,128 265×109 | 30,128 265×109 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of lp-how-step (required) #how div[style*="minmax(240px"] > div=#how .lp-step: origin 558,1972 324×266 vs served 558,1972 324×266 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "2" | 30,30 46×46 | 30,30 46×46 | 0 | 0 | 0 | 0 | ✓ |
+| heading "it builds your flavour dna" | 30,93 265×25 | 30,93 265×25 | 0 | 0 | 0 | 0 | ✓ |
+| text "those readings become a profile for " | 30,128 265×109 | 30,128 265×109 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of lp-how-step (required) #how div[style*="minmax(240px"] > div=#how .lp-step: origin 908,1972 324×266 vs served 908,1972 324×266 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "3" | 30,30 46×46 | 30,30 46×46 | 0 | 0 | 0 | 0 | ✓ |
+| heading "it reads the morning" | 30,93 265×25 | 30,93 265×25 | 0 | 0 | 0 | 0 | ✓ |
+| text "the time, your calendar, the weather" | 30,128 265×109 | 30,128 265×109 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of lp-how-step (required) #how div[style*="minmax(240px"] > div=#how .lp-step: origin 208,2264 324×266 vs served 208,2264 324×266 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "4" | 30,30 46×46 | 30,30 46×46 | 0 | 0 | 0 | 0 | ✓ |
+| heading "it acts on its own" | 30,93 265×25 | 30,93 265×25 | 0 | 0 | 0 | 0 | ✓ |
+| text "it warms up before your alarm, adjus" | 30,128 265×109 | 30,128 265×109 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of lp-review (required) #reviews figure=#reviews .lp-review: origin 208,5661 322×295 vs served 208,5661 322×295 → Δx 0 Δy 0 Δw 0 Δh 0; 7 elements: 7 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:svg#1" | 30,30 16×16 | 30,30 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#2" | 48,30 16×16 | 48,30 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#3" | 66,30 16×16 | 66,30 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#4" | 84,30 16×16 | 84,30 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#5" | 102,30 16×16 | 102,30 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| text "it simply knew what i wanted, before" | 30,62 263×161 | 30,62 263×161 | 0 | 0 | 0 | 0 | ✓ |
+| text "priya m. · london · 3 months in" | 30,242 263×23 | 30,242 263×23 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of lp-review (required) #reviews figure=#reviews .lp-review: origin 559,5661 322×295 vs served 559,5661 322×295 → Δx 0 Δy 0 Δw 0 Δh 0; 7 elements: 7 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:svg#1" | 30,30 16×16 | 30,30 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#2" | 48,30 16×16 | 48,30 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#3" | 66,30 16×16 | 66,30 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#4" | 84,30 16×16 | 84,30 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#5" | 102,30 16×16 | 102,30 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| text "i was sceptical at the price. then i" | 30,62 263×161 | 30,62 263×161 | 0 | 0 | 0 | 0 | ✓ |
+| text "daniel r. · bristol · 5 months in" | 30,242 263×23 | 30,242 263×23 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of lp-review (required) #reviews figure=#reviews .lp-review: origin 910,5661 322×295 vs served 910,5661 322×295 → Δx 0 Δy 0 Δw 0 Δh 0; 7 elements: 7 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:svg#1" | 30,30 16×16 | 30,30 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#2" | 48,30 16×16 | 48,30 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#3" | 66,30 16×16 | 66,30 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#4" | 84,30 16×16 | 84,30 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#5" | 102,30 16×16 | 102,30 16×16 | 0 | 0 | 0 | 0 | ✓ |
+| text "every person in our house gets their" | 30,62 263×161 | 30,62 263×161 | 0 | 0 | 0 | 0 | ✓ |
+| text "sana k. · leeds · 2 months in" | 30,242 263×23 | 30,242 263×23 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of lp-bundle (required) #bundles div[style*="minmax(280px"] > div=#bundles .lp-bundle: origin 208,6957 322×372 vs served 208,6957 322×372 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "the atelier" | 33,33 256×28 | 33,33 256×28 | 0 | 0 | 0 | 0 | ✓ |
+| text "the machine, delivered and set up in" | 33,70 256×138 | 33,70 256×138 | 0 | 0 | 0 | 0 | ✓ |
+| text "$2,199" | 33,228 256×47 | 33,228 256×47 | 0 | 0 | 0 | 0 | ✓ |
+| link "choose" | 33,294 102×46 | 33,294 102×46 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of lp-bundle (required) #bundles div[style*="minmax(280px"] > div=#bundles .lp-bundle: origin 559,6957 322×372 vs served 559,6957 322×372 → Δx 0 Δy 0 Δw 0 Δh 0; 7 elements: 7 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "most loved" | 34,-8 93×26 | 34,-8 93×26 | 0 | 0 | 0 | 0 | ✓ |
+| heading "the atelier + a year of beans" | 34,34 254×55 | 34,34 254×55 | 0 | 0 | 0 | 0 | ✓ |
+| text "the machine, plus house beans delive" | 34,99 254×109 | 34,99 254×109 | 0 | 0 | 0 | 0 | ✓ |
+| text "$2,799" | 34,227 96×47 | 34,227 96×47 | 0 | 0 | 0 | 0 | ✓ |
+| text "$2,899" | 140,244 44×23 | 140,244 44×23 | 0 | 0 | 0 | 0 | ✓ |
+| link "choose →" | 34,293 126×46 | 34,293 126×46 | 0 | 0 | 0 | 0 | ✓ |
+| text "→" | 120,308 15×15 | 120,308 15×15 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of lp-bundle (required) #bundles div[style*="minmax(280px"] > div=#bundles .lp-bundle: origin 910,6957 322×372 vs served 910,6957 322×372 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "the atelier + barista kit" | 33,33 256×55 | 33,33 256×55 | 0 | 0 | 0 | 0 | ✓ |
+| text "adds the milk jug, tamper, and two c" | 33,98 256×111 | 33,98 256×111 | 0 | 0 | 0 | 0 | ✓ |
+| text "$2,399" | 33,228 99×47 | 33,228 99×47 | 0 | 0 | 0 | 0 | ✓ |
+| text "save $110" | 141,245 65×23 | 141,245 65×23 | 0 | 0 | 0 | 0 | ✓ |
+| link "choose" | 33,294 102×46 | 33,294 102×46 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of lp-dna-btn (required) .fr-dna__btn=.dna__btn: origin 827,3460 86×35 vs served 827,3460 86×35 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 2 of lp-dna-btn (required) .fr-dna__btn=.dna__btn: origin 921,3460 113×35 vs served 921,3460 113×35 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 3 of lp-dna-btn (required) .fr-dna__btn=.dna__btn: origin 1042,3460 115×35 vs served 1042,3460 115×35 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 1 of lp-chip (required) .fr-chips .fr-chip=.lp-chips > li: origin 320,6396 149×34 vs served 320,6396 149×34 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 2 of lp-chip (required) .fr-chips .fr-chip=.lp-chips > li: origin 478,6396 132×34 vs served 478,6396 132×34 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 3 of lp-chip (required) .fr-chips .fr-chip=.lp-chips > li: origin 620,6396 151×34 vs served 620,6396 151×34 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 4 of lp-chip (required) .fr-chips .fr-chip=.lp-chips > li: origin 781,6396 163×34 vs served 781,6396 163×34 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 5 of lp-chip (required) .fr-chips .fr-chip=.lp-chips > li: origin 953,6396 167×34 vs served 953,6396 167×34 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+Units: 24 compared; elements within 71, off 0, hidden 0, missing 0 → PASS
+json → stardust/replica/gates/frescopa-atelier-landing-html-1440/units-iter2.json

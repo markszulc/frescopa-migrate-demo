@@ -1,0 +1,82 @@
+{
+  "slug": "frescopa-atelier-beverages-html",
+  "type": "category",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "page-intro",
+    "closing-cta-band",
+    "media-split"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "page-intro",
+    "bev-row",
+    "bev-row",
+    "bev-row",
+    "bev-cta"
+  ],
+  "canonShas": {
+    "header": "6d6cfb3446b5",
+    "footer": "1e269c1363e2",
+    "css": "122fd378525b"
+  },
+  "deviations": [],
+  "migrationDecisions": [
+    {
+      "kind": "main-wrapper",
+      "note": "render input wraps the gated prototype sections in <main style=display:contents> (source has no <main>); prototype untouched"
+    }
+  ],
+  "metadata": {
+    "title": "Three ways to fill a cup.",
+    "description": null,
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Three ways to fill a cup.",
+    "url": "https://markszulc.github.io/frescopa-atelier/beverages.html"
+  },
+  "migratedAt": "2026-12-10T00:52:32Z",
+  "designSha": "49ef1fad6a28",
+  "migrationJsonSha": "cd0228fe1b83",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "5ec2ab2bb79e",
+  "sourceProposedSha": "367484d5ca0d",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "pixel-gate-1440",
+    "pixel-gate-360",
+    "content-count",
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "0.02%, height delta 0px, clipped 0, content n/a (stardust/replica/gates/prototypes-1440/summary.md) [prototype regime]",
+    "pixel-gate-360": "0.04%, height delta 0px, clipped 0, content n/a (stardust/replica/gates/prototypes-360/summary.md) [prototype regime]",
+    "content-count": "content-diff: none — content + roles match — looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 0 (frescopa-atelier-beverages-html-360-iter2.log)",
+    "delivery-lint": "0 P0 · 0 P1 · 1 P2 (delivery-lint --path /frescopa-atelier/beverages)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 8,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "index.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "coffee.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "frescopa-atelier/beverages.html",
+  "outputPathDefault": null,
+  "sidecar": "frescopa-atelier/beverages._meta.json",
+  "driverVersion": "1"
+}

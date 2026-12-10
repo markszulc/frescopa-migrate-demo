@@ -1,0 +1,12 @@
+
+Content diff @ 1440px (profile "generic", roots: .sc-host, header, footer)
+root ".sc-host"
+  source: 342 text nodes — 19 headings, 138 eyebrows, 52 CTAs, 133 body; 7 img
+  build: 342 text nodes — 19 headings, 138 eyebrows, 52 CTAs, 133 body; 7 img
+  editable texts (outermost h*/p/ul/ol): source 97 / build 97
+  attributes (placeholder/aria-label/title): source 17 / build 17; icons: source 37 / build 37
+root "header": absent on both sides (no <header> / [role="banner"] outside the main root(s)) — not compared
+root "footer": absent on both sides (no <footer> / [role="contentinfo"] outside the main root(s)) — not compared
+
+Findings: none — content + roles match
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 0

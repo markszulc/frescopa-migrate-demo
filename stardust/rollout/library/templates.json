@@ -1,0 +1,32 @@
+{
+  "total": 6,
+  "limit": 6,
+  "offset": 0,
+  "data": [
+    {
+      "key": "Frescopa atelier",
+      "value": "https://content.da.live/aemcoder/bc0af512/library/templates/frescopa-atelier"
+    },
+    {
+      "key": "Frescopa atelier beverages",
+      "value": "https://content.da.live/aemcoder/bc0af512/library/templates/frescopa-atelier-beverages"
+    },
+    {
+      "key": "Frescopa atelier blog",
+      "value": "https://content.da.live/aemcoder/bc0af512/library/templates/frescopa-atelier-blog"
+    },
+    {
+      "key": "Frescopa atelier cafe",
+      "value": "https://content.da.live/aemcoder/bc0af512/library/templates/frescopa-atelier-cafe"
+    },
+    {
+      "key": "Frescopa atelier landing",
+      "value": "https://content.da.live/aemcoder/bc0af512/library/templates/frescopa-atelier-landing"
+    },
+    {
+      "key": "Frescopa atelier machines",
+      "value": "https://content.da.live/aemcoder/bc0af512/library/templates/frescopa-atelier-machines"
+    }
+  ],
+  ":type": "sheet"
+}

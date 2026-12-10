@@ -1,0 +1,54 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "chip-band",
+  "title": "Chip band",
+  "looks": [
+    {
+      "name": "default",
+      "description": "centred band: plain eyebrow (no rule), 20ch title, pill chips"
+    }
+  ],
+  "properties": [
+    {
+      "name": "eyebrow",
+      "type": "text",
+      "part": "eyebrow"
+    },
+    {
+      "name": "heading",
+      "type": "text",
+      "required": true,
+      "part": "title"
+    },
+    {
+      "name": "chips",
+      "type": "list",
+      "required": true,
+      "part": "chips",
+      "of": [
+        {
+          "name": "chip",
+          "type": "text"
+        }
+      ]
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "inner",
+      "selector": ".chip-band-inner"
+    },
+    {
+      "part": "eyebrow",
+      "selector": ".chip-band-eyebrow"
+    },
+    {
+      "part": "title",
+      "selector": ".chip-band-title"
+    },
+    {
+      "part": "chips",
+      "selector": ".chip-band-chips"
+    }
+  ]
+}

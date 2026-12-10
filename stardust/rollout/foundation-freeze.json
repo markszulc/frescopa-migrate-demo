@@ -1,0 +1,36 @@
+{
+  "frozenAt": "2026-12-10T05:06:11.608Z",
+  "root": ".",
+  "paths": [
+    "styles/",
+    "fonts/",
+    "blocks/header/",
+    "blocks/footer/",
+    "head.html",
+    "scripts/"
+  ],
+  "files": {
+    "blocks/footer/footer.css": "f12b148f0f65991351a22c9f02e713df36bc66169219d6eb76ec94a7075626a5",
+    "blocks/footer/footer.js": "eb2b841b8e4501c40dfae18ab956c3743437a869f2324b1ba04be741c9d33e0e",
+    "blocks/header/header.css": "0644c04e48cbbe4b5a842986d391cf83ec17b92fde101539a57f79c2904709de",
+    "blocks/header/header.js": "f924e6edc600e2735fd9a032bad046cdfcca50e138839cf4e4f40d82eb76ab90",
+    "fonts/HankenGrotesk-italic-latin-ext.woff2": "8f7c62f4f329d4f4316da96983f72c65a8aab99387f98d2efc0871f24580ba04",
+    "fonts/HankenGrotesk-italic-latin.woff2": "bb432642d7e97d11bd8f7adbcb79dc69b772211c9b6eae5251a969496674d299",
+    "fonts/HankenGrotesk-normal-latin-ext.woff2": "768af2923e0ab1549f1dfba0a5c8ea749c4c01f01d8e77ffaf7fcd12f57a0a24",
+    "fonts/HankenGrotesk-normal-latin.woff2": "e9201eddf1d41d0b62253295d869ce3cf65768f7102b797f02c7f8c876b4a9d5",
+    "fonts/SchibstedGrotesk-italic-latin-ext.woff2": "22784aaef12aa77a877568876df8126ec3441b7f486ad37cae5b1b1c7f9d8984",
+    "fonts/SchibstedGrotesk-italic-latin.woff2": "bc6aba22889338c231041f712d4ee0b8d3333fc8648c473d769d350371017459",
+    "fonts/SchibstedGrotesk-normal-latin-ext.woff2": "ee9eeb232cc1fe7979dad813a570f4b19f1eb4496daf56c94ec9de63abdb2936",
+    "fonts/SchibstedGrotesk-normal-latin.woff2": "4c8b93f431d462c696e12b9d6a033feb3394d36e66e781357c496b95d8a75e05",
+    "head.html": "16f659e56ac970fdd61fd03e4673942b78c3cb8fdb51e476ec08a006fd39fa35",
+    "scripts/aem.js": "786e8019b14b4c0bee9df38a3162f129c04310d9d00e7a6dd326c7e5830c84ae",
+    "scripts/consent-check.js": "5774ca341acde710323fd5246169287236b45f04049b3c97a759bf3e3d6b0a8c",
+    "scripts/consented.js": "8a6e80585bf898985ae3fa0012dc370a19f4e366ca6922d92b80b319bcf281aa",
+    "scripts/martech.js": "4cc835c4605d05ca88321bd19a34572bb95c71996381d59c3280d107cfdf84ec",
+    "scripts/scripts.js": "ad204f84430cfccf6f2d021cbf7164dbadd27a949b6a258914743fcdc9e39245",
+    "styles/fonts.css": "48a53bdaf02e1d9e1939df9af8a30e8c4f041a5a7371726bc50f2728032f7292",
+    "styles/lazy-styles.css": "391d6721991eb169fa04d7c71d9b597361d76c24ab8a3d5f1dcb47457d8ca2d6",
+    "styles/styles.css": "d728993c609f4cbb19b07127ad6189790e3564571d5f95433952fea071aefd06",
+    "styles/tokens.css": "a7664ea5bf286e3004d0df53dab28e62dc5cc81b9f337168b089689c8b633f05"
+  }
+}

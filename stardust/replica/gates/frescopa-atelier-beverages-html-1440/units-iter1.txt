@@ -1,0 +1,49 @@
+unit-geometry @ 1440px, tol 4px — https://markszulc.github.io/frescopa-atelier/beverages.html vs http://localhost:8791/frescopa-atelier-beverages-html-proposed.html
+unit 1 of ds-footer-col (required) .fr-ftr__cols > .fr-ftr__col=.footer__cols > .footer__col: origin 660,2578 175×265 vs served 660,2578 175×265 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "shop" | 0,0 175×13 | 0,0 175×13 | 0 | 0 | 0 | 0 | ✓ |
+| link "coffee" | 0,29 175×36 | 0,29 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "tea" | 0,65 175×36 | 0,65 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "cold-pressed juice" | 0,101 175×36 | 0,101 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "machines" | 0,138 175×36 | 0,138 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "accessories" | 0,174 175×36 | 0,174 175×36 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of ds-footer-col (required) .fr-ftr__cols > .fr-ftr__col=.footer__cols > .footer__col: origin 859,2578 175×265 vs served 859,2578 175×265 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "company" | 0,0 175×13 | 0,0 175×13 | 0 | 0 | 0 | 0 | ✓ |
+| link "our story" | 0,29 175×36 | 0,29 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "sustainability" | 0,65 175×36 | 0,65 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "fréscopa café" | 0,101 175×36 | 0,101 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "careers" | 0,138 175×36 | 0,138 175×36 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of ds-footer-col (required) .fr-ftr__cols > .fr-ftr__col=.footer__cols > .footer__col: origin 1057,2578 175×265 vs served 1057,2578 175×265 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "support" | 0,0 175×13 | 0,0 175×13 | 0 | 0 | 0 | 0 | ✓ |
+| link "contact us" | 0,29 175×36 | 0,29 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "delivery & returns" | 0,65 175×36 | 0,65 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "register your atelier" | 0,101 175×36 | 0,101 175×36 | 0 | 0 | 0 | 0 | ✓ |
+| link "help centre" | 0,138 175×36 | 0,138 175×36 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of bev-chip (required) section:nth-of-type(2) span[style*="--r-pill"]=section:nth-of-type(2) .bev-chip: origin 750,713 124×39 vs served 750,713 124×39 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 2 of bev-chip (required) section:nth-of-type(2) span[style*="--r-pill"]=section:nth-of-type(2) .bev-chip: origin 881,713 175×39 vs served 881,713 175×39 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 3 of bev-chip (required) section:nth-of-type(2) span[style*="--r-pill"]=section:nth-of-type(2) .bev-chip: origin 1064,713 130×39 vs served 1064,713 130×39 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 1 of bev-row-media (required) section div[style*="aspect-ratio: 5 / 4"]=.bev-row__media: origin 208,465 482×386 vs served 208,465 482×386 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "coffee" | 1,1 480×384 | 1,1 480×384 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of bev-row-media (required) section div[style*="aspect-ratio: 5 / 4"]=.bev-row__media: origin 750,995 482×386 vs served 750,995 482×386 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "tea" | 1,1 480×384 | 1,1 480×384 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of bev-row-media (required) section div[style*="aspect-ratio: 5 / 4"]=.bev-row__media: origin 208,1525 482×386 vs served 208,1525 482×386 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "cold-press juice" | 1,1 480×384 | 1,1 480×384 | 0 | 0 | 0 | 0 | ✓ |
+Units: 9 compared; elements within 19, off 0, hidden 0, missing 0 → PASS
+json → stardust/replica/gates/frescopa-atelier-beverages-html-1440/units-iter1.json

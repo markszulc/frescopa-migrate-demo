@@ -1,0 +1,20 @@
+{
+  "writtenBy": "gate-all.mjs",
+  "copiedFrom": "stardust/replica/gates/frescopa-atelier-360/baseline.png",
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 2,
+    "intervals": 0,
+    "chains": 2,
+    "delays": [
+      3000
+    ]
+  },
+  "fontsFailed": [],
+  "deadFaces": []
+}

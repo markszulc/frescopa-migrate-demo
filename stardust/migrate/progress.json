@@ -1,0 +1,54 @@
+{
+  "units": {
+    "plan": {
+      "status": "done",
+      "kind": "plan",
+      "templates": [
+        "landing",
+        "program",
+        "listing",
+        "catalog",
+        "category",
+        "unique"
+      ],
+      "pages": 6,
+      "startedAt": "2026-12-10T00:51:39Z",
+      "endedAt": "2026-12-10T00:51:48Z",
+      "verdict": "Path A 6 archetypes; Path A' 0; duplicate shell frescopa-atelier-index-html (index.html ≡ /) delivered as redirect to the home page, not rendered"
+    },
+    "archetypes": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "landing",
+        "program",
+        "listing",
+        "catalog",
+        "category",
+        "unique"
+      ],
+      "pages": 6,
+      "startedAt": "2026-12-10T00:52:01Z",
+      "endedAt": "2026-12-10T00:52:53Z",
+      "verdict": "rendered 6, unchanged 0, refused 0, passthrough 0"
+    },
+    "assets": {
+      "status": "done",
+      "kind": "assets",
+      "templates": [],
+      "pages": 6,
+      "startedAt": "2026-12-10T00:53:05Z",
+      "endedAt": "2026-12-10T00:53:12Z",
+      "verdict": "logo + favicon bundled; robots.txt + sitemap.xml (6 urls); portability audits clean"
+    },
+    "report": {
+      "status": "done",
+      "kind": "report",
+      "templates": [],
+      "pages": 6,
+      "startedAt": "2026-12-10T00:53:24Z",
+      "endedAt": "2026-12-10T00:53:29Z",
+      "verdict": "6 migrated (Path A), 0 failed; 1 duplicate shell → redirect; out-of-plan links atelier/coffee/article for E2"
+    }
+  }
+}

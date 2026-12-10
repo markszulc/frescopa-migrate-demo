@@ -1,0 +1,14 @@
+[live-session] waiting to pace live navigations to markszulc.github.io (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+
+Content diff @ 360px (profile "generic", roots: .sc-host, header, footer)
+root ".sc-host"
+  source: 342 text nodes — 19 headings, 138 eyebrows, 52 CTAs, 133 body; 7 img
+  build: 342 text nodes — 19 headings, 138 eyebrows, 52 CTAs, 133 body; 7 img
+  editable texts (outermost h*/p/ul/ol): source 97 / build 97
+  attributes (placeholder/aria-label/title): source 17 / build 18; icons: source 37 / build 37
+root "header": absent on both sides (no <header> / [role="banner"] outside the main root(s)) — not compared
+root "footer": absent on both sides (no <footer> / [role="contentinfo"] outside the main root(s)) — not compared
+
+Findings: 1 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 1
+  🟡 EXTRA ARIA-LABEL [.sc-host]: build <input> aria-label="Search by city, neighborhood or ZIP" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).

@@ -1,0 +1,279 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-10T00:53:43.895Z",
+    "readArtifacts": [
+      "stardust/migrated"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-10T05:10:05.066Z",
+  "pages": [
+    {
+      "slug": "frescopa-atelier",
+      "path": "/frescopa-atelier",
+      "title": "Fréscopa Atelier — Every morning, perfected.",
+      "templateId": "frescopa-atelier",
+      "source": {
+        "migratedHtml": "stardust/migrated/frescopa-atelier/index.html",
+        "metaJson": "stardust/migrated/frescopa-atelier/_meta.json",
+        "sourceHash": "sha256:e73a4fe87815193f9f71ee32dea3b54ca49ba62a5c7f1d73ab571c6e98f5d3be",
+        "sourceUrl": "https://markszulc.github.io/frescopa-atelier/"
+      },
+      "blocks": [
+        "photo-hero",
+        "closing-cta-band",
+        "flavour-dna",
+        "card-grid"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/",
+        "deployedAt": "2026-12-10T01:51:39.884Z",
+        "verifiedAt": "2026-12-10T05:09:48.348Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.07,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T05:06:13.938Z"
+        }
+      }
+    },
+    {
+      "slug": "frescopa-atelier-beverages-html",
+      "path": "/frescopa-atelier/beverages",
+      "title": "Three ways to fill a cup.",
+      "templateId": "frescopa-atelier-beverages-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/frescopa-atelier/beverages.html",
+        "metaJson": "stardust/migrated/frescopa-atelier/beverages._meta.json",
+        "sourceHash": "sha256:4323aa19c45fecef786e6b81a115691b14674876bd4fe4640170aac0b03de7e5",
+        "sourceUrl": "https://markszulc.github.io/frescopa-atelier/beverages.html"
+      },
+      "blocks": [
+        "page-intro",
+        "closing-cta-band",
+        "media-split"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/beverages",
+        "deployedAt": "2026-12-10T02:08:21.849Z",
+        "verifiedAt": "2026-12-10T05:09:48.348Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.13,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T05:06:13.938Z"
+        }
+      }
+    },
+    {
+      "slug": "frescopa-atelier-blog-html",
+      "path": "/frescopa-atelier/blog",
+      "title": "Notes on the morning ritual.",
+      "templateId": "frescopa-atelier-blog-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/frescopa-atelier/blog.html",
+        "metaJson": "stardust/migrated/frescopa-atelier/blog._meta.json",
+        "sourceHash": "sha256:806027c166f53830845eb209671db3511be3de77f0631381fa187d5d318d83ea",
+        "sourceUrl": "https://markszulc.github.io/frescopa-atelier/blog.html"
+      },
+      "blocks": [
+        "page-intro",
+        "card-grid",
+        "chip-filter"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/blog",
+        "deployedAt": "2026-12-10T02:45:18.233Z",
+        "verifiedAt": "2026-12-10T05:09:48.348Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.13,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T05:06:13.938Z"
+        }
+      }
+    },
+    {
+      "slug": "frescopa-atelier-cafe-html",
+      "path": "/frescopa-atelier/cafe",
+      "title": "Come taste the whole of Fréscopa.",
+      "templateId": "frescopa-atelier-cafe-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/frescopa-atelier/cafe.html",
+        "metaJson": "stardust/migrated/frescopa-atelier/cafe._meta.json",
+        "sourceHash": "sha256:047e244fb9e8dcfa11402a16195f1ab6ab6e67575876c75643440c62b825639c",
+        "sourceUrl": "https://markszulc.github.io/frescopa-atelier/cafe.html"
+      },
+      "blocks": [
+        "photo-hero",
+        "closing-cta-band",
+        "media-split",
+        "card-grid"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/cafe",
+        "deployedAt": "2026-12-10T03:02:58.971Z",
+        "verifiedAt": "2026-12-10T05:10:05.066Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.23,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T05:06:13.938Z"
+        }
+      }
+    },
+    {
+      "slug": "frescopa-atelier-landing-html",
+      "path": "/frescopa-atelier/landing",
+      "title": "Every morning, perfected.",
+      "templateId": "frescopa-atelier-landing-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/frescopa-atelier/landing.html",
+        "metaJson": "stardust/migrated/frescopa-atelier/landing._meta.json",
+        "sourceHash": "sha256:45b1807fdfd3818315bfdb0151765740c31e44488962dce60b85d495811c5470",
+        "sourceUrl": "https://markszulc.github.io/frescopa-atelier/landing.html"
+      },
+      "blocks": [
+        "photo-hero",
+        "closing-cta-band",
+        "flavour-dna"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/landing",
+        "deployedAt": "2026-12-10T02:41:24.065Z",
+        "verifiedAt": "2026-12-10T05:09:48.348Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.11,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T05:06:13.938Z"
+        }
+      }
+    },
+    {
+      "slug": "frescopa-atelier-machines-html",
+      "path": "/frescopa-atelier/machines",
+      "title": "Made in the workshop.",
+      "templateId": "frescopa-atelier-machines-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/frescopa-atelier/machines.html",
+        "metaJson": "stardust/migrated/frescopa-atelier/machines._meta.json",
+        "sourceHash": "sha256:2d246dc9799aa7235b69b7d9d23c2c5abec1f6b28e4676fcaede41b901679885",
+        "sourceUrl": "https://markszulc.github.io/frescopa-atelier/machines.html"
+      },
+      "blocks": [
+        "page-intro",
+        "product-family",
+        "chip-filter"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/machines",
+        "deployedAt": "2026-12-10T03:27:31.092Z",
+        "verifiedAt": "2026-12-10T05:09:48.348Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.08,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T05:06:13.938Z"
+        }
+      }
+    }
+  ]
+}

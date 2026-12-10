@@ -1,0 +1,455 @@
+{
+  "url": "https://markszulc.github.io/frescopa-atelier/machines.html",
+  "width": 1440,
+  "headerTimeline": [
+    {
+      "y": 0,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 0,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 1200,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 2400,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 2234,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 734,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 2400,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 1200,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 800,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 500,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 300,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 200,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 150,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 120,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 90,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 60,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 30,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 0,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    }
+  ],
+  "widgetSamples": [],
+  "hoverSamples": [
+    {
+      "sel": "section:nth-of-type(4) article",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "oklch(0.262 0.021 52)",
+          "background": "oklch(0.97 0.01 82)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "h3.",
+            "transform": "none",
+            "color": "oklch(0.34 0.093 25)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "a.fr-link.fr-link--sm",
+            "transform": "none",
+            "color": "oklch(0.605 0.116 44)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "background-size 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.35s cubic-bezier(0.22, 1, 0.36, 1)"
+          },
+          {
+            "el": "span.fr-link__arrow",
+            "transform": "none",
+            "color": "oklch(0.605 0.116 44)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "transform 0.35s cubic-bezier(0.22, 1, 0.36, 1)"
+          }
+        ]
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "oklch(0.262 0.021 52)",
+          "background": "oklch(0.97 0.01 82)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "h3.",
+            "transform": "none",
+            "color": "oklch(0.34 0.093 25)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "a.fr-link.fr-link--sm",
+            "transform": "none",
+            "color": "oklch(0.605 0.116 44)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "background-size 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.35s cubic-bezier(0.22, 1, 0.36, 1)"
+          },
+          {
+            "el": "span.fr-link__arrow",
+            "transform": "none",
+            "color": "oklch(0.605 0.116 44)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "transform 0.35s cubic-bezier(0.22, 1, 0.36, 1)"
+          }
+        ]
+      }
+    },
+    {
+      "sel": "section:nth-of-type(4) article a",
+      "changed": [
+        "span.fr-link__arrow.transform"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "oklch(0.605 0.116 44)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "background-size 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.35s cubic-bezier(0.22, 1, 0.36, 1)"
+        },
+        "subs": [
+          {
+            "el": "span.fr-link__arrow",
+            "transform": "none",
+            "color": "oklch(0.605 0.116 44)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "transform 0.35s cubic-bezier(0.22, 1, 0.36, 1)"
+          }
+        ]
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "oklch(0.605 0.116 44)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "background-size 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.35s cubic-bezier(0.22, 1, 0.36, 1)"
+        },
+        "subs": [
+          {
+            "el": "span.fr-link__arrow",
+            "transform": "matrix(1, 0, 0, 1, 2.99851, 0)",
+            "color": "oklch(0.605 0.116 44)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "transform 0.35s cubic-bezier(0.22, 1, 0.36, 1)"
+          }
+        ]
+      }
+    },
+    {
+      "sel": "section:nth-of-type(3) article a",
+      "changed": [
+        "self.transform",
+        "self.color",
+        "self.background",
+        "self.boxShadow",
+        "span.fr-btn__arrow.transform",
+        "span.fr-btn__arrow.color"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "oklch(0.945 0.016 80)",
+          "background": "oklch(0.605 0.116 44)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1), color 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s cubic-bezier(0.22, 1, 0.36, 1)"
+        },
+        "subs": [
+          {
+            "el": "span.fr-btn__arrow",
+            "transform": "none",
+            "color": "oklch(0.945 0.016 80)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "transform 0.35s cubic-bezier(0.22, 1, 0.36, 1)"
+          }
+        ]
+      },
+      "after": {
+        "self": {
+          "transform": "matrix(1, 0, 0, 1, 0, -1.99748)",
+          "color": "oklab(0.515542 0.082632 0.0693534)",
+          "background": "oklab(0.515113 0.0827337 0.0694351)",
+          "boxShadow": "oklab(0.3 0.0192836 0.0229813 / 0.0699117) 0px 3.99496px 13.9823px 0px, oklab(0.3 0.0192836 0.0229813 / 0.0798991) 0px 13.9823px 33.9571px 0px",
+          "opacity": "1",
+          "transition": "transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1), color 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s cubic-bezier(0.22, 1, 0.36, 1)"
+        },
+        "subs": [
+          {
+            "el": "span.fr-btn__arrow",
+            "transform": "matrix(1, 0, 0, 1, 2.99622, 0)",
+            "color": "oklab(0.515542 0.082632 0.0693534)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "transform 0.35s cubic-bezier(0.22, 1, 0.36, 1)"
+          }
+        ]
+      }
+    }
+  ],
+  "media": {
+    "videos": [],
+    "idleClassMutations": [],
+    "idleClassMutationCount": 0
+  },
+  "events": {
+    "animations": [],
+    "transitions": [
+      {
+        "prop": "background-size",
+        "el": "article > div > div > div.sc-host-x > a.fr-link.fr-link--sm",
+        "y": 1774,
+        "dur": "0.6s, 0.35s"
+      },
+      {
+        "prop": "transform",
+        "el": "div > div > div.sc-host-x > a.fr-link.fr-link--sm > span.fr-link__arrow",
+        "y": 1774,
+        "dur": "0.35s"
+      },
+      {
+        "prop": "background-size",
+        "el": "article > div > div > div.sc-host-x > a.fr-link.fr-link--sm",
+        "y": 702,
+        "dur": "0.6s, 0.35s"
+      },
+      {
+        "prop": "transform",
+        "el": "div > div > div.sc-host-x > a.fr-link.fr-link--sm > span.fr-link__arrow",
+        "y": 702,
+        "dur": "0.35s"
+      },
+      {
+        "prop": "transform",
+        "el": "article > div > div > div.sc-host-x > a.fr-btn.fr-btn--terracotta",
+        "y": 702,
+        "dur": "0.35s, 0.35s, 0.35s, 0.35s, 0.35s"
+      },
+      {
+        "prop": "background-color",
+        "el": "article > div > div > div.sc-host-x > a.fr-btn.fr-btn--terracotta",
+        "y": 702,
+        "dur": "0.35s, 0.35s, 0.35s, 0.35s, 0.35s"
+      },
+      {
+        "prop": "box-shadow",
+        "el": "article > div > div > div.sc-host-x > a.fr-btn.fr-btn--terracotta",
+        "y": 702,
+        "dur": "0.35s, 0.35s, 0.35s, 0.35s, 0.35s"
+      },
+      {
+        "prop": "color",
+        "el": "article > div > div > div.sc-host-x > a.fr-btn.fr-btn--terracotta",
+        "y": 702,
+        "dur": "0.35s, 0.35s, 0.35s, 0.35s, 0.35s"
+      },
+      {
+        "prop": "transform",
+        "el": "div > div > div.sc-host-x > a.fr-btn.fr-btn--terracotta > span.fr-btn__arrow",
+        "y": 702,
+        "dur": "0.35s"
+      }
+    ],
+    "classMutations": []
+  }
+}

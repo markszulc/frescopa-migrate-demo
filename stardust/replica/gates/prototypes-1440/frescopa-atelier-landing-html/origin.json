@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://markszulc.github.io/frescopa-atelier/landing.html",
+  "reference": {
+    "dir": "stardust/replica/gates/frescopa-atelier-landing-html-1440",
+    "capturedAt": "2026-12-10T00:33:04.650Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "reused stardust/replica/gates/frescopa-atelier-landing-html-1440/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-10T00:45:55.748Z"
+}

@@ -1,0 +1,11 @@
+{
+  "/frescopa-atelier/landing": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-10T02:26:57.190Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

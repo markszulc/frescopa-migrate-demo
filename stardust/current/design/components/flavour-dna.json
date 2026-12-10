@@ -1,0 +1,28 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "flavour-dna",
+  "title": "Flavour dna",
+  "properties": [
+    {
+      "name": "eyebrow",
+      "type": "text"
+    },
+    {
+      "name": "heading",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "body",
+      "type": "text"
+    },
+    {
+      "name": "radar-card",
+      "type": "text"
+    },
+    {
+      "name": "mode-chips",
+      "type": "text"
+    }
+  ]
+}

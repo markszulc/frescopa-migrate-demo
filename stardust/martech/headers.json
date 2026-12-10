@@ -1,0 +1,13 @@
+{
+ "cache-control": "max-age=600",
+ "server": "GitHub.com",
+ "via": "1.1 varnish",
+ "x-cache": "HIT",
+ "x-cache-hits": "2",
+ "x-fastly-request-id": "912048640a9bb566876bd30b46a0c9c898a6b9f3",
+ "x-github-edge-region": "westus3",
+ "x-github-request-id": "9314:288AAA:CE6F:EEF4:6B19E1EB",
+ "x-proxy-cache": "MISS",
+ "x-served-by": "cache-sjc1000147-SJC",
+ "x-timer": "S1796859021.856473,VS0,VE1"
+}

@@ -1,0 +1,488 @@
+{
+  "containerMaxWidth": "1120px",
+  "probeWidth": 2560,
+  "shellMaxWidth": null,
+  "caps": [
+    {
+      "kind": "module",
+      "px": 1120,
+      "via": "max-width",
+      "selector": "#main > section.hero > div.container.hero__inner",
+      "pages": [
+        "https://markszulc.github.io/frescopa-atelier/",
+        "https://markszulc.github.io/frescopa-atelier/landing.html",
+        "https://markszulc.github.io/frescopa-atelier/blog.html",
+        "https://markszulc.github.io/frescopa-atelier/machines.html",
+        "https://markszulc.github.io/frescopa-atelier/beverages.html",
+        "https://markszulc.github.io/frescopa-atelier/cafe.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 960,
+      "via": "max-width",
+      "selector": "div.sc-host > div > section > div",
+      "pages": [
+        "https://markszulc.github.io/frescopa-atelier/landing.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 900,
+      "via": "max-width",
+      "selector": "#main > section.voices > div.container > blockquote.voices__lead.reveal",
+      "pages": [
+        "https://markszulc.github.io/frescopa-atelier/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 849,
+      "via": "max-width",
+      "selector": "#main > section.cta > div.container.cta__inner > p.cta__promise.reveal",
+      "pages": [
+        "https://markszulc.github.io/frescopa-atelier/",
+        "https://markszulc.github.io/frescopa-atelier/machines.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 800,
+      "via": "fixed",
+      "selector": "div > div > div.sc-host-x > ul.fr-chips",
+      "pages": [
+        "https://markszulc.github.io/frescopa-atelier/landing.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 728,
+      "via": "max-width",
+      "selector": "div > section > div > p",
+      "pages": [
+        "https://markszulc.github.io/frescopa-atelier/landing.html",
+        "https://markszulc.github.io/frescopa-atelier/cafe.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 664,
+      "via": "max-width",
+      "selector": "div > section > div > h1",
+      "pages": [
+        "https://markszulc.github.io/frescopa-atelier/beverages.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 620,
+      "via": "max-width",
+      "selector": "#cafe > div.container.cafe__inner",
+      "pages": [
+        "https://markszulc.github.io/frescopa-atelier/",
+        "https://markszulc.github.io/frescopa-atelier/landing.html",
+        "https://markszulc.github.io/frescopa-atelier/machines.html",
+        "https://markszulc.github.io/frescopa-atelier/beverages.html",
+        "https://markszulc.github.io/frescopa-atelier/cafe.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 580,
+      "via": "max-width",
+      "selector": "div > section > div > div",
+      "pages": [
+        "https://markszulc.github.io/frescopa-atelier/landing.html",
+        "https://markszulc.github.io/frescopa-atelier/beverages.html",
+        "https://markszulc.github.io/frescopa-atelier/cafe.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 528,
+      "via": "fixed",
+      "selector": "section.cta > div.container.cta__inner > p.cta__promise.reveal > em",
+      "pages": [
+        "https://markszulc.github.io/frescopa-atelier/",
+        "https://markszulc.github.io/frescopa-atelier/landing.html",
+        "https://markszulc.github.io/frescopa-atelier/blog.html",
+        "https://markszulc.github.io/frescopa-atelier/machines.html",
+        "https://markszulc.github.io/frescopa-atelier/cafe.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 496,
+      "via": "fixed",
+      "selector": "#intro > div.container.intro__grid > div.intro__lead.reveal",
+      "pages": [
+        "https://markszulc.github.io/frescopa-atelier/",
+        "https://markszulc.github.io/frescopa-atelier/landing.html",
+        "https://markszulc.github.io/frescopa-atelier/blog.html",
+        "https://markszulc.github.io/frescopa-atelier/machines.html",
+        "https://markszulc.github.io/frescopa-atelier/beverages.html",
+        "https://markszulc.github.io/frescopa-atelier/cafe.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 474,
+      "via": "fixed",
+      "selector": "div.container.intro__grid > div.intro__lead.reveal > h2.intro__statement > em",
+      "pages": [
+        "https://markszulc.github.io/frescopa-atelier/",
+        "https://markszulc.github.io/frescopa-atelier/landing.html",
+        "https://markszulc.github.io/frescopa-atelier/machines.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 448,
+      "via": "fixed",
+      "selector": "#intro > div.container.intro__grid > div.intro__body.reveal",
+      "pages": [
+        "https://markszulc.github.io/frescopa-atelier/",
+        "https://markszulc.github.io/frescopa-atelier/machines.html",
+        "https://markszulc.github.io/frescopa-atelier/cafe.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 419,
+      "via": "max-width",
+      "selector": "#learn > div > div",
+      "pages": [
+        "https://markszulc.github.io/frescopa-atelier/landing.html",
+        "https://markszulc.github.io/frescopa-atelier/machines.html",
+        "https://markszulc.github.io/frescopa-atelier/beverages.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 384,
+      "via": "fixed",
+      "selector": "#mood > div.container.mood__grid > div.mood__panel.reveal > div.cal",
+      "pages": [
+        "https://markszulc.github.io/frescopa-atelier/",
+        "https://markszulc.github.io/frescopa-atelier/landing.html",
+        "https://markszulc.github.io/frescopa-atelier/blog.html",
+        "https://markszulc.github.io/frescopa-atelier/machines.html",
+        "https://markszulc.github.io/frescopa-atelier/cafe.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 351,
+      "via": "fixed",
+      "selector": "a > div > h2 > span.sc-interp",
+      "pages": [
+        "https://markszulc.github.io/frescopa-atelier/blog.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 326,
+      "via": "fixed",
+      "selector": "div.learn__copy.reveal > ul.learn__points > li > span.learn__pt-text",
+      "pages": [
+        "https://markszulc.github.io/frescopa-atelier/",
+        "https://markszulc.github.io/frescopa-atelier/landing.html",
+        "https://markszulc.github.io/frescopa-atelier/blog.html",
+        "https://markszulc.github.io/frescopa-atelier/machines.html",
+        "https://markszulc.github.io/frescopa-atelier/cafe.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 304,
+      "via": "fixed",
+      "selector": "div > a > h3 > span.sc-interp",
+      "pages": [
+        "https://markszulc.github.io/frescopa-atelier/blog.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 280,
+      "via": "max-width",
+      "selector": "div.dna > div.dna__frame > div.dna__readout > p",
+      "pages": [
+        "https://markszulc.github.io/frescopa-atelier/",
+        "https://markszulc.github.io/frescopa-atelier/landing.html",
+        "https://markszulc.github.io/frescopa-atelier/blog.html",
+        "https://markszulc.github.io/frescopa-atelier/machines.html",
+        "https://markszulc.github.io/frescopa-atelier/cafe.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 254,
+      "via": "fixed",
+      "selector": "div > div > div > h3",
+      "pages": [
+        "https://markszulc.github.io/frescopa-atelier/landing.html",
+        "https://markszulc.github.io/frescopa-atelier/blog.html",
+        "https://markszulc.github.io/frescopa-atelier/machines.html",
+        "https://markszulc.github.io/frescopa-atelier/cafe.html"
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/",
+      "section": 0,
+      "selector": "#main > section.hero",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/",
+      "section": 1,
+      "selector": "#intro",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/",
+      "section": 2,
+      "selector": "#learn",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/",
+      "section": 3,
+      "selector": "#mood",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/",
+      "section": 4,
+      "selector": "#feed",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/",
+      "section": 5,
+      "selector": "#main > section.sustain",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/",
+      "section": 6,
+      "selector": "#main > section.voices",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/",
+      "section": 7,
+      "selector": "#cafe",
+      "px": 620
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/",
+      "section": 8,
+      "selector": "#main > section.cta",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/landing.html",
+      "section": 0,
+      "selector": "#dc-root > div.sc-host > div > section",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/landing.html",
+      "section": 1,
+      "selector": "#learn",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/landing.html",
+      "section": 2,
+      "selector": "#how",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/landing.html",
+      "section": 3,
+      "selector": "#dc-root > div.sc-host > div > section",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/landing.html",
+      "section": 4,
+      "selector": "#dc-root > div.sc-host > div > section",
+      "px": 960
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/landing.html",
+      "section": 5,
+      "selector": "#dc-root > div.sc-host > div > section",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/landing.html",
+      "section": 6,
+      "selector": "#reviews",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/landing.html",
+      "section": 7,
+      "selector": "#dc-root > div.sc-host > div > section",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/landing.html",
+      "section": 8,
+      "selector": "#bundles",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/landing.html",
+      "section": 9,
+      "selector": "#dc-root > div.sc-host > div > section",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/blog.html",
+      "section": 0,
+      "selector": "#dc-root > div.sc-host > div > section",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/blog.html",
+      "section": 1,
+      "selector": "#dc-root > div.sc-host > div > section",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/blog.html",
+      "section": 2,
+      "selector": "#dc-root > div.sc-host > div > section",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/machines.html",
+      "section": 0,
+      "selector": "#dc-root > div.sc-host > div > section",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/machines.html",
+      "section": 1,
+      "selector": "#dc-root > div.sc-host > div > section",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/machines.html",
+      "section": 2,
+      "selector": "#dc-root > div.sc-host > div > section",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/machines.html",
+      "section": 3,
+      "selector": "#dc-root > div.sc-host > div > section",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/machines.html",
+      "section": 4,
+      "selector": "#dc-root > div.sc-host > div > section",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/machines.html",
+      "section": 5,
+      "selector": "#dc-root > div.sc-host > div > section",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/beverages.html",
+      "section": 0,
+      "selector": "#dc-root > div.sc-host > div > section",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/beverages.html",
+      "section": 1,
+      "selector": "#dc-root > div.sc-host > div > section",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/beverages.html",
+      "section": 2,
+      "selector": "#dc-root > div.sc-host > div > section",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/beverages.html",
+      "section": 3,
+      "selector": "#dc-root > div.sc-host > div > section",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/beverages.html",
+      "section": 4,
+      "selector": "#dc-root > div.sc-host > div > section",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/cafe.html",
+      "section": 0,
+      "selector": "#dc-root > div.sc-host > div > section",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/cafe.html",
+      "section": 1,
+      "selector": "#dc-root > div.sc-host > div > section",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/cafe.html",
+      "section": 2,
+      "selector": "#experience",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/cafe.html",
+      "section": 3,
+      "selector": "#whatson",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/cafe.html",
+      "section": 4,
+      "selector": "#locations",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/cafe.html",
+      "section": 5,
+      "selector": "#tour",
+      "px": 1120
+    },
+    {
+      "url": "https://markszulc.github.io/frescopa-atelier/cafe.html",
+      "section": 6,
+      "selector": "#dc-root > div.sc-host > div > section",
+      "px": 1120
+    }
+  ],
+  "capRegister": [
+    "module cap 960px on a single section (div.sc-host > div > section > div, https://markszulc.github.io/frescopa-atelier/landing.html) — intent or mistake? register it"
+  ],
+  "capProvenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-09T23:23:37.229Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://markszulc.github.io/frescopa-atelier/",
+      "https://markszulc.github.io/frescopa-atelier/landing.html",
+      "https://markszulc.github.io/frescopa-atelier/blog.html",
+      "https://markszulc.github.io/frescopa-atelier/machines.html",
+      "https://markszulc.github.io/frescopa-atelier/beverages.html",
+      "https://markszulc.github.io/frescopa-atelier/cafe.html"
+    ]
+  }
+}

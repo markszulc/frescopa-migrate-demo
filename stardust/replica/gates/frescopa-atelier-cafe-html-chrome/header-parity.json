@@ -1,0 +1,34 @@
+{
+ "tool": "chrome-compare",
+ "at": "2026-12-10T00:41:55.346Z",
+ "source": "https://markszulc.github.io/frescopa-atelier/cafe.html",
+ "build": "http://localhost:8791/frescopa-atelier-cafe-html-proposed.html",
+ "profile": "replica",
+ "bar": 0.02,
+ "widths": [
+  390,
+  1440
+ ],
+ "stage": "prototype",
+ "round": {
+  "label": "compare-1",
+  "kind": "first"
+ },
+ "counts": {
+  "error": 0,
+  "warn": 1,
+  "decided": 0,
+  "classed": 0
+ },
+ "findings": [
+  {
+   "key": "link-href@390 Menu [click]",
+   "width": 390,
+   "path": "Menu",
+   "action": "click",
+   "id": "link-href",
+   "severity": "warn",
+   "detail": "5 link(s) point elsewhere: The Atelier: /frescopa-atelier/landing → /landing; Machines: /frescopa-atelier/machines → /machines; Beverages: /frescopa-atelier/beverages → /beverages; Café: /frescopa-atelier/cafe → /cafe"
+  }
+ ]
+}

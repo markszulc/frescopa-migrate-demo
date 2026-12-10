@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- stardust:migrate
+  writtenBy:        stardust:migrate
+  writtenAt:        2026-12-10T00:52:32Z
+  page:             Every morning,perfected.
+  slug:             frescopa-atelier-landing-html
+  pagePath:         migrated/frescopa-atelier/landing.html
+  renderBranch:     A
+  sourceProposed:   stardust/prototypes/frescopa-atelier-landing-html-migrate.html
+  sourceCurrent:    stardust/current/pages/frescopa-atelier-landing-html.json
+  againstDirection: stardust/.work/migrate/direction.md (absent)
+  design:           design/ (sha: 49ef1fad6a28)
+  migrationJson:    stardust/migration.json (sha: cd0228fe1b83)
+  directionJson:    stardust/direction.json (sha: null)
+  canonShas:        header:9f62227cdd40 footer:1e269c1363e2 css:122fd378525b
+  decisionTrace:    landing._meta.json
+  brokenInternalLinks: 7
+  stardustVersion:  local
+-->
+<style>
+:root {
+  color-scheme: light;
+  --burgundy: oklch(0.34 0.093 25);
+  --burgundy-deep: oklch(0.275 0.082 26);
+  --terracotta: oklch(0.605 0.116 44);
+  --terracotta-deep: oklch(0.515 0.108 40);
+  --amber: oklch(0.79 0.128 74);
+  --amber-soft: oklch(0.865 0.083 80);
+  --teal: oklch(0.55 0.05 205);
+  --paper: oklch(0.970 0.010 82);
+  --paper-2: oklch(0.948 0.015 78);
+  --paper-3: oklch(0.918 0.020 74);
+  --sand: oklch(0.884 0.025 71);
+  --line: oklch(0.855 0.018 68);
+  --ink: oklch(0.262 0.021 52);
+  --ink-soft: oklch(0.430 0.022 52);
+  --charcoal: oklch(0.222 0.016 52);
+  --charcoal-2: oklch(0.282 0.020 50);
+  --line-dark: oklch(0.400 0.020 55);
+  --cream: oklch(0.945 0.016 80);
+  --cream-soft: oklch(0.795 0.021 78);
+
+  --font-display: "Schibsted Grotesk", system-ui, sans-serif;
+  --font-body: "Hanken Grotesk", system-ui, sans-serif;
+  --font-mono: "Hanken Grotesk", system-ui, sans-serif;
+
+  --fs-eyebrow: 0.75rem;
+  --fs-sm: 0.9375rem;
+  --fs-body: 1.0625rem;
+  --fs-body-lg: clamp(1.125rem, 0.98rem + 0.5vw, 1.3125rem);
+  --fs-h4: clamp(1.25rem, 1.08rem + 0.7vw, 1.6rem);
+  --fs-h3: clamp(1.6rem, 1.25rem + 1.4vw, 2.3rem);
+  --fs-h2: clamp(2.1rem, 1.45rem + 2.6vw, 3.5rem);
+  --fs-h1: clamp(2.9rem, 1.7rem + 4.6vw, 5.4rem);
+  --lh-tight: 1.03;
+  --lh-snug: 1.15;
+  --lh-body: 1.62;
+  --tracking-eyebrow: 0.2em;
+  --tracking-tight: -0.02em;
+
+  --content: 1120px;
+  --content-wide: 1320px;
+  --content-narrow: 760px;
+  --gutter: clamp(1.25rem, 0.4rem + 3vw, 3rem);
+
+  --r-sm: 8px;
+  --r-md: 14px;
+  --r-lg: 22px;
+  --r-xl: 32px;
+  --r-pill: 999px;
+
+  --shadow-sm: 0 1px 2px oklch(0.3 0.03 50 / 0.06), 0 2px 8px oklch(0.3 0.03 50 / 0.05);
+  --shadow-md: 0 4px 14px oklch(0.3 0.03 50 / 0.07), 0 14px 34px oklch(0.3 0.03 50 / 0.08);
+  --shadow-lg: 0 14px 34px oklch(0.26 0.03 50 / 0.10), 0 34px 80px oklch(0.26 0.03 50 / 0.13);
+
+  --ease-quint: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-1: 0.35s;
+  --dur-2: 0.6s;
+  --dur-3: 0.9s;
+}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Every morning, perfected.","url":"https://markszulc.github.io/frescopa-atelier/landing.html"}</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Every morning, perfected.</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%235b1c22'/%3E%3Cpath d='M11 9c4 0 8 3 8 8s-4 6-8 6' fill='none' stroke='%23eaa33a' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/canon.css">
+<link rel="stylesheet" href="../assets/frescopa-atelier-landing-html.css">
+<script defer src="../assets/canon.js"></script>
+</head>
+<body>
+<div class="sc-host">
+<header class="header header--solid header--ds" data-header="ds" data-vt="site-header">
+  <div class="container header__inner">
+    <a class="header__brand" href="../frescopa-atelier/index.html" aria-label="Fréscopa home" data-broken-link="true">
+      <img class="header__logo header__logo--light" src="../assets/frescopa-logo-light.svg" alt="Fréscopa" width="150" height="40">
+      <img class="header__logo header__logo--dark" src="../assets/frescopa-logo.svg" alt="" aria-hidden="true" width="150" height="40">
+    </a>
+    <nav class="nav" id="primary-nav" data-nav aria-label="Primary">
+      <a class="is-active" href="../frescopa-atelier/landing.html">The Atelier</a>
+      <a href="../frescopa-atelier/machines.html">Machines</a>
+      <a href="../frescopa-atelier/beverages.html">Beverages</a>
+      <a href="../frescopa-atelier/cafe.html">Café</a>
+      <a href="../frescopa-atelier/blog.html">Journal</a>
+    </nav>
+    <div class="header__utils">
+      <button class="iconbtn" aria-label="Search"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2" stroke-linecap="round"/></svg></button>
+      <button class="iconbtn" aria-label="Account"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6" stroke-linecap="round"/></svg></button>
+      <button class="iconbtn" aria-label="Cart, 0 items"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 8h12l-1 11H7L6 8Z"/><path d="M9 8a3 3 0 0 1 6 0" stroke-linecap="round"/></svg></button>
+      <button class="nav-toggle" data-nav-toggle aria-label="Menu" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main style="display:contents" data-template="frescopa-atelier-landing-html">
+
+  <section class="lp-hero" data-section="1">
+    <img class="lp-hero__img" src="../assets/images/hero-machine.jpg" alt="The Fréscopa Atelier on a sunlit kitchen counter." width="1408" height="768" fetchpriority="high">
+    <div class="lp-hero__scrim"></div>
+    <div class="lp-hero__inner">
+      <div class="lp-hero__copy">
+        <div class="contents"><p class="eyebrow eyebrow--light">Meet the Atelier</p></div>
+        <h1 class="lp-hero__title">Every morning,<br>perfected.</h1>
+        <p class="lp-hero__lead">A machine that pays attention. It senses every cup, learns what you love, reads the shape of your morning, and pours accordingly — no dials, no guesswork.</p>
+        <div class="lp-actions">
+          <a class="btn btn--terracotta" href="../frescopa-atelier/atelier.html" data-broken-link="true">Order the Atelier<span class="arrow">→</span></a>
+          <a class="btn btn--ghost" href="#how">See how it works</a>
+        </div>
+        <div class="lp-hero__rating">
+          <span class="lp-stars"><svg viewBox="0 0 24 24" width="16" height="16" fill="var(--amber)" aria-hidden="true"><path d="M12 3l2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9z"/></svg><svg viewBox="0 0 24 24" width="16" height="16" fill="var(--amber)" aria-hidden="true"><path d="M12 3l2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9z"/></svg><svg viewBox="0 0 24 24" width="16" height="16" fill="var(--amber)" aria-hidden="true"><path d="M12 3l2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9z"/></svg><svg viewBox="0 0 24 24" width="16" height="16" fill="var(--amber)" aria-hidden="true"><path d="M12 3l2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9z"/></svg><svg viewBox="0 0 24 24" width="16" height="16" fill="var(--amber)" aria-hidden="true"><path d="M12 3l2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9z"/></svg></span>
+          <span class="lp-hero__score">4.8 · loved by 214 owners</span>
+        </div>
+        <p class="lp-hero__price">From $2,199, or $184/mo. Free delivery, expert setup, and a two-year guarantee.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="lp-sec" id="learn" data-section="2">
+    <div class="container">
+      <div class="lp-head" style="max-width: 44ch;">
+        <div class="contents"><p class="eyebrow">Ritual, meet intelligence</p></div>
+        <h2 class="lp-h2">Barista craft, with a mind of its own.</h2>
+      </div>
+      <div class="lp-grid lp-grid--258">
+        <div class="lp-card">
+          <h3>It learns you</h3>
+          <p>A cup or two in, it starts to memorise your taste. Soon the first pour of the day simply arrives the way you like it.</p>
+        </div>
+        <div class="lp-card">
+          <h3>It reads the room</h3>
+          <p>A slow Sunday and a full calendar call for different cups. The Atelier adjusts to the shape of your day.</p>
+        </div>
+        <div class="lp-card">
+          <h3>Nothing wasted</h3>
+          <p>It reorders beans before you run out and sends the grounds back to soil. Care, right down to the last cup.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="lp-sec lp-sec--alt" id="how" data-section="3">
+    <div class="container">
+      <div class="lp-head" style="max-width: 52ch;">
+        <div class="contents"><p class="eyebrow">How it actually works</p></div>
+        <h2 class="lp-h2">It learns your taste. Here's how.</h2>
+        <p class="lp-lede">Not a preset menu, and not a guess. The Atelier works the way a good barista does — it pays attention, remembers, and adjusts. Four quiet steps, running every morning.</p>
+      </div>
+      <div class="lp-grid lp-grid--240">
+        <div class="lp-step">
+          <div class="lp-step__num">1</div>
+          <h3>It tastes every cup</h3>
+          <p>Sensors read the grind, the flow, the strength and the temperature of every pour — the same things a barista would notice.</p>
+        </div>
+        <div class="lp-step">
+          <div class="lp-step__num">2</div>
+          <h3>It builds your flavour DNA</h3>
+          <p>Those readings become a profile for each person in the house, refined a little more with every cup you pour.</p>
+        </div>
+        <div class="lp-step">
+          <div class="lp-step__num">3</div>
+          <h3>It reads the morning</h3>
+          <p>The time, your calendar, the weather, and who's awake all shape what it suggests — before you've asked for anything.</p>
+        </div>
+        <div class="lp-step">
+          <div class="lp-step__num">4</div>
+          <h3>It acts on its own</h3>
+          <p>It warms up before your alarm, adjusts the pour to match, and reorders beans before you run low. You just lift the cup.</p>
+        </div>
+      </div>
+      <p class="lp-note">Your flavour DNA and morning routines stay on your machine and your account. You can review what it has learned, correct it, or wipe it clean, any time.</p>
+    </div>
+  </section>
+
+  <section class="lp-sec" data-section="4">
+    <div class="container lp-split">
+      <div>
+        <div class="contents"><p class="eyebrow">How it learns you</p></div>
+        <h2 class="lp-h2">Your taste, drawn one cup at a time.</h2>
+        <p class="lp-lede lp-lede--dna">We call the picture the Atelier builds your flavour DNA. Watch it shift as the day, and your mood, changes.</p>
+        <div class="lp-split__link">
+          <a class="link" href="../frescopa-atelier/atelier.html" data-broken-link="true">See the full machine<span class="arrow">→</span></a>
+        </div>
+      </div>
+      <div class="lp-split__dna">
+        <div class="dna" data-flavor-dna data-default="weekday" data-autocycle>
+          <div class="dna__frame">
+            <svg data-dna-svg="" viewBox="0 0 420 420" role="img" aria-label="Flavour profile radar showing six taste dimensions."><g class="dna-grid"><polygon points="210.0,171.5 239.9,188.8 239.9,223.3 210.0,240.5 180.1,223.3 180.1,188.8" fill="none" stroke="var(--dna-grid, rgba(0,0,0,.12))" stroke-width="1"></polygon><polygon points="210.0,137.0 269.8,171.5 269.8,240.5 210.0,275.0 150.2,240.5 150.2,171.5" fill="none" stroke="var(--dna-grid, rgba(0,0,0,.12))" stroke-width="1"></polygon><polygon points="210.0,102.5 299.6,154.3 299.6,257.8 210.0,309.5 120.4,257.8 120.4,154.3" fill="none" stroke="var(--dna-grid, rgba(0,0,0,.12))" stroke-width="1"></polygon><polygon points="210.0,68.0 329.5,137.0 329.5,275.0 210.0,344.0 90.5,275.0 90.5,137.0" fill="none" stroke="var(--dna-grid, rgba(0,0,0,.12))" stroke-width="1.4"></polygon></g><g class="dna-axes"><line x1="210" y1="206" x2="210.0" y2="68.0" stroke="var(--dna-axis, rgba(0,0,0,.15))" stroke-width="1"></line><text x="210.0" y="42.0" text-anchor="middle" dominant-baseline="middle" class="dna-label" fill="var(--dna-label, currentColor)">Strength</text><line x1="210" y1="206" x2="329.5" y2="137.0" stroke="var(--dna-axis, rgba(0,0,0,.15))" stroke-width="1"></line><text x="352.0" y="124.0" text-anchor="start" dominant-baseline="middle" class="dna-label" fill="var(--dna-label, currentColor)">Body</text><line x1="210" y1="206" x2="329.5" y2="275.0" stroke="var(--dna-axis, rgba(0,0,0,.15))" stroke-width="1"></line><text x="352.0" y="288.0" text-anchor="start" dominant-baseline="middle" class="dna-label" fill="var(--dna-label, currentColor)">Sweetness</text><line x1="210" y1="206" x2="210.0" y2="344.0" stroke="var(--dna-axis, rgba(0,0,0,.15))" stroke-width="1"></line><text x="210.0" y="370.0" text-anchor="middle" dominant-baseline="middle" class="dna-label" fill="var(--dna-label, currentColor)">Smoothness</text><line x1="210" y1="206" x2="90.5" y2="275.0" stroke="var(--dna-axis, rgba(0,0,0,.15))" stroke-width="1"></line><text x="68.0" y="288.0" text-anchor="end" dominant-baseline="middle" class="dna-label" fill="var(--dna-label, currentColor)">Warmth</text><line x1="210" y1="206" x2="90.5" y2="137.0" stroke="var(--dna-axis, rgba(0,0,0,.15))" stroke-width="1"></line><text x="68.0" y="124.0" text-anchor="end" dominant-baseline="middle" class="dna-label" fill="var(--dna-label, currentColor)">Crema</text></g><path d="M210.00 79.04 L284.10 163.22 L250.63 229.46 L210.00 275.00 L131.12 251.54 L112.00 149.42 Z" fill="var(--dna-fill, rgba(183,97,62,.18))" stroke="var(--dna-stroke, #b7613e)" stroke-width="2" stroke-linejoin="round" class="dna-area"></path><g class="dna-dots"><circle r="3.6" cx="210.00" cy="79.04" fill="var(--dna-dot, #b7613e)" stroke="var(--dna-dot-ring, transparent)" stroke-width="2"></circle><circle r="3.6" cx="284.10" cy="163.22" fill="var(--dna-dot, #b7613e)" stroke="var(--dna-dot-ring, transparent)" stroke-width="2"></circle><circle r="3.6" cx="250.63" cy="229.46" fill="var(--dna-dot, #b7613e)" stroke="var(--dna-dot-ring, transparent)" stroke-width="2"></circle><circle r="3.6" cx="210.00" cy="275.00" fill="var(--dna-dot, #b7613e)" stroke="var(--dna-dot-ring, transparent)" stroke-width="2"></circle><circle r="3.6" cx="131.12" cy="251.54" fill="var(--dna-dot, #b7613e)" stroke="var(--dna-dot-ring, transparent)" stroke-width="2"></circle><circle r="3.6" cx="112.00" cy="149.42" fill="var(--dna-dot, #b7613e)" stroke="var(--dna-dot-ring, transparent)" stroke-width="2"></circle></g></svg>
+            <div class="dna__readout">
+              <h4 data-flavor-title>The weekday cup</h4>
+              <p data-flavor-note>Brisk and a little bolder. Enough to meet the day, never so much it rushes you.</p>
+            </div>
+          </div>
+          <div class="dna__controls" role="group" aria-label="Choose a taste profile">
+            <button type="button" class="dna__btn is-active" data-profile="weekday" aria-pressed="true">Weekday</button>
+            <button type="button" class="dna__btn" data-profile="sunday" aria-pressed="false">Slow Sunday</button>
+            <button type="button" class="dna__btn" data-profile="evening" aria-pressed="false">After dinner</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="lp-sec lp-film" data-section="5">
+    <div class="lp-film__glow"></div>
+    <div class="lp-film__inner">
+      <div class="contents"><p class="eyebrow eyebrow--light">See it in the morning</p></div>
+      <h2 class="lp-h2 lp-film__title">Two minutes in a real kitchen.</h2>
+      <div class="lp-film__frame">
+        <img src="../assets/images/hero-machine.jpg" alt="A morning with the Atelier." width="1408" height="768" loading="lazy">
+        <div class="lp-film__shade"></div>
+        <button type="button" class="lp-film__play" aria-label="Play the film"><svg viewBox="0 0 24 24" width="32" height="32" fill="var(--terracotta)" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+        <span class="lp-film__time">2:14</span>
+      </div>
+      <p class="lp-film__note">A short film is in production. Drop your own reel in here when it's ready.</p>
+    </div>
+  </section>
+
+  <section class="lp-quote" data-section="6">
+    <img class="lp-quote__img" src="../assets/images/espresso-pour.jpg" alt="Espresso pouring into a warm glass." loading="lazy">
+    <div class="lp-quote__scrim"></div>
+    <div class="lp-quote__inner">
+      <p class="lp-quote__text">It simply <em>knew</em> what I wanted, before I did.</p>
+      <p class="lp-quote__by">Priya — three weeks with the Atelier</p>
+    </div>
+  </section>
+
+  <section class="lp-sec" id="reviews" data-section="7">
+    <div class="container">
+      <div class="lp-reviews__head">
+        <div style="max-width: 30ch;">
+          <div class="contents"><p class="eyebrow">What owners say</p></div>
+          <h2 class="lp-h2">The verdict, three months in.</h2>
+        </div>
+        <div class="lp-score">
+          <div class="lp-score__num">4.8</div>
+          <span class="lp-stars lp-score__stars"><svg viewBox="0 0 24 24" width="18" height="18" fill="var(--amber)" aria-hidden="true"><path d="M12 3l2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9z"/></svg><svg viewBox="0 0 24 24" width="18" height="18" fill="var(--amber)" aria-hidden="true"><path d="M12 3l2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9z"/></svg><svg viewBox="0 0 24 24" width="18" height="18" fill="var(--amber)" aria-hidden="true"><path d="M12 3l2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9z"/></svg><svg viewBox="0 0 24 24" width="18" height="18" fill="var(--amber)" aria-hidden="true"><path d="M12 3l2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9z"/></svg><svg viewBox="0 0 24 24" width="18" height="18" fill="var(--amber)" aria-hidden="true"><path d="M12 3l2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9z"/></svg></span>
+          <p class="lp-score__note">from 214 verified owners</p>
+        </div>
+      </div>
+      <div class="lp-grid lp-grid--280">
+        <figure class="lp-review">
+          <span class="lp-stars"><svg viewBox="0 0 24 24" width="16" height="16" fill="var(--amber)" aria-hidden="true"><path d="M12 3l2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9z"/></svg><svg viewBox="0 0 24 24" width="16" height="16" fill="var(--amber)" aria-hidden="true"><path d="M12 3l2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9z"/></svg><svg viewBox="0 0 24 24" width="16" height="16" fill="var(--amber)" aria-hidden="true"><path d="M12 3l2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9z"/></svg><svg viewBox="0 0 24 24" width="16" height="16" fill="var(--amber)" aria-hidden="true"><path d="M12 3l2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9z"/></svg><svg viewBox="0 0 24 24" width="16" height="16" fill="var(--amber)" aria-hidden="true"><path d="M12 3l2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9z"/></svg></span>
+          <blockquote>It simply knew what I wanted, before I did. The first machine I've owned that got better the longer I had it.</blockquote>
+          <figcaption>Priya M. · London · 3 months in</figcaption>
+        </figure>
+        <figure class="lp-review">
+          <span class="lp-stars"><svg viewBox="0 0 24 24" width="16" height="16" fill="var(--amber)" aria-hidden="true"><path d="M12 3l2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9z"/></svg><svg viewBox="0 0 24 24" width="16" height="16" fill="var(--amber)" aria-hidden="true"><path d="M12 3l2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9z"/></svg><svg viewBox="0 0 24 24" width="16" height="16" fill="var(--amber)" aria-hidden="true"><path d="M12 3l2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9z"/></svg><svg viewBox="0 0 24 24" width="16" height="16" fill="var(--amber)" aria-hidden="true"><path d="M12 3l2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9z"/></svg><svg viewBox="0 0 24 24" width="16" height="16" fill="var(--amber)" aria-hidden="true"><path d="M12 3l2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9z"/></svg></span>
+          <blockquote>I was sceptical at the price. Then it started reordering beans before I noticed, and warming up before my alarm. Now the counter feels bare without it.</blockquote>
+          <figcaption>Daniel R. · Bristol · 5 months in</figcaption>
+        </figure>
+        <figure class="lp-review">
+          <span class="lp-stars"><svg viewBox="0 0 24 24" width="16" height="16" fill="var(--amber)" aria-hidden="true"><path d="M12 3l2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9z"/></svg><svg viewBox="0 0 24 24" width="16" height="16" fill="var(--amber)" aria-hidden="true"><path d="M12 3l2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9z"/></svg><svg viewBox="0 0 24 24" width="16" height="16" fill="var(--amber)" aria-hidden="true"><path d="M12 3l2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9z"/></svg><svg viewBox="0 0 24 24" width="16" height="16" fill="var(--amber)" aria-hidden="true"><path d="M12 3l2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9z"/></svg><svg viewBox="0 0 24 24" width="16" height="16" fill="var(--amber)" aria-hidden="true"><path d="M12 3l2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9z"/></svg></span>
+          <blockquote>Every person in our house gets their own cup, exactly right, without touching a single dial. Worth every penny.</blockquote>
+          <figcaption>Sana K. · Leeds · 2 months in</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="lp-sec lp-details" data-section="8">
+    <div class="container">
+      <div class="contents"><p class="eyebrow eyebrow--plain">In the details</p></div>
+      <h2 class="lp-details__title">Everything considered, nothing fussy.</h2>
+      <div class="lp-details__chips">
+        <ul class="chips lp-chips">
+          <li>Learns your taste</li>
+          <li>Reorders itself</li>
+          <li>Compostable pods</li>
+          <li>Whisper-quiet grind</li>
+          <li>Two-year guarantee</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="lp-sec lp-sec--alt" id="bundles" data-section="9">
+    <div class="container">
+      <div class="lp-head" style="max-width: 44ch;">
+        <div class="contents"><p class="eyebrow">Ways to buy</p></div>
+        <h2 class="lp-h2">Start with the machine, or the whole ritual.</h2>
+      </div>
+      <div class="lp-grid lp-grid--280 lp-bundles">
+        <div class="lp-bundle">
+          <h3>The Atelier</h3>
+          <p>The machine, delivered and set up in your kitchen. Everything it needs to start learning you.</p>
+          <div class="lp-bundle__price">$2,199</div>
+          <div class="lp-bundle__cta"><a class="btn btn--ghost" href="../frescopa-atelier/atelier.html" data-broken-link="true">Choose</a></div>
+        </div>
+        <div class="lp-bundle lp-bundle--featured">
+          <div class="lp-bundle__badge"><span class="contents"><span class="badge badge--burgundy">Most loved</span></span></div>
+          <h3>The Atelier + a year of beans</h3>
+          <p>The machine, plus house beans delivered as you need them for a year. It reorders; you never run dry.</p>
+          <div class="lp-bundle__prices"><span class="lp-bundle__amt">$2,799</span><span class="lp-bundle__was">$2,899</span></div>
+          <div class="lp-bundle__cta"><a class="btn btn--terracotta" href="../frescopa-atelier/atelier.html" data-broken-link="true">Choose<span class="arrow">→</span></a></div>
+        </div>
+        <div class="lp-bundle">
+          <h3>The Atelier + Barista Kit</h3>
+          <p>Adds the milk jug, tamper, and two ceramic cups — for the mornings you want to do it by hand.</p>
+          <div class="lp-bundle__prices"><span class="lp-bundle__amt">$2,399</span><span class="lp-bundle__save">save $110</span></div>
+          <div class="lp-bundle__cta"><a class="btn btn--ghost" href="../frescopa-atelier/atelier.html" data-broken-link="true">Choose</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="lp-close" data-section="10">
+    <div class="lp-close__glow"></div>
+    <div class="container lp-close__inner">
+      <p class="lp-close__promise">Bring the Atelier <em>home.</em></p>
+      <p class="lp-close__sub">From $2,199, or $184/mo for 12 months. Free delivery, expert setup, and a two-year workshop guarantee.</p>
+      <div class="lp-close__actions">
+        <a class="btn btn--terracotta" href="../frescopa-atelier/atelier.html" data-broken-link="true">Order the Atelier<span class="arrow">→</span></a>
+        <a class="btn btn--ghost" href="../frescopa-atelier/machines.html">Compare machines</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="footer footer--ds">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <img class="footer__logo" src="../assets/frescopa-logo-light.svg" alt="Fréscopa" width="168" height="45">
+      <p class="footer__tag">Warm mornings, made effortless. Coffee, tea, and cold-pressed juice, and the machines that make them sing.</p>
+      <form class="signup" action="#" data-signup>
+        <label class="signup__label" for="email">A little warmth in your inbox.</label>
+        <div class="signup__row">
+          <input id="email" class="signup__input" type="email" placeholder="you@example.com" autocomplete="email">
+          <button class="btn btn--cream" type="submit">Sign up</button>
+        </div>
+      </form>
+    </div>
+    <nav class="footer__cols" aria-label="Footer">
+      <div class="footer__col">
+        <h3>Shop</h3>
+        <a href="#">Coffee</a>
+        <a href="#">Tea</a>
+        <a href="#">Cold-pressed juice</a>
+        <a href="#">Machines</a>
+        <a href="#">Accessories</a>
+      </div>
+      <div class="footer__col">
+        <h3>Company</h3>
+        <a href="#">Our story</a>
+        <a href="#">Sustainability</a>
+        <a href="#">Fréscopa Café</a>
+        <a href="#">Careers</a>
+      </div>
+      <div class="footer__col">
+        <h3>Support</h3>
+        <a href="#">Contact us</a>
+        <a href="#">Delivery &amp; returns</a>
+        <a href="#">Register your Atelier</a>
+        <a href="#">Help centre</a>
+      </div>
+    </nav>
+  </div>
+  <div class="container footer__legal">
+    <div class="footer__social">
+      <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 8c-2 0-3 1.4-3 3 0 1 .5 2 1.3 2.4M12 8c1.8 0 3 1.1 3 2.8 0 2-1.2 3.4-2.8 3.4-.8 0-1.4-.5-1.2-1.3l.6-2.4M10.8 17l1-4" stroke-linecap="round"/></svg></a>
+      <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="6" width="18" height="12" rx="4"/><path d="m10 9 5 3-5 3V9Z" fill="currentColor" stroke="none"/></svg></a>
+    </div>
+    <p class="footer__meta">© 2026 Fréscopa · Privacy · Terms · A fictional brand, created for demonstration.</p>
+  </div>
+</footer>
+</div>
+</body>
+</html>

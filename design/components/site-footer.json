@@ -1,0 +1,36 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "site-footer",
+  "title": "Site footer",
+  "properties": [
+    {
+      "name": "logo",
+      "type": "image"
+    },
+    {
+      "name": "blurb",
+      "type": "text"
+    },
+    {
+      "name": "newsletter-heading",
+      "type": "text"
+    },
+    {
+      "name": "newsletter-form",
+      "type": "richtext"
+    },
+    {
+      "name": "link-columns",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "legal",
+      "type": "text"
+    },
+    {
+      "name": "social-links",
+      "type": "text"
+    }
+  ]
+}

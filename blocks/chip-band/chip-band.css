@@ -1,0 +1,61 @@
+/* chip-band — lifted from frescopa-atelier-landing-html.css (.lp-details), mobile-first */
+main > .section.chip-band-container {
+  padding-block: clamp(4.5rem, 3rem + 6vw, 9.5rem);
+}
+
+.chip-band {
+  text-align: center;
+}
+
+.chip-band .chip-band-eyebrow p {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: var(--fs-eyebrow);
+  font-weight: 500;
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--terracotta);
+}
+
+.chip-band .chip-band-title {
+  max-width: 20ch;
+  margin: 1rem auto 0;
+  font-size: clamp(1.8rem, 1.3rem + 2vw, 2.6rem);
+}
+
+.chip-band .chip-band-title :is(h2, h3) {
+  font-size: inherit;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--burgundy);
+}
+
+.chip-band .chip-band-chips {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.chip-band .chip-band-chips :is(ul, ol) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.chip-band .chip-band-chips li {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.55em 0.95em;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--burgundy);
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  border-radius: var(--r-pill);
+}

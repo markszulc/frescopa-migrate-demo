@@ -1,0 +1,47 @@
+{
+  "org": "aemcoder",
+  "site": "bc0af512",
+  "blocks": [
+    "card-grid",
+    "chip-band",
+    "chip-filter",
+    "closing-cta-band",
+    "columns",
+    "film-band",
+    "flavour-dna",
+    "media-split",
+    "page-intro",
+    "photo-hero",
+    "product-family",
+    "tile-grid",
+    "widget"
+  ],
+  "variants": 38,
+  "templates": [
+    "Frescopa atelier",
+    "Frescopa atelier beverages",
+    "Frescopa atelier blog",
+    "Frescopa atelier cafe",
+    "Frescopa atelier landing",
+    "Frescopa atelier machines"
+  ],
+  "pages": [
+    "/frescopa-atelier",
+    "/frescopa-atelier/beverages",
+    "/frescopa-atelier/blog",
+    "/frescopa-atelier/cafe",
+    "/frescopa-atelier/landing",
+    "/frescopa-atelier/machines"
+  ],
+  "rows": [
+    {
+      "title": "Blocks",
+      "path": "https://content.da.live/aemcoder/bc0af512/library/blocks.json"
+    },
+    {
+      "title": "Templates",
+      "path": "https://content.da.live/aemcoder/bc0af512/library/templates.json"
+    }
+  ],
+  "at": "2026-12-10T05:14:04.734Z"
+}

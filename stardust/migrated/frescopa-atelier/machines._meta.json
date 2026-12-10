@@ -1,0 +1,77 @@
+{
+  "slug": "frescopa-atelier-machines-html",
+  "type": "catalog",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "page-intro",
+    "product-family",
+    "chip-filter"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "mx-intro",
+    "mx-filter",
+    "mx-band",
+    "mx-band",
+    "mx-band",
+    "mx-band"
+  ],
+  "canonShas": {
+    "header": "5ab8ab9b077f",
+    "footer": "1e269c1363e2",
+    "css": "122fd378525b"
+  },
+  "deviations": [],
+  "migrationDecisions": [
+    {
+      "kind": "main-wrapper",
+      "note": "render input wraps the gated prototype sections in <main style=display:contents> (source has no <main>); prototype untouched"
+    }
+  ],
+  "metadata": {
+    "title": "Made in the workshop.",
+    "description": null,
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Made in the workshop.",
+    "url": "https://markszulc.github.io/frescopa-atelier/machines.html"
+  },
+  "migratedAt": "2026-12-10T00:52:32Z",
+  "designSha": "49ef1fad6a28",
+  "migrationJsonSha": "cd0228fe1b83",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "0150c18e5968",
+  "sourceProposedSha": "a6bb0b3ecf13",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [],
+  "gateEvidence": {},
+  "contentDeviations": [],
+  "assetsBundled": 7,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "index.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "index.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "atelier.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "frescopa-atelier/machines.html",
+  "outputPathDefault": null,
+  "sidecar": "frescopa-atelier/machines._meta.json",
+  "driverVersion": "1"
+}

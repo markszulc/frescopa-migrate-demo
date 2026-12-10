@@ -1,0 +1,49 @@
+/* chip-filter — lifted from canon.css (.chipbar, .chip), mobile-first */
+.chip-filter .chip-filter-bar :is(ul, ol) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0 0 1.4rem;
+  list-style: none;
+  border-bottom: 1px solid var(--line);
+}
+
+.chip-filter .chip-filter-bar li {
+  padding: 0.5rem 1.1rem;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 500;
+  line-height: var(--lh-body);
+  text-align: center;
+  color: var(--ink);
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: var(--r-pill);
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.25s var(--ease-quint);
+}
+
+.chip-filter .chip-filter-bar li[aria-pressed="true"] {
+  color: var(--cream);
+  background: var(--burgundy);
+  border-color: var(--burgundy);
+}
+
+/* sticky — the machines family filter: its own band, pinned under the 72px header on paper with
+   a hairline below (lifted from frescopa-atelier-machines-html.css .mx-filter) */
+main > .section.chip-filter-container:has(.chip-filter.sticky) {
+  position: sticky;
+  top: 72px;
+  z-index: 20;
+  padding-block: 0;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(10px);
+}
+
+.chip-filter.sticky .chip-filter-bar :is(ul, ol) {
+  padding: 1rem 0;
+  border-bottom: 0;
+}

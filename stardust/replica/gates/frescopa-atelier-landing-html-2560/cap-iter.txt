@@ -1,0 +1,21 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://markszulc.github.io/frescopa-atelier/landing.html
+  modules  10 sections: capped 1120 ×9, 960 ×1 · full-bleed ×0
+  contentMaxWidth 1120px (module) · shellMaxWidth fluid · root #dc-root > div.sc-host
+build  http://localhost:8791/frescopa-atelier-landing-html-proposed.html
+  modules  12 sections: capped 1120 ×9, 960 ×1 · full-bleed ×2
+  contentMaxWidth 1120px (module) · shellMaxWidth fluid · root body
+rows
+  ✓ content cap: live 1120px = build 1120px (±20, shared module cap)
+  ⚠ sections: live 10 vs build 12 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches
+  ⚠ module 1/10: live 1120px (div.sc-host > div > section > div) → build full-bleed (body > div.sc-host > header.header.header--solid)
+  ✓ module 2/10: 1120px = 1120px
+  ✓ module 3/10: 1120px = 1120px
+  ✓ module 4/10: 1120px = 1120px
+  ⚠ module 5/10: live 960px → build 1120px, Δ160px (body > div.sc-host > section.lp-sec > div.container.lp-split)
+  ⚠ module 6/10: live 1120px → build 960px, Δ-160px (body > div.sc-host > section.lp-sec.lp-film > div.lp-film__inner)
+  ✓ module 7/10: 1120px = 1120px
+  ✓ module 8/10: 1120px = 1120px
+  ✓ module 9/10: 1120px = 1120px
+  ✓ module 10/10: 1120px = 1120px
+cap-probe: PASS at 2560 — 0 of 12 rows failed (evidence stardust/replica/gates/frescopa-atelier-landing-html-2560/cap-iter.json)

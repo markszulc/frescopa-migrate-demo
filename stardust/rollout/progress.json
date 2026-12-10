@@ -1,0 +1,305 @@
+{
+  "units": {
+    "foundation": {
+      "status": "done",
+      "kind": "foundation",
+      "templates": [],
+      "pages": 0,
+      "startedAt": "2026-12-10T00:57:23Z",
+      "endedAt": "2026-12-10T02:03:02Z",
+      "blocks": 2,
+      "gates": {
+        "360": {
+          "chromeDeltas": 1
+        },
+        "1440": {
+          "chromeDeltas": 6
+        },
+        "crop": "header 0% / footer 0% (1440), 0% / 0.01% (360)",
+        "chrome": "6 @1440, 1 @360 — header colour/background transition noise, no geometry"
+      },
+      "verdict": "foundation: files 35, lint clean y, nav/footer live y, crop header 0% footer 0%, chrome deltas 6/1; frozen 22 files"
+    },
+    "archetype-frescopa-atelier": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "frescopa-atelier"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-10T00:57:23Z",
+      "endedAt": "2026-12-10T02:03:02Z",
+      "blocks": 4,
+      "gates": {
+        "360": {
+          "archetype": "0.07%",
+          "dh": 0
+        },
+        "1440": {
+          "archetype": "0.07%",
+          "dh": 0
+        }
+      },
+      "verdict": "frescopa-atelier: pages 1/1 live, blocks 4 (+columns variants), gate 1440 0.07% / 360 0.07%, requests 0"
+    },
+    "cluster-frescopa-atelier": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "frescopa-atelier"
+      ],
+      "pages": 0,
+      "startedAt": "2026-12-10T02:03:14Z",
+      "endedAt": "2026-12-10T02:03:14Z",
+      "blocks": 0,
+      "verdict": "frescopa-atelier: siblings 0 to render — index.html is a duplicate shell delivered as a redirect to /frescopa-atelier/ at D-site"
+    },
+    "archetype-frescopa-atelier-beverages-html": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "frescopa-atelier-beverages-html"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-10T02:03:42Z",
+      "endedAt": "2026-12-10T02:17:35Z",
+      "blocks": 3,
+      "gates": {
+        "360": {
+          "archetype": "0.13%",
+          "dh": 0
+        },
+        "1440": {
+          "archetype": "0.04%",
+          "dh": 0
+        },
+        "crop": "header 0% / footer 0% (1440), 0% / 0.10% (360)"
+      },
+      "verdict": "frescopa-atelier-beverages-html: pages 1/1 live, blocks 3 (2 converted + 1 reused), gate 1440 0.04% / 360 0.13%, requests 1"
+    },
+    "cluster-frescopa-atelier-beverages-html": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "frescopa-atelier-beverages-html"
+      ],
+      "pages": 0,
+      "startedAt": "2026-12-10T02:17:44Z",
+      "endedAt": "2026-12-10T02:17:44Z",
+      "blocks": 0,
+      "verdict": "frescopa-atelier-beverages-html: siblings 0 in scope — template is its archetype alone"
+    },
+    "archetype-frescopa-atelier-blog-html": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "frescopa-atelier-blog-html"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-10T02:18:33Z",
+      "endedAt": "2026-12-10T02:48:41Z",
+      "blocks": 3,
+      "gates": {
+        "360": {
+          "archetype": "0.13%",
+          "dh": 0
+        },
+        "1440": {
+          "archetype": "0.29%",
+          "dh": 0
+        },
+        "crop": "header 0% / footer 0.02% (1440), 0% / 0.01% (360)"
+      },
+      "verdict": "frescopa-atelier-blog-html: pages 1/1 live, blocks 3 (1 new, 2 reused), gate 1440 0.29% / 360 0.13%, requests 0"
+    },
+    "cluster-frescopa-atelier-blog-html": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "frescopa-atelier-blog-html"
+      ],
+      "pages": 0,
+      "startedAt": "2026-12-10T02:49:30Z",
+      "endedAt": "2026-12-10T02:49:30Z",
+      "blocks": 0,
+      "verdict": "frescopa-atelier-blog-html: siblings 0 in scope — template is its archetype alone"
+    },
+    "archetype-frescopa-atelier-landing-html": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "frescopa-atelier-landing-html"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-10T02:18:33Z",
+      "endedAt": "2026-12-10T02:42:44Z",
+      "blocks": 6,
+      "gates": {
+        "360": {
+          "archetype": "0.11%",
+          "dh": 0
+        },
+        "1440": {
+          "archetype": "0.02%",
+          "dh": 0
+        },
+        "crop": "header 0% / footer 0.01% (1440), 0% / 0.04% (360)"
+      },
+      "verdict": "frescopa-atelier-landing-html: pages 1/1 live, blocks 6 (3 new, 3 reused), gate 1440 0.02% / 360 0.11%, requests 1"
+    },
+    "cluster-frescopa-atelier-landing-html": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "frescopa-atelier-landing-html"
+      ],
+      "pages": 0,
+      "startedAt": "2026-12-10T02:49:30Z",
+      "endedAt": "2026-12-10T02:49:30Z",
+      "blocks": 0,
+      "verdict": "frescopa-atelier-landing-html: siblings 0 in scope — template is its archetype alone"
+    },
+    "archetype-frescopa-atelier-cafe-html": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "frescopa-atelier-cafe-html"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-10T02:49:49Z",
+      "endedAt": "2026-12-10T03:28:46Z",
+      "blocks": 5,
+      "gates": {
+        "360": {
+          "archetype": "0.23%",
+          "dh": 0
+        },
+        "1440": {
+          "archetype": "0.11%",
+          "dh": 0
+        },
+        "crop": "header 0% / footer 0.01% (1440), 0% / 0.18% (360)"
+      },
+      "verdict": "frescopa-atelier-cafe-html: pages 1/1 live, blocks 5 (0 new / 5 reused), gate 1440 0.11% / 360 0.23%, requests 1"
+    },
+    "cluster-frescopa-atelier-cafe-html": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "frescopa-atelier-cafe-html"
+      ],
+      "pages": 0,
+      "startedAt": "2026-12-10T03:28:57Z",
+      "endedAt": "2026-12-10T03:28:57Z",
+      "blocks": 0,
+      "verdict": "frescopa-atelier-cafe-html: siblings 0 in scope — template is its archetype alone"
+    },
+    "archetype-frescopa-atelier-machines-html": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "frescopa-atelier-machines-html"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-10T02:49:49Z",
+      "endedAt": "2026-12-10T03:29:17Z",
+      "blocks": 3,
+      "gates": {
+        "360": {
+          "archetype": "0.08%",
+          "dh": 0
+        },
+        "1440": {
+          "archetype": "0.03%",
+          "dh": 0
+        },
+        "crop": "header 0% / footer 0.02% (1440), 0% / 0.02% (360)"
+      },
+      "verdict": "frescopa-atelier-machines-html: pages 1/1 live, blocks 3 (1 new / 2 reused), gate 1440 0.03% / 360 0.08%, requests 0"
+    },
+    "cluster-frescopa-atelier-machines-html": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "frescopa-atelier-machines-html"
+      ],
+      "pages": 0,
+      "startedAt": "2026-12-10T03:29:26Z",
+      "endedAt": "2026-12-10T03:29:26Z",
+      "blocks": 0,
+      "verdict": "frescopa-atelier-machines-html: siblings 0 in scope — template is its archetype alone"
+    },
+    "gate-all-1440": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "frescopa-atelier",
+        "frescopa-atelier-beverages-html",
+        "frescopa-atelier-blog-html",
+        "frescopa-atelier-landing-html",
+        "frescopa-atelier-cafe-html",
+        "frescopa-atelier-machines-html"
+      ],
+      "pages": 6,
+      "startedAt": "2026-12-10T03:29:44Z",
+      "endedAt": "2026-12-10T05:00:37Z",
+      "blocks": 0,
+      "gates": {
+        "1440": {
+          "pages": "6/6 PASS",
+          "max": "0.29%",
+          "dh": 0
+        }
+      },
+      "verdict": "gate-all-1440: 6/6 PASS on main--bc0af512--aemcoder.aem.live (0.02–0.29 %, Δh 0, clipped 0, MISSING+HIDDEN 0, units 0)"
+    },
+    "gate-all-360": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "frescopa-atelier",
+        "frescopa-atelier-beverages-html",
+        "frescopa-atelier-blog-html",
+        "frescopa-atelier-landing-html",
+        "frescopa-atelier-cafe-html",
+        "frescopa-atelier-machines-html"
+      ],
+      "pages": 6,
+      "startedAt": "2026-12-10T05:01:14Z",
+      "endedAt": "2026-12-10T05:03:41Z",
+      "blocks": 0,
+      "gates": {
+        "360": {
+          "pages": "6/6 PASS",
+          "max": "0.23%",
+          "dh": 0
+        }
+      },
+      "verdict": "gate-all-360: 6/6 PASS on main--bc0af512--aemcoder.aem.live (0.07–0.23 %, Δh 0, clipped 0, MISSING+HIDDEN 0, units 0); machines eds re-shot after edge refresh"
+    },
+    "gate-all-wide": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "frescopa-atelier",
+        "frescopa-atelier-beverages-html",
+        "frescopa-atelier-blog-html",
+        "frescopa-atelier-landing-html",
+        "frescopa-atelier-cafe-html",
+        "frescopa-atelier-machines-html"
+      ],
+      "pages": 6,
+      "startedAt": "2026-12-10T05:03:50Z",
+      "endedAt": "2026-12-10T05:05:40Z",
+      "blocks": 0,
+      "gates": {
+        "2560": {
+          "pages": "6/6 PASS",
+          "max": "0.08%",
+          "dh": 0
+        }
+      },
+      "verdict": "gate-all-wide (report, 2560): 6/6 PASS on main--bc0af512--aemcoder.aem.live (0.01–0.08 %, Δh 0)"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+<!-- café tour request (owner decision D-1: no backend connected — validated in the page, posts nothing) -->
+<div class="cafe-tour-card" data-tour>
+          <div class="cafe-tour-form" data-tour-form>
+            <h3 class="cafe-tour-formtitle">Reserve your tour</h3>
+            <label class="cafe-tour-field"><span class="cafe-tour-field-label">Café</span>
+              <select class="cafe-tour-input" data-field="location"><option value="">Choose a showroom café</option><option value="Fréscopa SoHo, Flagship — New York, NY">Fréscopa SoHo, Flagship — New York, NY</option><option value="Fréscopa Williamsburg — Brooklyn, NY">Fréscopa Williamsburg — Brooklyn, NY</option><option value="Fréscopa Seaport — Boston, MA">Fréscopa Seaport — Boston, MA</option><option value="Fréscopa Georgetown — Washington, DC">Fréscopa Georgetown — Washington, DC</option><option value="Fréscopa Ponce City Market — Atlanta, GA">Fréscopa Ponce City Market — Atlanta, GA</option><option value="Fréscopa West Loop — Chicago, IL">Fréscopa West Loop — Chicago, IL</option><option value="Fréscopa RiNo — Denver, CO">Fréscopa RiNo — Denver, CO</option><option value="Fréscopa The Domain — Austin, TX">Fréscopa The Domain — Austin, TX</option><option value="Fréscopa Deep Ellum — Dallas, TX">Fréscopa Deep Ellum — Dallas, TX</option><option value="Fréscopa Wynwood — Miami, FL">Fréscopa Wynwood — Miami, FL</option><option value="Fréscopa Ferry Building — San Francisco, CA">Fréscopa Ferry Building — San Francisco, CA</option><option value="Fréscopa Ballard — Seattle, WA">Fréscopa Ballard — Seattle, WA</option><option value="Fréscopa Arts District — Los Angeles, CA">Fréscopa Arts District — Los Angeles, CA</option><option value="Fréscopa Little Italy — San Diego, CA">Fréscopa Little Italy — San Diego, CA</option></select></label>
+            <div class="cafe-tour-field-row">
+              <label class="cafe-tour-field"><span class="cafe-tour-field-label">Date</span><input class="cafe-tour-input" type="date" value="" data-field="date"></label>
+              <label class="cafe-tour-field"><span class="cafe-tour-field-label">Time</span>
+                <select class="cafe-tour-input" data-field="time"><option value="">Pick a slot</option><option value="9:00 AM">9:00 AM</option><option value="10:30 AM">10:30 AM</option><option value="12:00 PM">12:00 PM</option><option value="1:30 PM">1:30 PM</option><option value="3:00 PM">3:00 PM</option><option value="4:30 PM">4:30 PM</option></select></label>
+            </div>
+            <label class="cafe-tour-field"><span class="cafe-tour-field-label">Guests</span>
+              <select class="cafe-tour-input" data-field="party"><option value="Just me">Just me</option><option value="2 guests">2 guests</option><option value="3 guests">3 guests</option><option value="4 guests">4 guests</option><option value="5+ guests">5+ guests</option></select></label>
+            <label class="cafe-tour-field"><span class="cafe-tour-field-label">Name</span><input class="cafe-tour-input" type="text" placeholder="Your name" value="" data-field="name"></label>
+            <div class="cafe-tour-field-row">
+              <label class="cafe-tour-field"><span class="cafe-tour-field-label">Email</span><input class="cafe-tour-input" type="email" placeholder="you@email.com" value="" data-field="email"></label>
+              <label class="cafe-tour-field"><span class="cafe-tour-field-label">Phone <span class="cafe-tour-field-opt cafe-tour-field-opt-soft">(optional)</span></span><input class="cafe-tour-input" type="tel" placeholder="(555) 000-0000" value="" data-field="phone"></label>
+            </div>
+            <div class="cafe-tour-field cafe-tour-field-interests">
+              <span class="cafe-tour-field-label">I'd most like to see <span class="cafe-tour-field-opt">(optional)</span></span>
+              <div class="cafe-tour-pills cafe-tour-pills-interests"><button type="button" class="cafe-tour-pill cafe-tour-pill-sm" data-interest="The Atelier line"><span>The Atelier line</span></button><button type="button" class="cafe-tour-pill cafe-tour-pill-sm" data-interest="Espresso &amp; milk"><span>Espresso &amp; milk</span></button><button type="button" class="cafe-tour-pill cafe-tour-pill-sm" data-interest="Cold brew &amp; tea"><span>Cold brew &amp; tea</span></button><button type="button" class="cafe-tour-pill cafe-tour-pill-sm" data-interest="Bean subscriptions"><span>Bean subscriptions</span></button></div>
+            </div>
+            <template data-tour-error><p class="cafe-tour-error"></p></template>
+            <div class="cafe-tour-submit"><button class="btn btn-terracotta" type="button" data-tour-submit>Request this tour<span class="arrow" aria-hidden="true">→</span></button></div>
+            <p class="cafe-tour-fine">We'll confirm by email within one business day. No payment needed to book.</p>
+          </div>
+          <template data-tour-done>
+          <div class="cafe-tour-done">
+            <div class="cafe-tour-tick"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--burgundy)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></div>
+            <h3 class="cafe-tour-donetitle">You're on the list, <span data-confirm-name></span>.</h3>
+            <p class="cafe-tour-summary" data-confirm-summary></p>
+            <p class="cafe-tour-sent">We've sent a confirmation to <strong data-confirm-email></strong>. See you soon.</p>
+            <div class="cafe-tour-again"><button class="btn btn-ghost" type="button" data-tour-reset>Book another tour</button></div>
+          </div>
+          </template>
+        </div>

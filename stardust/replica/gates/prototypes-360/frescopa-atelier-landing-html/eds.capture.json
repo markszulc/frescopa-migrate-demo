@@ -1,0 +1,27 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "http://localhost:8791/frescopa-atelier-landing-html-proposed.html",
+  "width": 360,
+  "vh": 900,
+  "height": 10244,
+  "chunks": 12,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 1,
+    "intervals": 0,
+    "chains": 1,
+    "delays": [
+      3000
+    ]
+  },
+  "at": "2026-12-10T00:48:28.969Z"
+}

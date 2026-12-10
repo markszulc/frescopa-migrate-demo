@@ -1,0 +1,1252 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-10T00:35:17.027Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://markszulc.github.io/frescopa-atelier/landing.html",
+      "http://localhost:8791/frescopa-atelier-landing-html-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/replica/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://markszulc.github.io/frescopa-atelier/landing.html",
+    "http://localhost:8791/frescopa-atelier-landing-html-proposed.html"
+  ],
+  "probeNote": "from stardust/replica/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#dc-root > div.sc-host",
+      "isBody": false,
+      "leaves": 121,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "div.sc-host > div > section > div",
+        "tier": 3,
+        "share": 0.07,
+        "section": 0,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 580,
+        "via": "max-width",
+        "selector": "div > section > div > div",
+        "tier": 4,
+        "share": 0.07,
+        "section": 0,
+        "w1": 580,
+        "maxWidth": "580px"
+      },
+      {
+        "kind": "module",
+        "px": 489,
+        "via": "max-width",
+        "selector": "section > div > div > p",
+        "tier": 5,
+        "share": 0.01,
+        "section": 0,
+        "w1": 489,
+        "maxWidth": "489.441px"
+      },
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "#learn > div",
+        "tier": 3,
+        "share": 0.07,
+        "section": 1,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 419,
+        "via": "max-width",
+        "selector": "#learn > div > div",
+        "tier": 4,
+        "share": 0.02,
+        "section": 1,
+        "w1": 419,
+        "maxWidth": "418.879px"
+      },
+      {
+        "kind": "module",
+        "px": 322,
+        "via": "fixed",
+        "selector": "#learn > div > div > div",
+        "tier": 5,
+        "share": 0.02,
+        "section": 1,
+        "w1": 322,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 322,
+        "via": "fixed",
+        "selector": "#learn > div > div > div",
+        "tier": 5,
+        "share": 0.02,
+        "section": 1,
+        "w1": 322,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 322,
+        "via": "fixed",
+        "selector": "#learn > div > div > div",
+        "tier": 5,
+        "share": 0.02,
+        "section": 1,
+        "w1": 322,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "#how > div",
+        "tier": 3,
+        "share": 0.13,
+        "section": 2,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 495,
+        "via": "max-width",
+        "selector": "#how > div > div",
+        "tier": 4,
+        "share": 0.02,
+        "section": 2,
+        "w1": 495,
+        "maxWidth": "495.039px"
+      },
+      {
+        "kind": "module",
+        "px": 324,
+        "via": "fixed",
+        "selector": "#how > div > div > div",
+        "tier": 5,
+        "share": 0.02,
+        "section": 2,
+        "w1": 324,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 324,
+        "via": "fixed",
+        "selector": "#how > div > div > div",
+        "tier": 5,
+        "share": 0.02,
+        "section": 2,
+        "w1": 324,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 324,
+        "via": "fixed",
+        "selector": "#how > div > div > div",
+        "tier": 5,
+        "share": 0.02,
+        "section": 2,
+        "w1": 324,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 324,
+        "via": "fixed",
+        "selector": "#how > div > div > div",
+        "tier": 5,
+        "share": 0.02,
+        "section": 2,
+        "w1": 324,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 510,
+        "via": "max-width",
+        "selector": "#how > div > p",
+        "tier": 4,
+        "share": 0.01,
+        "section": 2,
+        "w1": 510,
+        "maxWidth": "510.3px"
+      },
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "div.sc-host > div > section > div",
+        "tier": 3,
+        "share": 0.13,
+        "section": 3,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 480,
+        "via": "fixed",
+        "selector": "div > section > div > div",
+        "tier": 4,
+        "share": 0.04,
+        "section": 3,
+        "w1": 480,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 464,
+        "via": "max-width",
+        "selector": "section > div > div > p",
+        "tier": 5,
+        "share": 0.01,
+        "section": 3,
+        "w1": 464,
+        "maxWidth": "463.677px"
+      },
+      {
+        "kind": "module",
+        "px": 460,
+        "via": "max-width",
+        "selector": "div > section > div > div",
+        "tier": 4,
+        "share": 0.09,
+        "section": 3,
+        "w1": 460,
+        "maxWidth": "460px"
+      },
+      {
+        "kind": "module",
+        "px": 460,
+        "via": "fixed",
+        "selector": "div > div > div.sc-host-x > div.fr-dna",
+        "tier": 6,
+        "share": 0.09,
+        "section": 3,
+        "w1": 460,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 280,
+        "via": "max-width",
+        "selector": "div.fr-dna > div.fr-dna__frame > div.fr-dna__readout > p",
+        "tier": 9,
+        "share": 0.01,
+        "section": 3,
+        "w1": 280,
+        "maxWidth": "280.245px"
+      },
+      {
+        "kind": "module",
+        "px": 960,
+        "via": "max-width",
+        "selector": "div.sc-host > div > section > div",
+        "tier": 3,
+        "share": 0.03,
+        "section": 4,
+        "w1": 960,
+        "maxWidth": "960px"
+      },
+      {
+        "kind": "module",
+        "px": 615,
+        "via": "max-width",
+        "selector": "div > section > div > h2",
+        "tier": 4,
+        "share": 0.01,
+        "section": 4,
+        "w1": 615,
+        "maxWidth": "614.531px"
+      },
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "div.sc-host > div > section > div",
+        "tier": 3,
+        "share": 0.02,
+        "section": 5,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 582,
+        "via": "max-width",
+        "selector": "div > section > div > p",
+        "tier": 4,
+        "share": 0.02,
+        "section": 5,
+        "w1": 582,
+        "maxWidth": "582.158px"
+      },
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "#reviews > div",
+        "tier": 3,
+        "share": 0.08,
+        "section": 6,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 286,
+        "via": "max-width",
+        "selector": "#reviews > div > div > div",
+        "tier": 5,
+        "share": 0.02,
+        "section": 6,
+        "w1": 286,
+        "maxWidth": "285.599px"
+      },
+      {
+        "kind": "module",
+        "px": 322,
+        "via": "fixed",
+        "selector": "#reviews > div > div > figure",
+        "tier": 5,
+        "share": 0.02,
+        "section": 6,
+        "w1": 322,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 322,
+        "via": "fixed",
+        "selector": "#reviews > div > div > figure",
+        "tier": 5,
+        "share": 0.02,
+        "section": 6,
+        "w1": 322,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 322,
+        "via": "fixed",
+        "selector": "#reviews > div > div > figure",
+        "tier": 5,
+        "share": 0.02,
+        "section": 6,
+        "w1": 322,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "div.sc-host > div > section > div",
+        "tier": 3,
+        "share": 0.06,
+        "section": 7,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 533,
+        "via": "max-width",
+        "selector": "div > section > div > h2",
+        "tier": 4,
+        "share": 0.01,
+        "section": 7,
+        "w1": 533,
+        "maxWidth": "532.514px"
+      },
+      {
+        "kind": "module",
+        "px": 800,
+        "via": "fixed",
+        "selector": "div > div > div.sc-host-x > ul.fr-chips",
+        "tier": 6,
+        "share": 0.04,
+        "section": 7,
+        "w1": 800,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "#bundles > div",
+        "tier": 3,
+        "share": 0.15,
+        "section": 8,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 419,
+        "via": "max-width",
+        "selector": "#bundles > div > div",
+        "tier": 4,
+        "share": 0.02,
+        "section": 8,
+        "w1": 419,
+        "maxWidth": "418.879px"
+      },
+      {
+        "kind": "module",
+        "px": 322,
+        "via": "fixed",
+        "selector": "#bundles > div > div > div",
+        "tier": 5,
+        "share": 0.03,
+        "section": 8,
+        "w1": 322,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 322,
+        "via": "fixed",
+        "selector": "#bundles > div > div > div",
+        "tier": 5,
+        "share": 0.06,
+        "section": 8,
+        "w1": 322,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 254,
+        "via": "fixed",
+        "selector": "div > div > div > h3",
+        "tier": 6,
+        "share": 0.01,
+        "section": 8,
+        "w1": 254,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 254,
+        "via": "fixed",
+        "selector": "div > div > div > p",
+        "tier": 6,
+        "share": 0.01,
+        "section": 8,
+        "w1": 254,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 254,
+        "via": "fixed",
+        "selector": "div > div > div > div",
+        "tier": 6,
+        "share": 0.02,
+        "section": 8,
+        "w1": 254,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 254,
+        "via": "fixed",
+        "selector": "div > div > div > div",
+        "tier": 6,
+        "share": 0.02,
+        "section": 8,
+        "w1": 254,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 322,
+        "via": "fixed",
+        "selector": "#bundles > div > div > div",
+        "tier": 5,
+        "share": 0.04,
+        "section": 8,
+        "w1": 322,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "div.sc-host > div > section > div",
+        "tier": 3,
+        "share": 0.05,
+        "section": 9,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 728,
+        "via": "max-width",
+        "selector": "div > section > div > p",
+        "tier": 4,
+        "share": 0.02,
+        "section": 9,
+        "w1": 728,
+        "maxWidth": "727.875px"
+      },
+      {
+        "kind": "module",
+        "px": 400,
+        "via": "max-width",
+        "selector": "div > section > div > p",
+        "tier": 4,
+        "share": 0.01,
+        "section": 9,
+        "w1": 400,
+        "maxWidth": "399.839px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#dc-root > div.sc-host > div > section",
+        "px": 1120,
+        "capSelector": "div.sc-host > div > section > div"
+      },
+      {
+        "index": 1,
+        "selector": "#learn",
+        "px": 1120,
+        "capSelector": "#learn > div"
+      },
+      {
+        "index": 2,
+        "selector": "#how",
+        "px": 1120,
+        "capSelector": "#how > div"
+      },
+      {
+        "index": 3,
+        "selector": "#dc-root > div.sc-host > div > section",
+        "px": 1120,
+        "capSelector": "div.sc-host > div > section > div"
+      },
+      {
+        "index": 4,
+        "selector": "#dc-root > div.sc-host > div > section",
+        "px": 960,
+        "capSelector": "div.sc-host > div > section > div"
+      },
+      {
+        "index": 5,
+        "selector": "#dc-root > div.sc-host > div > section",
+        "px": 1120,
+        "capSelector": "div.sc-host > div > section > div"
+      },
+      {
+        "index": 6,
+        "selector": "#reviews",
+        "px": 1120,
+        "capSelector": "#reviews > div"
+      },
+      {
+        "index": 7,
+        "selector": "#dc-root > div.sc-host > div > section",
+        "px": 1120,
+        "capSelector": "div.sc-host > div > section > div"
+      },
+      {
+        "index": 8,
+        "selector": "#bundles",
+        "px": 1120,
+        "capSelector": "#bundles > div"
+      },
+      {
+        "index": 9,
+        "selector": "#dc-root > div.sc-host > div > section",
+        "px": 1120,
+        "capSelector": "div.sc-host > div > section > div"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1120,
+    "contentFrom": "module",
+    "maxCap": 1120,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 133
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body",
+      "isBody": true,
+      "leaves": 121,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "body > div.sc-host > section.lp-hero > div.lp-hero__inner",
+        "tier": 3,
+        "share": 0.07,
+        "section": 1,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 580,
+        "via": "max-width",
+        "selector": "div.sc-host > section.lp-hero > div.lp-hero__inner > div.lp-hero__copy",
+        "tier": 4,
+        "share": 0.07,
+        "section": 1,
+        "w1": 580,
+        "maxWidth": "580px"
+      },
+      {
+        "kind": "module",
+        "px": 489,
+        "via": "max-width",
+        "selector": "section.lp-hero > div.lp-hero__inner > div.lp-hero__copy > p.lp-hero__lead",
+        "tier": 5,
+        "share": 0.01,
+        "section": 1,
+        "w1": 489,
+        "maxWidth": "489.441px"
+      },
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "#learn > div.container",
+        "tier": 3,
+        "share": 0.07,
+        "section": 2,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 419,
+        "via": "max-width",
+        "selector": "#learn > div.container > div.lp-head",
+        "tier": 4,
+        "share": 0.02,
+        "section": 2,
+        "w1": 419,
+        "maxWidth": "418.879px"
+      },
+      {
+        "kind": "module",
+        "px": 322,
+        "via": "fixed",
+        "selector": "#learn > div.container > div.lp-grid > div.lp-card",
+        "tier": 5,
+        "share": 0.02,
+        "section": 2,
+        "w1": 322,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 322,
+        "via": "fixed",
+        "selector": "#learn > div.container > div.lp-grid > div.lp-card",
+        "tier": 5,
+        "share": 0.02,
+        "section": 2,
+        "w1": 322,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 322,
+        "via": "fixed",
+        "selector": "#learn > div.container > div.lp-grid > div.lp-card",
+        "tier": 5,
+        "share": 0.02,
+        "section": 2,
+        "w1": 322,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "#how > div.container",
+        "tier": 3,
+        "share": 0.13,
+        "section": 3,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 495,
+        "via": "max-width",
+        "selector": "#how > div.container > div.lp-head",
+        "tier": 4,
+        "share": 0.02,
+        "section": 3,
+        "w1": 495,
+        "maxWidth": "495.039px"
+      },
+      {
+        "kind": "module",
+        "px": 324,
+        "via": "fixed",
+        "selector": "#how > div.container > div.lp-grid > div.lp-step",
+        "tier": 5,
+        "share": 0.02,
+        "section": 3,
+        "w1": 324,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 324,
+        "via": "fixed",
+        "selector": "#how > div.container > div.lp-grid > div.lp-step",
+        "tier": 5,
+        "share": 0.02,
+        "section": 3,
+        "w1": 324,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 324,
+        "via": "fixed",
+        "selector": "#how > div.container > div.lp-grid > div.lp-step",
+        "tier": 5,
+        "share": 0.02,
+        "section": 3,
+        "w1": 324,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 324,
+        "via": "fixed",
+        "selector": "#how > div.container > div.lp-grid > div.lp-step",
+        "tier": 5,
+        "share": 0.02,
+        "section": 3,
+        "w1": 324,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 510,
+        "via": "max-width",
+        "selector": "#how > div.container > p.lp-note",
+        "tier": 4,
+        "share": 0.01,
+        "section": 3,
+        "w1": 510,
+        "maxWidth": "510.3px"
+      },
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "body > div.sc-host > section.lp-sec > div.container.lp-split",
+        "tier": 3,
+        "share": 0.13,
+        "section": 4,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 480,
+        "via": "fixed",
+        "selector": "div.sc-host > section.lp-sec > div.container.lp-split > div",
+        "tier": 4,
+        "share": 0.04,
+        "section": 4,
+        "w1": 480,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 464,
+        "via": "max-width",
+        "selector": "section.lp-sec > div.container.lp-split > div > p.lp-lede.lp-lede--dna",
+        "tier": 5,
+        "share": 0.01,
+        "section": 4,
+        "w1": 464,
+        "maxWidth": "463.677px"
+      },
+      {
+        "kind": "module",
+        "px": 460,
+        "via": "max-width",
+        "selector": "div.sc-host > section.lp-sec > div.container.lp-split > div.lp-split__dna",
+        "tier": 4,
+        "share": 0.09,
+        "section": 4,
+        "w1": 460,
+        "maxWidth": "460px"
+      },
+      {
+        "kind": "module",
+        "px": 280,
+        "via": "max-width",
+        "selector": "div.dna > div.dna__frame > div.dna__readout > p",
+        "tier": 8,
+        "share": 0.01,
+        "section": 4,
+        "w1": 280,
+        "maxWidth": "280.245px"
+      },
+      {
+        "kind": "module",
+        "px": 960,
+        "via": "max-width",
+        "selector": "body > div.sc-host > section.lp-sec.lp-film > div.lp-film__inner",
+        "tier": 3,
+        "share": 0.03,
+        "section": 5,
+        "w1": 960,
+        "maxWidth": "960px"
+      },
+      {
+        "kind": "module",
+        "px": 615,
+        "via": "max-width",
+        "selector": "div.sc-host > section.lp-sec.lp-film > div.lp-film__inner > h2.lp-h2.lp-film__title",
+        "tier": 4,
+        "share": 0.01,
+        "section": 5,
+        "w1": 615,
+        "maxWidth": "614.531px"
+      },
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "body > div.sc-host > section.lp-quote > div.lp-quote__inner",
+        "tier": 3,
+        "share": 0.02,
+        "section": 6,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 582,
+        "via": "max-width",
+        "selector": "div.sc-host > section.lp-quote > div.lp-quote__inner > p.lp-quote__text",
+        "tier": 4,
+        "share": 0.02,
+        "section": 6,
+        "w1": 582,
+        "maxWidth": "582.158px"
+      },
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "#reviews > div.container",
+        "tier": 3,
+        "share": 0.08,
+        "section": 7,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 286,
+        "via": "max-width",
+        "selector": "#reviews > div.container > div.lp-reviews__head > div",
+        "tier": 5,
+        "share": 0.02,
+        "section": 7,
+        "w1": 286,
+        "maxWidth": "285.599px"
+      },
+      {
+        "kind": "module",
+        "px": 322,
+        "via": "fixed",
+        "selector": "#reviews > div.container > div.lp-grid > figure.lp-review",
+        "tier": 5,
+        "share": 0.02,
+        "section": 7,
+        "w1": 322,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 322,
+        "via": "fixed",
+        "selector": "#reviews > div.container > div.lp-grid > figure.lp-review",
+        "tier": 5,
+        "share": 0.02,
+        "section": 7,
+        "w1": 322,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 322,
+        "via": "fixed",
+        "selector": "#reviews > div.container > div.lp-grid > figure.lp-review",
+        "tier": 5,
+        "share": 0.02,
+        "section": 7,
+        "w1": 322,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "body > div.sc-host > section.lp-sec.lp-details > div.container",
+        "tier": 3,
+        "share": 0.06,
+        "section": 8,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 533,
+        "via": "max-width",
+        "selector": "div.sc-host > section.lp-sec.lp-details > div.container > h2.lp-details__title",
+        "tier": 4,
+        "share": 0.01,
+        "section": 8,
+        "w1": 533,
+        "maxWidth": "532.514px"
+      },
+      {
+        "kind": "module",
+        "px": 800,
+        "via": "fixed",
+        "selector": "section.lp-sec.lp-details > div.container > div.lp-details__chips > ul.chips.lp-chips",
+        "tier": 5,
+        "share": 0.04,
+        "section": 8,
+        "w1": 800,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "#bundles > div.container",
+        "tier": 3,
+        "share": 0.15,
+        "section": 9,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 419,
+        "via": "max-width",
+        "selector": "#bundles > div.container > div.lp-head",
+        "tier": 4,
+        "share": 0.02,
+        "section": 9,
+        "w1": 419,
+        "maxWidth": "418.879px"
+      },
+      {
+        "kind": "module",
+        "px": 322,
+        "via": "fixed",
+        "selector": "#bundles > div.container > div.lp-grid.lp-bundles > div.lp-bundle",
+        "tier": 5,
+        "share": 0.03,
+        "section": 9,
+        "w1": 322,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 322,
+        "via": "fixed",
+        "selector": "#bundles > div.container > div.lp-grid.lp-bundles > div.lp-bundle.lp-bundle--featured",
+        "tier": 5,
+        "share": 0.06,
+        "section": 9,
+        "w1": 322,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 254,
+        "via": "fixed",
+        "selector": "div.container > div.lp-grid.lp-bundles > div.lp-bundle.lp-bundle--featured > h3",
+        "tier": 6,
+        "share": 0.01,
+        "section": 9,
+        "w1": 254,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 254,
+        "via": "fixed",
+        "selector": "div.container > div.lp-grid.lp-bundles > div.lp-bundle.lp-bundle--featured > p",
+        "tier": 6,
+        "share": 0.01,
+        "section": 9,
+        "w1": 254,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 254,
+        "via": "fixed",
+        "selector": "div.container > div.lp-grid.lp-bundles > div.lp-bundle.lp-bundle--featured > div.lp-bundle__prices",
+        "tier": 6,
+        "share": 0.02,
+        "section": 9,
+        "w1": 254,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 254,
+        "via": "fixed",
+        "selector": "div.container > div.lp-grid.lp-bundles > div.lp-bundle.lp-bundle--featured > div.lp-bundle__cta",
+        "tier": 6,
+        "share": 0.02,
+        "section": 9,
+        "w1": 254,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 322,
+        "via": "fixed",
+        "selector": "#bundles > div.container > div.lp-grid.lp-bundles > div.lp-bundle",
+        "tier": 5,
+        "share": 0.04,
+        "section": 9,
+        "w1": 322,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "body > div.sc-host > section.lp-close > div.container.lp-close__inner",
+        "tier": 3,
+        "share": 0.05,
+        "section": 10,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 728,
+        "via": "max-width",
+        "selector": "div.sc-host > section.lp-close > div.container.lp-close__inner > p.lp-close__promise",
+        "tier": 4,
+        "share": 0.02,
+        "section": 10,
+        "w1": 728,
+        "maxWidth": "727.875px"
+      },
+      {
+        "kind": "module",
+        "px": 400,
+        "via": "max-width",
+        "selector": "div.sc-host > section.lp-close > div.container.lp-close__inner > p.lp-close__sub",
+        "tier": 4,
+        "share": 0.01,
+        "section": 10,
+        "w1": 400,
+        "maxWidth": "399.839px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body > div.sc-host > header.header.header--solid",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "body > div.sc-host > section.lp-hero",
+        "px": 1120,
+        "capSelector": "body > div.sc-host > section.lp-hero > div.lp-hero__inner"
+      },
+      {
+        "index": 2,
+        "selector": "#learn",
+        "px": 1120,
+        "capSelector": "#learn > div.container"
+      },
+      {
+        "index": 3,
+        "selector": "#how",
+        "px": 1120,
+        "capSelector": "#how > div.container"
+      },
+      {
+        "index": 4,
+        "selector": "body > div.sc-host > section.lp-sec",
+        "px": 1120,
+        "capSelector": "body > div.sc-host > section.lp-sec > div.container.lp-split"
+      },
+      {
+        "index": 5,
+        "selector": "body > div.sc-host > section.lp-sec.lp-film",
+        "px": 960,
+        "capSelector": "body > div.sc-host > section.lp-sec.lp-film > div.lp-film__inner"
+      },
+      {
+        "index": 6,
+        "selector": "body > div.sc-host > section.lp-quote",
+        "px": 1120,
+        "capSelector": "body > div.sc-host > section.lp-quote > div.lp-quote__inner"
+      },
+      {
+        "index": 7,
+        "selector": "#reviews",
+        "px": 1120,
+        "capSelector": "#reviews > div.container"
+      },
+      {
+        "index": 8,
+        "selector": "body > div.sc-host > section.lp-sec.lp-details",
+        "px": 1120,
+        "capSelector": "body > div.sc-host > section.lp-sec.lp-details > div.container"
+      },
+      {
+        "index": 9,
+        "selector": "#bundles",
+        "px": 1120,
+        "capSelector": "#bundles > div.container"
+      },
+      {
+        "index": 10,
+        "selector": "body > div.sc-host > section.lp-close",
+        "px": 1120,
+        "capSelector": "body > div.sc-host > section.lp-close > div.container.lp-close__inner"
+      },
+      {
+        "index": 11,
+        "selector": "body > div.sc-host > footer.footer.footer--ds",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1120,
+    "contentFrom": "module",
+    "maxCap": 1120,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 128
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 1120px = build 1120px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "sections",
+        "detail": "live 10 vs build 12 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 1/10",
+        "detail": "live 1120px (div.sc-host > div > section > div) → build full-bleed (body > div.sc-host > header.header.header--solid)",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 2/10",
+        "detail": "1120px = 1120px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 3/10",
+        "detail": "1120px = 1120px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 4/10",
+        "detail": "1120px = 1120px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 5/10",
+        "detail": "live 960px → build 1120px, Δ160px (body > div.sc-host > section.lp-sec > div.container.lp-split)",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 6/10",
+        "detail": "live 1120px → build 960px, Δ-160px (body > div.sc-host > section.lp-sec.lp-film > div.lp-film__inner)",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 7/10",
+        "detail": "1120px = 1120px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 8/10",
+        "detail": "1120px = 1120px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 9/10",
+        "detail": "1120px = 1120px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 10/10",
+        "detail": "1120px = 1120px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/frescopa-atelier-landing-html-2560/cap-iter.json"
+}

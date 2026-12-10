@@ -1,0 +1,103 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "header",
+  "title": "Header",
+  "anatomy": [
+    {
+      "part": "bar",
+      "selector": ".header-inner"
+    },
+    {
+      "part": "brand",
+      "selector": ".header-brand"
+    },
+    {
+      "part": "nav",
+      "selector": ".nav"
+    },
+    {
+      "part": "nav-link",
+      "selector": ".nav li",
+      "repeats": true
+    },
+    {
+      "part": "utils",
+      "selector": ".header-utils"
+    },
+    {
+      "part": "utility",
+      "selector": ".iconbtn",
+      "repeats": true
+    },
+    {
+      "part": "toggle",
+      "selector": ".nav-toggle"
+    }
+  ],
+  "properties": [
+    {
+      "name": "logo",
+      "type": "image",
+      "required": true,
+      "part": "brand",
+      "description": "/nav section 1: :frescopa-logo-light: :frescopa-logo: icons inside the home link, plus its accessible name"
+    },
+    {
+      "name": "nav-links",
+      "type": "list",
+      "required": true,
+      "part": "nav",
+      "of": [
+        {
+          "name": "link",
+          "type": "link",
+          "required": true,
+          "part": "nav-link"
+        }
+      ],
+      "description": "/nav section 2: the primary nav list"
+    },
+    {
+      "name": "utilities",
+      "type": "list",
+      "part": "utils",
+      "of": [
+        {
+          "name": "utility",
+          "type": "text",
+          "part": "utility",
+          "description": ":icon: + label (label is visually hidden)"
+        }
+      ],
+      "description": "/nav section 3"
+    },
+    {
+      "name": "header-style",
+      "type": "select",
+      "options": [
+        "overlay",
+        "solid",
+        "scroll",
+        "ds"
+      ],
+      "default": "overlay",
+      "description": "page metadata Header Style"
+    }
+  ],
+  "looks": [
+    {
+      "name": "default",
+      "description": "overlay: transparent over a photo hero, morphs solid on scroll, tucks away"
+    },
+    {
+      "name": "solid",
+      "class": "solid",
+      "description": "inner pages: solid bar"
+    },
+    {
+      "name": "ds",
+      "class": "ds",
+      "description": "landing: transparent until scrolled, never tucked away"
+    }
+  ]
+}

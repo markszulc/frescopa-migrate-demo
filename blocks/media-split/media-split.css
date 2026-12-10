@@ -1,0 +1,370 @@
+/* media-split — lifted from the beverages prototype (.bev-row), mobile-first */
+main > .section.media-split-container {
+  padding-block: clamp(2.8rem, 2rem + 3vw, 4.5rem);
+}
+
+.media-split .media-split-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: clamp(1.8rem, 1rem + 3vw, 3.8rem);
+  align-items: center;
+}
+
+.media-split .media-split-grid + .media-split-grid {
+  margin-top: clamp(2.8rem, 2rem + 3vw, 4.5rem);
+}
+
+.media-split .media-split-media {
+  aspect-ratio: 5 / 4;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--r-xl);
+  box-shadow: var(--shadow-md);
+  background: var(--paper-3);
+}
+
+.media-split .media-split-media picture {
+  display: block;
+  height: 100%;
+}
+
+.media-split .media-split-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.media-split .media-split-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.media-split .media-split-body p {
+  margin: 0;
+}
+
+.media-split .media-split-eyebrow p {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+}
+
+.media-split .media-split-title :is(h2, h3) {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 1.3rem + 1.8vw, 2.7rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: var(--burgundy);
+}
+
+.media-split .media-split-text p {
+  font-size: 1.06rem;
+  line-height: 1.65;
+  color: var(--ink-soft);
+}
+
+.media-split .media-split-picks {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-top: 0.4rem;
+}
+
+.media-split .media-split-label p {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.media-split .media-split-chips :is(ul, ol) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.media-split .media-split-chips li {
+  padding: 0.42rem 0.9rem;
+  font-size: 0.9rem;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--r-pill);
+}
+
+.media-split .media-split-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.2rem;
+  margin-top: 1rem;
+}
+
+.media-split .media-split-foot p:not(.button-wrapper) {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.media-split .media-split-foot p.button-wrapper {
+  display: flex;
+}
+
+/* the source's button: line box 1, border-colour in the transition, and the global
+   a:hover colour outranking the button colour (text turns terracotta-deep on hover) */
+.media-split a.button:any-link {
+  line-height: 1;
+  transition:
+    transform var(--dur-1) var(--ease-quint),
+    background-color var(--dur-1) var(--ease-quint),
+    box-shadow var(--dur-1) var(--ease-quint),
+    color var(--dur-1) var(--ease-quint),
+    border-color var(--dur-1) var(--ease-quint);
+}
+
+.media-split a.button:any-link:hover {
+  color: var(--terracotta-deep);
+}
+
+.media-split a.button:any-link:active {
+  transform: translateY(0);
+}
+
+/* stylelint-disable no-descending-specificity -- variant rules grouped per variant */
+
+/* ---------- rooms: café "three rooms" (cafe .cf-room) — section head + text-link CTAs ---------- */
+main > .section.media-split-container:has(.media-split.rooms) {
+  padding-block: clamp(3rem, 2rem + 3vw, 5rem);
+}
+
+.media-split .media-split-head p {
+  margin: 0;
+}
+
+.media-split.rooms .media-split-head .media-split-eyebrow p {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  line-height: calc(var(--fs-body) * var(--lh-body));
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+}
+
+.media-split.rooms .media-split-heading :is(h2, h3) {
+  max-width: 22ch;
+  margin-top: 0.5rem;
+  font-size: clamp(1.9rem, 1.4rem + 2vw, 2.8rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--burgundy);
+}
+
+.media-split.rooms .media-split-grid {
+  gap: clamp(1.6rem, 1rem + 3vw, 3.5rem);
+}
+
+.media-split.rooms .media-split-head + .media-split-grid {
+  margin-top: 3rem;
+}
+
+.media-split.rooms .media-split-grid + .media-split-grid {
+  margin-top: clamp(2.5rem, 2rem + 2vw, 4rem);
+}
+
+.media-split.rooms .media-split-body .media-split-eyebrow p {
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+}
+
+.media-split.rooms .media-split-title :is(h2, h3) {
+  font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.2rem);
+  line-height: 1.1;
+}
+
+.media-split.rooms .media-split-text p {
+  font-size: 1.05rem;
+}
+
+.media-split.rooms .media-split-link {
+  margin-top: 0.4rem;
+}
+
+/* the source's .link: terracotta, growing underline, arrow nudge */
+.media-split.rooms .media-split-link a:any-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+  padding-bottom: 2px;
+  font-weight: 600;
+  color: var(--terracotta);
+  background: linear-gradient(currentcolor, currentcolor) 0 100% / 0% 1.5px no-repeat;
+  transition:
+    background-size var(--dur-2) var(--ease-quint),
+    color var(--dur-1) var(--ease-quint);
+}
+
+.media-split.rooms .media-split-link a:any-link:hover {
+  color: var(--terracotta-deep);
+  background-size: 100% 1.5px;
+}
+
+.media-split.rooms .media-split-link .arrow {
+  transition: transform var(--dur-1) var(--ease-quint);
+}
+
+.media-split.rooms .media-split-link a:hover .arrow {
+  transform: translateX(3px);
+}
+
+/* ---------- flagship: café flagship card (cafe .cf-flag) — placeholder photo + badge ---------- */
+.media-split.flagship {
+  margin-top: 2.4rem;
+}
+
+.media-split.flagship .media-split-grid {
+  gap: 0;
+  align-items: stretch;
+  overflow: hidden;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--r-xl);
+  box-shadow: var(--shadow-md);
+}
+
+.media-split.flagship .media-split-media {
+  position: relative;
+  aspect-ratio: auto;
+  min-height: 320px;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: var(--paper-3);
+}
+
+.media-split .media-split-slot {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  font: 500 13px/1.3 system-ui, -apple-system, sans-serif;
+  letter-spacing: 0.01em;
+  color: rgb(0 0 0 / 55%);
+  background: rgb(0 0 0 / 4%);
+}
+
+.media-split .media-split-slot-empty {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 12px;
+  text-align: center;
+}
+
+.media-split .media-split-slot-empty svg {
+  opacity: 0.45;
+}
+
+.media-split .media-split-slot-caption {
+  max-width: 90%;
+}
+
+.media-split .media-split-slot-ring {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border: 1.5px dashed rgb(0 0 0 / 25%);
+}
+
+.media-split.flagship .media-split-badge {
+  position: absolute;
+  top: 1.1rem;
+  left: 1.1rem;
+}
+
+.media-split.flagship .media-split-badge p {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.4em 0.75em;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--cream);
+  background: var(--burgundy);
+  border-radius: var(--r-pill);
+}
+
+.media-split.flagship .media-split-body {
+  gap: 0.6rem;
+  padding: clamp(1.6rem, 1rem + 2vw, 2.6rem);
+}
+
+.media-split.flagship .media-split-eyebrow p {
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+}
+
+.media-split.flagship .media-split-title :is(h2, h3) {
+  font-size: clamp(1.7rem, 1.3rem + 1.4vw, 2.4rem);
+}
+
+.media-split.flagship .media-split-text {
+  margin-top: 0.2rem;
+}
+
+.media-split.flagship .media-split-text p {
+  font-size: 1.02rem;
+  line-height: 1.6;
+}
+
+.media-split.flagship .media-split-picks {
+  margin-top: 0.6rem;
+}
+
+.media-split.flagship .media-split-chips :is(ul, ol) {
+  gap: 0.4rem;
+}
+
+.media-split.flagship .media-split-chips li {
+  padding: 0.22rem 0.6rem;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  background: transparent;
+}
+
+.media-split.flagship .media-split-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1.4rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.95rem;
+  color: var(--ink);
+}
+
+.media-split.flagship .media-split-meta p + p {
+  color: var(--ink-soft);
+}
+
+.media-split.flagship .media-split-foot {
+  margin-top: 0.9rem;
+}

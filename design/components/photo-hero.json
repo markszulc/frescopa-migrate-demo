@@ -1,0 +1,106 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "photo-hero",
+  "title": "Photo hero",
+  "properties": [
+    {
+      "name": "background-image",
+      "type": "image",
+      "required": true,
+      "part": "media"
+    },
+    {
+      "name": "eyebrow",
+      "type": "text",
+      "part": "eyebrow"
+    },
+    {
+      "name": "heading",
+      "type": "text",
+      "required": true,
+      "part": "title"
+    },
+    {
+      "name": "lede",
+      "type": "text",
+      "part": "lead"
+    },
+    {
+      "name": "primary-cta",
+      "type": "link",
+      "part": "actions",
+      "description": "<strong><a>"
+    },
+    {
+      "name": "secondary-cta",
+      "type": "link",
+      "part": "actions",
+      "description": "<em><a>"
+    },
+    {
+      "name": "scroll-cue",
+      "type": "link",
+      "part": "scroll",
+      "description": "plain link to the next section (default look only)"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "media",
+      "selector": ".photo-hero-media"
+    },
+    {
+      "part": "scrim",
+      "selector": ".photo-hero-scrim"
+    },
+    {
+      "part": "inner",
+      "selector": ".photo-hero-inner"
+    },
+    {
+      "part": "eyebrow",
+      "selector": ".photo-hero-eyebrow"
+    },
+    {
+      "part": "title",
+      "selector": ".photo-hero-title"
+    },
+    {
+      "part": "lead",
+      "selector": ".photo-hero-lead"
+    },
+    {
+      "part": "actions",
+      "selector": ".photo-hero-actions"
+    },
+    {
+      "part": "scroll",
+      "selector": ".photo-hero-scroll"
+    }
+  ],
+  "looks": [
+    {
+      "name": "default",
+      "description": "art-directed page hero (copy column aligned to the product), parallax 12"
+    },
+    {
+      "name": "band",
+      "class": "band",
+      "description": "centred photo band with a cream CTA, parallax 14"
+    },
+    {
+      "name": "story",
+      "class": "story",
+      "description": "landing hero: still photo, copy at the bottom (580px), rating line with stars + price note after the actions"
+    },
+    {
+      "name": "quote",
+      "class": "quote",
+      "description": "still photo band (72vh) with a pull quote (first line, amber <em>) and its attribution"
+    },
+    {
+      "name": "cafe",
+      "description": "café hero: still photo (centred cover), side scrim, copy at the bottom (min(78vh, 720px)), amber eyebrow without rule, 16ch title, cream primary + ghost CTA"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+/* Journal (listing) — archetype-only sections; shared layers come from canon.css. */
+.journal-feature { background: var(--paper); padding: clamp(2.5rem, 2rem + 2vw, 4rem) 0 clamp(1.5rem, 1rem + 2vw, 2.5rem); }
+.journal-list { background: var(--paper); padding: clamp(1.5rem, 1rem + 2vw, 2.5rem) 0 clamp(4.5rem, 3rem + 6vw, 9.5rem); }
+
+/* featured story: media + text, two columns while each can keep 320px */
+.feature {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-xl);
+  overflow: hidden; box-shadow: var(--shadow-md); color: inherit;
+}
+.feature__media { position: relative; display: block; min-height: 340px; overflow: hidden; background: var(--paper-3); }
+.feature__media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.feature__badge { position: absolute; top: 1.1rem; left: 1.1rem; }
+.feature__body { padding: clamp(1.6rem, 1rem + 2vw, 2.8rem); display: flex; flex-direction: column; gap: 0.8rem; justify-content: center; }
+.feature__cat { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.68rem; color: var(--terracotta); }
+.feature__title { font-size: clamp(1.8rem, 1.3rem + 1.8vw, 2.7rem); line-height: 1.08; }
+.feature__excerpt { color: var(--ink-soft); font-size: 1.08rem; line-height: 1.6; }
+.feature__foot { display: flex; align-items: center; gap: 1rem; margin-top: 0.6rem; }
+.feature__meta { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.68rem; color: var(--ink-soft); }

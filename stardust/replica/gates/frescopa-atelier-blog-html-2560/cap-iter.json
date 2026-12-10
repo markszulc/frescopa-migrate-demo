@@ -1,0 +1,675 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-10T00:08:44.950Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://markszulc.github.io/frescopa-atelier/blog.html",
+      "http://localhost:8791/frescopa-atelier-blog-html-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/replica/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://markszulc.github.io/frescopa-atelier/blog.html",
+    "http://localhost:8791/frescopa-atelier-blog-html-proposed.html"
+  ],
+  "probeNote": "from stardust/replica/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#dc-root > div.sc-host",
+      "isBody": false,
+      "leaves": 65,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "div.sc-host > div > section > div",
+        "tier": 3,
+        "share": 0.05,
+        "section": 0,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 544,
+        "via": "max-width",
+        "selector": "div > section > div > p",
+        "tier": 4,
+        "share": 0.02,
+        "section": 0,
+        "w1": 544,
+        "maxWidth": "544.317px"
+      },
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "div.sc-host > div > section > div",
+        "tier": 3,
+        "share": 0.11,
+        "section": 1,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 511,
+        "via": "fixed",
+        "selector": "section > div > a > div",
+        "tier": 5,
+        "share": 0.02,
+        "section": 1,
+        "w1": 511,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 511,
+        "via": "fixed",
+        "selector": "section > div > a > div",
+        "tier": 5,
+        "share": 0.09,
+        "section": 1,
+        "w1": 511,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 351,
+        "via": "fixed",
+        "selector": "a > div > h2 > span.sc-interp",
+        "tier": 7,
+        "share": 0.02,
+        "section": 1,
+        "w1": 351,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 404,
+        "via": "fixed",
+        "selector": "a > div > p > span.sc-interp",
+        "tier": 7,
+        "share": 0.02,
+        "section": 1,
+        "w1": 404,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "div.sc-host > div > section > div",
+        "tier": 3,
+        "share": 0.46,
+        "section": 2,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 322,
+        "via": "fixed",
+        "selector": "section > div > div > a",
+        "tier": 5,
+        "share": 0.06,
+        "section": 2,
+        "w1": 322,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 266,
+        "via": "fixed",
+        "selector": "div > a > h3 > span.sc-interp",
+        "tier": 7,
+        "share": 0.02,
+        "section": 2,
+        "w1": 266,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 315,
+        "via": "fixed",
+        "selector": "div > a > p > span.sc-interp",
+        "tier": 7,
+        "share": 0.02,
+        "section": 2,
+        "w1": 315,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 322,
+        "via": "fixed",
+        "selector": "section > div > div > a",
+        "tier": 5,
+        "share": 0.06,
+        "section": 2,
+        "w1": 322,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 283,
+        "via": "fixed",
+        "selector": "div > a > h3 > span.sc-interp",
+        "tier": 7,
+        "share": 0.02,
+        "section": 2,
+        "w1": 283,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 299,
+        "via": "fixed",
+        "selector": "div > a > p > span.sc-interp",
+        "tier": 7,
+        "share": 0.02,
+        "section": 2,
+        "w1": 299,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 322,
+        "via": "fixed",
+        "selector": "section > div > div > a",
+        "tier": 5,
+        "share": 0.06,
+        "section": 2,
+        "w1": 322,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 244,
+        "via": "fixed",
+        "selector": "div > a > h3 > span.sc-interp",
+        "tier": 7,
+        "share": 0.02,
+        "section": 2,
+        "w1": 244,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 272,
+        "via": "fixed",
+        "selector": "div > a > p > span.sc-interp",
+        "tier": 7,
+        "share": 0.02,
+        "section": 2,
+        "w1": 272,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 322,
+        "via": "fixed",
+        "selector": "section > div > div > a",
+        "tier": 5,
+        "share": 0.06,
+        "section": 2,
+        "w1": 322,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 267,
+        "via": "fixed",
+        "selector": "div > a > p > span.sc-interp",
+        "tier": 7,
+        "share": 0.02,
+        "section": 2,
+        "w1": 267,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 322,
+        "via": "fixed",
+        "selector": "section > div > div > a",
+        "tier": 5,
+        "share": 0.06,
+        "section": 2,
+        "w1": 322,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 318,
+        "via": "fixed",
+        "selector": "div > a > p > span.sc-interp",
+        "tier": 7,
+        "share": 0.02,
+        "section": 2,
+        "w1": 318,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 322,
+        "via": "fixed",
+        "selector": "section > div > div > a",
+        "tier": 5,
+        "share": 0.06,
+        "section": 2,
+        "w1": 322,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 304,
+        "via": "fixed",
+        "selector": "div > a > h3 > span.sc-interp",
+        "tier": 7,
+        "share": 0.02,
+        "section": 2,
+        "w1": 304,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 302,
+        "via": "fixed",
+        "selector": "div > a > p > span.sc-interp",
+        "tier": 7,
+        "share": 0.02,
+        "section": 2,
+        "w1": 302,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#dc-root > div.sc-host > div > section",
+        "px": 1120,
+        "capSelector": "div.sc-host > div > section > div"
+      },
+      {
+        "index": 1,
+        "selector": "#dc-root > div.sc-host > div > section",
+        "px": 1120,
+        "capSelector": "div.sc-host > div > section > div"
+      },
+      {
+        "index": 2,
+        "selector": "#dc-root > div.sc-host > div > section",
+        "px": 1120,
+        "capSelector": "div.sc-host > div > section > div"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1120,
+    "contentFrom": "module",
+    "maxCap": 1120,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 76
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body",
+      "isBody": true,
+      "leaves": 65,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "body > div.sc-host > section.page-intro > div.container",
+        "tier": 3,
+        "share": 0.05,
+        "section": 1,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 544,
+        "via": "max-width",
+        "selector": "div.sc-host > section.page-intro > div.container > p.page-intro__lede",
+        "tier": 4,
+        "share": 0.02,
+        "section": 1,
+        "w1": 544,
+        "maxWidth": "544.317px"
+      },
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "body > div.sc-host > section.journal-feature > div.container",
+        "tier": 3,
+        "share": 0.11,
+        "section": 2,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 511,
+        "via": "fixed",
+        "selector": "section.journal-feature > div.container > a.feature > div.feature__media",
+        "tier": 5,
+        "share": 0.02,
+        "section": 2,
+        "w1": 511,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 511,
+        "via": "fixed",
+        "selector": "section.journal-feature > div.container > a.feature > div.feature__body",
+        "tier": 5,
+        "share": 0.09,
+        "section": 2,
+        "w1": 511,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 351,
+        "via": "fixed",
+        "selector": "a.feature > div.feature__body > h2.feature__title > span",
+        "tier": 7,
+        "share": 0.02,
+        "section": 2,
+        "w1": 351,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 404,
+        "via": "fixed",
+        "selector": "a.feature > div.feature__body > p.feature__excerpt > span",
+        "tier": 7,
+        "share": 0.02,
+        "section": 2,
+        "w1": 404,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "body > div.sc-host > section.journal-list > div.container",
+        "tier": 3,
+        "share": 0.46,
+        "section": 3,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 322,
+        "via": "fixed",
+        "selector": "#journal-posts > a.post",
+        "tier": 5,
+        "share": 0.06,
+        "section": 3,
+        "w1": 322,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 266,
+        "via": "fixed",
+        "selector": "#journal-posts > a.post > h3.post__title > span",
+        "tier": 7,
+        "share": 0.02,
+        "section": 3,
+        "w1": 266,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 315,
+        "via": "fixed",
+        "selector": "#journal-posts > a.post > p.post__excerpt > span",
+        "tier": 7,
+        "share": 0.02,
+        "section": 3,
+        "w1": 315,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 322,
+        "via": "fixed",
+        "selector": "#journal-posts > a.post",
+        "tier": 5,
+        "share": 0.06,
+        "section": 3,
+        "w1": 322,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 283,
+        "via": "fixed",
+        "selector": "#journal-posts > a.post > h3.post__title > span",
+        "tier": 7,
+        "share": 0.02,
+        "section": 3,
+        "w1": 283,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 299,
+        "via": "fixed",
+        "selector": "#journal-posts > a.post > p.post__excerpt > span",
+        "tier": 7,
+        "share": 0.02,
+        "section": 3,
+        "w1": 299,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 322,
+        "via": "fixed",
+        "selector": "#journal-posts > a.post",
+        "tier": 5,
+        "share": 0.06,
+        "section": 3,
+        "w1": 322,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 244,
+        "via": "fixed",
+        "selector": "#journal-posts > a.post > h3.post__title > span",
+        "tier": 7,
+        "share": 0.02,
+        "section": 3,
+        "w1": 244,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 272,
+        "via": "fixed",
+        "selector": "#journal-posts > a.post > p.post__excerpt > span",
+        "tier": 7,
+        "share": 0.02,
+        "section": 3,
+        "w1": 272,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 322,
+        "via": "fixed",
+        "selector": "#journal-posts > a.post",
+        "tier": 5,
+        "share": 0.06,
+        "section": 3,
+        "w1": 322,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 267,
+        "via": "fixed",
+        "selector": "#journal-posts > a.post > p.post__excerpt > span",
+        "tier": 7,
+        "share": 0.02,
+        "section": 3,
+        "w1": 267,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 322,
+        "via": "fixed",
+        "selector": "#journal-posts > a.post",
+        "tier": 5,
+        "share": 0.06,
+        "section": 3,
+        "w1": 322,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 318,
+        "via": "fixed",
+        "selector": "#journal-posts > a.post > p.post__excerpt > span",
+        "tier": 7,
+        "share": 0.02,
+        "section": 3,
+        "w1": 318,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 322,
+        "via": "fixed",
+        "selector": "#journal-posts > a.post",
+        "tier": 5,
+        "share": 0.06,
+        "section": 3,
+        "w1": 322,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 304,
+        "via": "fixed",
+        "selector": "#journal-posts > a.post > h3.post__title > span",
+        "tier": 7,
+        "share": 0.02,
+        "section": 3,
+        "w1": 304,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 302,
+        "via": "fixed",
+        "selector": "#journal-posts > a.post > p.post__excerpt > span",
+        "tier": 7,
+        "share": 0.02,
+        "section": 3,
+        "w1": 302,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body > div.sc-host > header.header.header--solid",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "body > div.sc-host > section.page-intro",
+        "px": 1120,
+        "capSelector": "body > div.sc-host > section.page-intro > div.container"
+      },
+      {
+        "index": 2,
+        "selector": "body > div.sc-host > section.journal-feature",
+        "px": 1120,
+        "capSelector": "body > div.sc-host > section.journal-feature > div.container"
+      },
+      {
+        "index": 3,
+        "selector": "body > div.sc-host > section.journal-list",
+        "px": 1120,
+        "capSelector": "body > div.sc-host > section.journal-list > div.container"
+      },
+      {
+        "index": 4,
+        "selector": "body > div.sc-host > footer.footer.footer--ds",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1120,
+    "contentFrom": "module",
+    "maxCap": 1120,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 74
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 1120px = build 1120px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "sections",
+        "detail": "live 3 vs build 5 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 1/3",
+        "detail": "live 1120px (div.sc-host > div > section > div) → build full-bleed (body > div.sc-host > header.header.header--solid)",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 2/3",
+        "detail": "1120px = 1120px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 3/3",
+        "detail": "1120px = 1120px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/frescopa-atelier-blog-html-2560/cap-iter.json"
+}

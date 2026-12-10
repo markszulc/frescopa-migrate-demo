@@ -1,0 +1,478 @@
+{
+ "tool": "chrome-explore",
+ "url": "https://markszulc.github.io/frescopa-atelier/beverages.html",
+ "at": "2026-12-10T00:23:56.138Z",
+ "shots": "stardust/.work/chrome/header-live",
+ "widths": {
+  "390": {
+   "root": "#dc-root>div>div>div:nth-of-type(1)>header",
+   "controls": [
+    {
+     "name": "Fréscopa home",
+     "key": "fréscopa home",
+     "role": "link",
+     "kind": "link",
+     "sel": "#dc-root>div>div>div:nth-of-type(1)>header>div>a",
+     "href": "https://markszulc.github.io/frescopa-atelier/index.html",
+     "expanded": null,
+     "rect": [
+      20,
+      24,
+      110,
+      30
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Search",
+     "key": "search",
+     "role": "toggle",
+     "kind": "search",
+     "sel": "#dc-root>div>div>div:nth-of-type(1)>header>div>div>button:nth-of-type(1)",
+     "expanded": null,
+     "rect": [
+      191,
+      19,
+      40,
+      40
+     ],
+     "actions": {
+      "click": null,
+      "key": null
+     }
+    },
+    {
+     "name": "Account",
+     "key": "account",
+     "role": "toggle",
+     "kind": "account",
+     "sel": "#dc-root>div>div>div:nth-of-type(1)>header>div>div>button:nth-of-type(2)",
+     "expanded": null,
+     "rect": [
+      237,
+      19,
+      40,
+      40
+     ],
+     "actions": {
+      "click": {
+       "opened": false,
+       "navigates": "https://markszulc.github.io/frescopa-atelier/myatelier.html"
+      },
+      "key": {
+       "opened": false,
+       "navigates": "https://markszulc.github.io/frescopa-atelier/myatelier.html"
+      }
+     }
+    },
+    {
+     "name": "Cart, 0 items",
+     "key": "cart 0 items",
+     "role": "toggle",
+     "kind": "cart",
+     "sel": "#dc-root>div>div>div:nth-of-type(1)>header>div>div>div>button",
+     "expanded": null,
+     "rect": [
+      282,
+      19,
+      40,
+      40
+     ],
+     "actions": {
+      "click": null,
+      "key": null
+     }
+    },
+    {
+     "name": "Menu",
+     "key": "menu",
+     "role": "toggle",
+     "kind": "drawer",
+     "sel": "#dc-root>div>div>div:nth-of-type(1)>header>div>div>button:nth-of-type(3)",
+     "expanded": "false",
+     "rect": [
+      328,
+      18,
+      42,
+      42
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Machines",
+          "href": "https://markszulc.github.io/frescopa-atelier/machines.html"
+         },
+         {
+          "text": "Beverages",
+          "href": "https://markszulc.github.io/frescopa-atelier/beverages.html"
+         },
+         {
+          "text": "Café",
+          "href": "https://markszulc.github.io/frescopa-atelier/cafe.html"
+         },
+         {
+          "text": "Journal",
+          "href": "https://markszulc.github.io/frescopa-atelier/blog.html"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         70,
+         0,
+         320,
+         244
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 350,
+         "delay": 0,
+         "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+         "target": "span"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 600,
+         "delay": 0,
+         "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+         "target": "nav.fr-hdr__nav"
+        }
+       ],
+       "shot": "390-001-Menu-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Machines",
+          "href": "https://markszulc.github.io/frescopa-atelier/machines.html"
+         },
+         {
+          "text": "Beverages",
+          "href": "https://markszulc.github.io/frescopa-atelier/beverages.html"
+         },
+         {
+          "text": "Café",
+          "href": "https://markszulc.github.io/frescopa-atelier/cafe.html"
+         },
+         {
+          "text": "Journal",
+          "href": "https://markszulc.github.io/frescopa-atelier/blog.html"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         70,
+         0,
+         320,
+         244
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 350,
+         "delay": 0,
+         "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+         "target": "span"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 600,
+         "delay": 0,
+         "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+         "target": "nav.fr-hdr__nav"
+        }
+       ],
+       "shot": "390-002-Menu-key.png",
+       "tabReachesPanel": false
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": false,
+      "toggle": true
+     },
+     "children": []
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 77,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": 0,
+     "height": 77,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 77,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 77,
+     "position": "fixed",
+     "inView": true
+    }
+   ],
+   "states": 2,
+   "truncated": null,
+   "loads": 1,
+   "requests": 17,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  },
+  "1440": {
+   "root": "#dc-root>div>div>div:nth-of-type(1)>header",
+   "controls": [
+    {
+     "name": "Fréscopa home",
+     "key": "fréscopa home",
+     "role": "link",
+     "kind": "link",
+     "sel": "#dc-root>div>div>div:nth-of-type(1)>header>div>a",
+     "href": "https://markszulc.github.io/frescopa-atelier/index.html",
+     "expanded": null,
+     "rect": [
+      208,
+      23,
+      110,
+      30
+     ],
+     "actions": {}
+    },
+    {
+     "name": "The Atelier",
+     "key": "the atelier",
+     "role": "link",
+     "kind": "link",
+     "sel": "#dc-root>div>div>div:nth-of-type(1)>header>div>nav>a:nth-of-type(1)",
+     "href": "https://markszulc.github.io/frescopa-atelier/landing.html",
+     "expanded": null,
+     "rect": [
+      505,
+      22,
+      74,
+      31
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Machines",
+     "key": "machines",
+     "role": "link",
+     "kind": "link",
+     "sel": "#dc-root>div>div>div:nth-of-type(1)>header>div>nav>a:nth-of-type(2)",
+     "href": "https://markszulc.github.io/frescopa-atelier/machines.html",
+     "expanded": null,
+     "rect": [
+      608,
+      22,
+      65,
+      31
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Beverages",
+     "key": "beverages",
+     "role": "link",
+     "kind": "link",
+     "sel": "#dc-root>div>div>div:nth-of-type(1)>header>div>nav>a:nth-of-type(3)",
+     "href": "https://markszulc.github.io/frescopa-atelier/beverages.html",
+     "expanded": null,
+     "rect": [
+      701,
+      22,
+      71,
+      31
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Café",
+     "key": "café",
+     "role": "link",
+     "kind": "link",
+     "sel": "#dc-root>div>div>div:nth-of-type(1)>header>div>nav>a:nth-of-type(4)",
+     "href": "https://markszulc.github.io/frescopa-atelier/cafe.html",
+     "expanded": null,
+     "rect": [
+      801,
+      22,
+      32,
+      31
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Journal",
+     "key": "journal",
+     "role": "link",
+     "kind": "link",
+     "sel": "#dc-root>div>div>div:nth-of-type(1)>header>div>nav>a:nth-of-type(5)",
+     "href": "https://markszulc.github.io/frescopa-atelier/blog.html",
+     "expanded": null,
+     "rect": [
+      862,
+      22,
+      53,
+      31
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Search",
+     "key": "search",
+     "role": "toggle",
+     "kind": "search",
+     "sel": "#dc-root>div>div>div:nth-of-type(1)>header>div>div>button:nth-of-type(1)",
+     "expanded": null,
+     "rect": [
+      1101,
+      18,
+      40,
+      40
+     ],
+     "actions": {
+      "hover": null,
+      "click": null,
+      "key": null
+     }
+    },
+    {
+     "name": "Account",
+     "key": "account",
+     "role": "toggle",
+     "kind": "account",
+     "sel": "#dc-root>div>div>div:nth-of-type(1)>header>div>div>button:nth-of-type(2)",
+     "expanded": null,
+     "rect": [
+      1146,
+      18,
+      40,
+      40
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": false,
+       "navigates": "https://markszulc.github.io/frescopa-atelier/myatelier.html"
+      },
+      "key": {
+       "opened": false,
+       "navigates": "https://markszulc.github.io/frescopa-atelier/myatelier.html"
+      }
+     }
+    },
+    {
+     "name": "Cart, 0 items",
+     "key": "cart 0 items",
+     "role": "toggle",
+     "kind": "cart",
+     "sel": "#dc-root>div>div>div:nth-of-type(1)>header>div>div>div>button",
+     "expanded": null,
+     "rect": [
+      1192,
+      18,
+      40,
+      40
+     ],
+     "actions": {
+      "hover": null,
+      "click": null,
+      "key": null
+     }
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 75,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": 0,
+     "height": 75,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 75,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 75,
+     "position": "fixed",
+     "inView": true
+    }
+   ],
+   "states": 0,
+   "truncated": null,
+   "loads": 1,
+   "requests": 17,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  }
+ },
+ "probe": null
+}

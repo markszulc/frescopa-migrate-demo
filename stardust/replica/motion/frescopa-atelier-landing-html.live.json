@@ -1,0 +1,974 @@
+{
+  "url": "https://markszulc.github.io/frescopa-atelier/landing.html",
+  "width": 1440,
+  "headerTimeline": [
+    {
+      "y": 0,
+      "cls": "fr-hdr",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 0,
+      "cls": "fr-hdr",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 1200,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 2400,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 3600,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 4800,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 6000,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 7200,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 6465,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 4965,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 2400,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 1200,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 800,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 500,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 300,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 200,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 150,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 120,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 90,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 60,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 30,
+      "cls": "fr-hdr is-scrolled",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 0,
+      "cls": "fr-hdr",
+      "position": "fixed",
+      "height": "75.1875px",
+      "transform": "none",
+      "transition": "background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    }
+  ],
+  "widgetSamples": [
+    {
+      "sel": ".fr-dna__btn",
+      "frames": [
+        {
+          "t": 17980.5,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 18190,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 18396.80000000447,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 18602.5,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        }
+      ]
+    },
+    {
+      "sel": "button[aria-label=\"Play the film\"]",
+      "frames": [
+        {
+          "t": 19621.30000000447,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 19827,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 20033.80000000447,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 20238.5,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        }
+      ]
+    },
+    {
+      "sel": ".fr-hdr__toggle",
+      "frames": [
+        {
+          "t": 21255.60000000149,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 21461,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 21664.80000000447,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 21870.30000000447,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        }
+      ]
+    }
+  ],
+  "hoverSamples": [
+    {
+      "sel": ".fr-btn",
+      "changed": [
+        "self.transform",
+        "self.color",
+        "self.background",
+        "self.boxShadow",
+        "span.fr-btn__arrow.transform",
+        "span.fr-btn__arrow.color"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "oklch(0.945 0.016 80)",
+          "background": "oklch(0.605 0.116 44)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1), color 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s cubic-bezier(0.22, 1, 0.36, 1)"
+        },
+        "subs": [
+          {
+            "el": "span.fr-btn__arrow",
+            "transform": "none",
+            "color": "oklch(0.945 0.016 80)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "transform 0.35s cubic-bezier(0.22, 1, 0.36, 1)"
+          }
+        ]
+      },
+      "after": {
+        "self": {
+          "transform": "matrix(1, 0, 0, 1, 0, -1.99972)",
+          "color": "oklab(0.515059 0.0827217 0.0694136)",
+          "background": "oklab(0.515012 0.0827329 0.0694226)",
+          "boxShadow": "oklab(0.3 0.0192836 0.0229813 / 0.0699903) 0px 3.99945px 13.9981px 0px, oklab(0.3 0.0192836 0.0229813 / 0.0799889) 0px 13.9981px 33.9953px 0px",
+          "opacity": "1",
+          "transition": "transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1), color 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s cubic-bezier(0.22, 1, 0.36, 1)"
+        },
+        "subs": [
+          {
+            "el": "span.fr-btn__arrow",
+            "transform": "matrix(1, 0, 0, 1, 2.99958, 0)",
+            "color": "oklab(0.515059 0.0827217 0.0694136)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "transform 0.35s cubic-bezier(0.22, 1, 0.36, 1)"
+          }
+        ]
+      }
+    },
+    {
+      "sel": ".fr-link",
+      "changed": [
+        "span.fr-link__arrow.transform"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "oklch(0.605 0.116 44)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "background-size 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.35s cubic-bezier(0.22, 1, 0.36, 1)"
+        },
+        "subs": [
+          {
+            "el": "span.fr-link__arrow",
+            "transform": "none",
+            "color": "oklch(0.605 0.116 44)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "transform 0.35s cubic-bezier(0.22, 1, 0.36, 1)"
+          }
+        ]
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "oklch(0.605 0.116 44)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "background-size 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.35s cubic-bezier(0.22, 1, 0.36, 1)"
+        },
+        "subs": [
+          {
+            "el": "span.fr-link__arrow",
+            "transform": "matrix(1, 0, 0, 1, 2.99851, 0)",
+            "color": "oklch(0.605 0.116 44)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "transform 0.35s cubic-bezier(0.22, 1, 0.36, 1)"
+          }
+        ]
+      }
+    },
+    {
+      "sel": ".fr-dna__btn",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "oklch(0.945 0.016 80)",
+          "background": "oklch(0.34 0.093 25)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "color 0.6s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.6s cubic-bezier(0.22, 1, 0.36, 1)"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "oklch(0.945 0.016 80)",
+          "background": "oklch(0.34 0.093 25)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "color 0.6s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.6s cubic-bezier(0.22, 1, 0.36, 1)"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": ".fr-hdr__nav a",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "oklch(0.262 0.021 52)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "oklch(0.262 0.021 52)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      }
+    }
+  ],
+  "media": {
+    "videos": [],
+    "idleClassMutations": [],
+    "idleClassMutationCount": 0
+  },
+  "events": {
+    "animations": [],
+    "transitions": [
+      {
+        "prop": "background-color",
+        "el": "div > div.sc-host > div > div.sc-host-x > header.fr-hdr.is-scrolled",
+        "y": 400,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "color",
+        "el": "div > div.sc-host > div > div.sc-host-x > header.fr-hdr.is-scrolled",
+        "y": 400,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "box-shadow",
+        "el": "div > div.sc-host > div > div.sc-host-x > header.fr-hdr.is-scrolled",
+        "y": 400,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.sc-host-x > header.fr-hdr.is-scrolled > div.fr-hdr__inner > a.fr-hdr__brand > img.fr-hdr__logo.fr-hdr__logo--dark",
+        "y": 400,
+        "dur": "0.6s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.sc-host-x > header.fr-hdr.is-scrolled > div.fr-hdr__inner > a.fr-hdr__brand > img.fr-hdr__logo.fr-hdr__logo--light",
+        "y": 400,
+        "dur": "0.6s"
+      },
+      {
+        "prop": "border-top-color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn.is-active",
+        "y": 6465,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "background-color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn.is-active",
+        "y": 6465,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "border-bottom-color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn.is-active",
+        "y": 6465,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "border-left-color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn.is-active",
+        "y": 6465,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn.is-active",
+        "y": 6465,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "border-right-color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn.is-active",
+        "y": 6465,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "border-top-color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn",
+        "y": 6465,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "background-color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn",
+        "y": 6465,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "border-bottom-color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn",
+        "y": 6465,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "border-left-color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn",
+        "y": 6465,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn",
+        "y": 6465,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "border-right-color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn",
+        "y": 6465,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "background-color",
+        "el": "div > div.sc-host > div > div.sc-host-x > header.fr-hdr",
+        "y": 0,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "color",
+        "el": "div > div.sc-host > div > div.sc-host-x > header.fr-hdr",
+        "y": 0,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "box-shadow",
+        "el": "div > div.sc-host > div > div.sc-host-x > header.fr-hdr",
+        "y": 0,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.sc-host-x > header.fr-hdr > div.fr-hdr__inner > a.fr-hdr__brand > img.fr-hdr__logo.fr-hdr__logo--dark",
+        "y": 0,
+        "dur": "0.6s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.sc-host-x > header.fr-hdr > div.fr-hdr__inner > a.fr-hdr__brand > img.fr-hdr__logo.fr-hdr__logo--light",
+        "y": 0,
+        "dur": "0.6s"
+      },
+      {
+        "prop": "background-color",
+        "el": "div > div.sc-host > div > div.sc-host-x > header.fr-hdr.is-scrolled",
+        "y": 3027,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "color",
+        "el": "div > div.sc-host > div > div.sc-host-x > header.fr-hdr.is-scrolled",
+        "y": 3027,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "box-shadow",
+        "el": "div > div.sc-host > div > div.sc-host-x > header.fr-hdr.is-scrolled",
+        "y": 3027,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.sc-host-x > header.fr-hdr.is-scrolled > div.fr-hdr__inner > a.fr-hdr__brand > img.fr-hdr__logo.fr-hdr__logo--dark",
+        "y": 3027,
+        "dur": "0.6s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.sc-host-x > header.fr-hdr.is-scrolled > div.fr-hdr__inner > a.fr-hdr__brand > img.fr-hdr__logo.fr-hdr__logo--light",
+        "y": 3027,
+        "dur": "0.6s"
+      },
+      {
+        "prop": "border-top-color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn",
+        "y": 3039,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "background-color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn",
+        "y": 3039,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "border-bottom-color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn",
+        "y": 3039,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "border-left-color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn",
+        "y": 3039,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn",
+        "y": 3039,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "border-right-color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn",
+        "y": 3039,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "border-top-color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn.is-active",
+        "y": 3039,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "background-color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn.is-active",
+        "y": 3039,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "border-bottom-color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn.is-active",
+        "y": 3039,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "border-left-color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn.is-active",
+        "y": 3039,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn.is-active",
+        "y": 3039,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "border-right-color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn.is-active",
+        "y": 3039,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "border-top-color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn",
+        "y": 3027,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "background-color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn",
+        "y": 3027,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "border-bottom-color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn",
+        "y": 3027,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "border-left-color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn",
+        "y": 3027,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn",
+        "y": 3027,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "border-right-color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn",
+        "y": 3027,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "border-top-color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn.is-active",
+        "y": 3027,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "background-color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn.is-active",
+        "y": 3027,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "border-bottom-color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn.is-active",
+        "y": 3027,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "border-left-color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn.is-active",
+        "y": 3027,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn.is-active",
+        "y": 3027,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "border-right-color",
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn.is-active",
+        "y": 3027,
+        "dur": "0.6s, 0.6s, 0.6s"
+      },
+      {
+        "prop": "transform",
+        "el": "div > div > div > div.sc-host-x > a.fr-btn.fr-btn--terracotta",
+        "y": 190,
+        "dur": "0.35s, 0.35s, 0.35s, 0.35s, 0.35s"
+      },
+      {
+        "prop": "background-color",
+        "el": "div > div > div > div.sc-host-x > a.fr-btn.fr-btn--terracotta",
+        "y": 190,
+        "dur": "0.35s, 0.35s, 0.35s, 0.35s, 0.35s"
+      },
+      {
+        "prop": "box-shadow",
+        "el": "div > div > div > div.sc-host-x > a.fr-btn.fr-btn--terracotta",
+        "y": 190,
+        "dur": "0.35s, 0.35s, 0.35s, 0.35s, 0.35s"
+      },
+      {
+        "prop": "color",
+        "el": "div > div > div > div.sc-host-x > a.fr-btn.fr-btn--terracotta",
+        "y": 190,
+        "dur": "0.35s, 0.35s, 0.35s, 0.35s, 0.35s"
+      },
+      {
+        "prop": "transform",
+        "el": "div > div > div.sc-host-x > a.fr-btn.fr-btn--terracotta > span.fr-btn__arrow",
+        "y": 190,
+        "dur": "0.35s"
+      },
+      {
+        "prop": "transform",
+        "el": "div > div > div > div.sc-host-x > a.fr-btn.fr-btn--terracotta",
+        "y": 2880,
+        "dur": "0.35s, 0.35s, 0.35s, 0.35s, 0.35s"
+      },
+      {
+        "prop": "background-color",
+        "el": "div > div > div > div.sc-host-x > a.fr-btn.fr-btn--terracotta",
+        "y": 2880,
+        "dur": "0.35s, 0.35s, 0.35s, 0.35s, 0.35s"
+      },
+      {
+        "prop": "box-shadow",
+        "el": "div > div > div > div.sc-host-x > a.fr-btn.fr-btn--terracotta",
+        "y": 2880,
+        "dur": "0.35s, 0.35s, 0.35s, 0.35s, 0.35s"
+      },
+      {
+        "prop": "color",
+        "el": "div > div > div > div.sc-host-x > a.fr-btn.fr-btn--terracotta",
+        "y": 2880,
+        "dur": "0.35s, 0.35s, 0.35s, 0.35s, 0.35s"
+      },
+      {
+        "prop": "transform",
+        "el": "div > div > div.sc-host-x > a.fr-btn.fr-btn--terracotta > span.fr-btn__arrow",
+        "y": 2880,
+        "dur": "0.35s"
+      },
+      {
+        "prop": "transform",
+        "el": "div > div > div.sc-host-x > a.fr-link > span.fr-link__arrow",
+        "y": 2880,
+        "dur": "0.35s"
+      },
+      {
+        "prop": "background-size",
+        "el": "div > div > div > div.sc-host-x > a.fr-link",
+        "y": 2880,
+        "dur": "0.6s, 0.35s"
+      },
+      {
+        "prop": "transform",
+        "el": "div > div > div.sc-host-x > a.fr-link > span.fr-link__arrow",
+        "y": 3027,
+        "dur": "0.35s"
+      },
+      {
+        "prop": "background-size",
+        "el": "div > div > div > div.sc-host-x > a.fr-link",
+        "y": 3027,
+        "dur": "0.6s, 0.35s"
+      }
+    ],
+    "classMutations": [
+      {
+        "added": [
+          "is-scrolled"
+        ],
+        "el": "div > div.sc-host > div > div.sc-host-x > header.fr-hdr.is-scrolled",
+        "y": 400
+      },
+      {
+        "added": [
+          "is-active"
+        ],
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn.is-active",
+        "y": 6465
+      },
+      {
+        "added": [
+          "is-scrolled"
+        ],
+        "el": "div > div.sc-host > div > div.sc-host-x > header.fr-hdr.is-scrolled",
+        "y": 3027
+      },
+      {
+        "added": [
+          "is-active"
+        ],
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn.is-active",
+        "y": 3039
+      },
+      {
+        "added": [
+          "is-active"
+        ],
+        "el": "div > div.sc-host-x > div.fr-dna > div.fr-dna__controls > button.fr-dna__btn.is-active",
+        "y": 3027
+      },
+      {
+        "added": [
+          "is-open"
+        ],
+        "el": "div > div.sc-host-x > header.fr-hdr.is-scrolled.nav-is-open > div.fr-hdr__inner > nav.fr-hdr__nav.is-open",
+        "y": 3750
+      },
+      {
+        "added": [
+          "nav-is-open"
+        ],
+        "el": "div > div.sc-host > div > div.sc-host-x > header.fr-hdr.is-scrolled.nav-is-open",
+        "y": 3750
+      },
+      {
+        "added": [
+          "fr-nav-open"
+        ],
+        "el": "html.fr-nav-open",
+        "y": 3750
+      }
+    ]
+  }
+}

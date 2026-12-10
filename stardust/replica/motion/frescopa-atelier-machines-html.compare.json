@@ -1,0 +1,117 @@
+{
+  "live": "stardust/replica/motion/frescopa-atelier-machines-html.live.json",
+  "build": "stardust/replica/motion/frescopa-atelier-machines-html.proto.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 3,
+  "counts": {
+    "behaviors": 14,
+    "parity": 6,
+    "missing": 3,
+    "extra": 0,
+    "tolerance": 0,
+    "dead": 4,
+    "advisory": 1
+  },
+  "verdicts": [
+    {
+      "cls": "header",
+      "name": "scroll-morph",
+      "state": "dead",
+      "note": "header static across the scroll traversal on both sides",
+      "line": "motion header scroll-morph: dead on live — not required (header static across the scroll traversal on both sides)"
+    },
+    {
+      "cls": "widget",
+      "name": "section:nth-of-type(2) button:nth-of-type(3)",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget section:nth-of-type(2) button:nth-of-type(3): dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "hover",
+      "name": "section article",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover section article: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": "section:nth-of-type(2) button",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover section:nth-of-type(2) button: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": "section article a",
+      "state": "missing",
+      "note": "no hover diff on build; live changes span.transform; 600ms",
+      "line": "motion hover section article a: MISSING on build (no hover diff on build; live changes span.transform; 600ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "background-color",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 250ms",
+      "line": "motion transition background-color: parity (2 event(s) on live, 2 on build, 250ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "background-size",
+      "state": "missing",
+      "note": "1 event(s) on live, 600ms",
+      "line": "motion transition background-size: MISSING on build (1 event(s) on live, 600ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-bottom-color",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 250ms",
+      "line": "motion transition border-bottom-color: parity (2 event(s) on live, 2 on build, 250ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-left-color",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 250ms",
+      "line": "motion transition border-left-color: parity (2 event(s) on live, 2 on build, 250ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-right-color",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 250ms",
+      "line": "motion transition border-right-color: parity (2 event(s) on live, 2 on build, 250ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-top-color",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 250ms",
+      "line": "motion transition border-top-color: parity (2 event(s) on live, 2 on build, 250ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "color",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 250ms",
+      "line": "motion transition color: parity (2 event(s) on live, 2 on build, 250ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "transform",
+      "state": "missing",
+      "note": "1 event(s) on live, 350ms",
+      "line": "motion transition transform: MISSING on build (1 event(s) on live, 350ms)"
+    },
+    {
+      "cls": "class",
+      "name": "is-active",
+      "state": "advisory",
+      "note": "added 1× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-active: extra on build — advisory (added 1× on build, never on live — check it drives no invented behavior)"
+    }
+  ]
+}

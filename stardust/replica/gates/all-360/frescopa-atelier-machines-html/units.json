@@ -1,0 +1,2243 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-10T05:03:27.456Z",
+  "tol": 4,
+  "n": 5,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://markszulc.github.io/frescopa-atelier/machines.html",
+  "at": "2026-12-10T00:19:40.427Z",
+  "docH": 6543
+ },
+ "eds": {
+  "url": "https://main--bc0af512--aemcoder.aem.live/frescopa-atelier/machines",
+  "at": "2026-12-10T05:03:27.347Z",
+  "docH": 6543
+ },
+ "results": [
+  {
+   "sel": ".fr-ftr__cols > .fr-ftr__col=.footer-cols > .footer-col",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.fr-ftr__inner > nav.fr-ftr__cols > div.fr-ftr__col"
+     },
+     "eds": {
+      "path": "div.footer-inner > nav.footer-cols > div.footer-col"
+     },
+     "rows": [
+      {
+       "key": "heading:shop",
+       "role": "heading",
+       "text": "shop",
+       "edsText": "shop",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 148,
+        "h": 13
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 148,
+        "h": 13,
+        "sel": "h3#shop",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/13/500",
+        "eds": "12/13/500"
+       }
+      },
+      {
+       "key": "link:coffee",
+       "role": "link",
+       "text": "coffee",
+       "edsText": "coffee",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 29,
+        "w": 148,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 29,
+        "w": 148,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      },
+      {
+       "key": "link:tea",
+       "role": "link",
+       "text": "tea",
+       "edsText": "tea",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 65,
+        "w": 148,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 65,
+        "w": 148,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      },
+      {
+       "key": "link:cold-pressed juice",
+       "role": "link",
+       "text": "cold-pressed juice",
+       "edsText": "cold-pressed juice",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 101,
+        "w": 148,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 101,
+        "w": 148,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      },
+      {
+       "key": "link:machines",
+       "role": "link",
+       "text": "machines",
+       "edsText": "machines",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 138,
+        "w": 148,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 138,
+        "w": 148,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      },
+      {
+       "key": "link:accessories",
+       "role": "link",
+       "text": "accessories",
+       "edsText": "accessories",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 174,
+        "w": 148,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 174,
+        "w": 148,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 5935,
+       "w": 148,
+       "h": 210
+      },
+      "eds": {
+       "x": 20,
+       "y": 5935,
+       "w": 148,
+       "h": 210
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.fr-ftr__inner > nav.fr-ftr__cols > div.fr-ftr__col"
+     },
+     "eds": {
+      "path": "div.footer-inner > nav.footer-cols > div.footer-col"
+     },
+     "rows": [
+      {
+       "key": "heading:company",
+       "role": "heading",
+       "text": "company",
+       "edsText": "company",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 148,
+        "h": 13
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 148,
+        "h": 13,
+        "sel": "h3#company",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/13/500",
+        "eds": "12/13/500"
+       }
+      },
+      {
+       "key": "link:our story",
+       "role": "link",
+       "text": "our story",
+       "edsText": "our story",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 29,
+        "w": 148,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 29,
+        "w": 148,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      },
+      {
+       "key": "link:sustainability",
+       "role": "link",
+       "text": "sustainability",
+       "edsText": "sustainability",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 65,
+        "w": 148,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 65,
+        "w": 148,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      },
+      {
+       "key": "link:fréscopa café",
+       "role": "link",
+       "text": "fréscopa café",
+       "edsText": "fréscopa café",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 101,
+        "w": 148,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 101,
+        "w": 148,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      },
+      {
+       "key": "link:careers",
+       "role": "link",
+       "text": "careers",
+       "edsText": "careers",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 138,
+        "w": 148,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 138,
+        "w": 148,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 192,
+       "y": 5935,
+       "w": 148,
+       "h": 210
+      },
+      "eds": {
+       "x": 192,
+       "y": 5935,
+       "w": 148,
+       "h": 210
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.fr-ftr__inner > nav.fr-ftr__cols > div.fr-ftr__col"
+     },
+     "eds": {
+      "path": "div.footer-inner > nav.footer-cols > div.footer-col"
+     },
+     "rows": [
+      {
+       "key": "heading:support",
+       "role": "heading",
+       "text": "support",
+       "edsText": "support",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 148,
+        "h": 13
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 148,
+        "h": 13,
+        "sel": "h3#support",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/13/500",
+        "eds": "12/13/500"
+       }
+      },
+      {
+       "key": "link:contact us",
+       "role": "link",
+       "text": "contact us",
+       "edsText": "contact us",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 29,
+        "w": 148,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 29,
+        "w": 148,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      },
+      {
+       "key": "link:delivery & returns",
+       "role": "link",
+       "text": "delivery & returns",
+       "edsText": "delivery & returns",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 65,
+        "w": 148,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 65,
+        "w": 148,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      },
+      {
+       "key": "link:register your atelier",
+       "role": "link",
+       "text": "register your atelier",
+       "edsText": "register your atelier",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 101,
+        "w": 148,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 101,
+        "w": 148,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      },
+      {
+       "key": "link:help centre",
+       "role": "link",
+       "text": "help centre",
+       "edsText": "help centre",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 138,
+        "w": 148,
+        "h": 36
+       },
+       "eds": {
+        "x": 0,
+        "y": 138,
+        "w": 148,
+        "h": 36,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/25/400",
+        "eds": "15/25/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 6168,
+       "w": 148,
+       "h": 174
+      },
+      "eds": {
+       "x": 20,
+       "y": 6168,
+       "w": 148,
+       "h": 174
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "section:nth-of-type(2) button=.chip-filter-bar li",
+   "family": null,
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "section > div > button"
+     },
+     "eds": {
+      "path": "div.chip-filter-bar > ul > li"
+     },
+     "rows": [
+      {
+       "key": "text:all machines",
+       "role": "text",
+       "text": "all machines",
+       "edsText": "all machines",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 11,
+        "w": 82,
+        "h": 18
+       },
+       "eds": {
+        "x": 19,
+        "y": 11,
+        "w": 82,
+        "h": 18,
+        "sel": "span.chip-filter-label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/23/500",
+        "eds": "14/23/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 407,
+       "w": 119,
+       "h": 41
+      },
+      "eds": {
+       "x": 20,
+       "y": 407,
+       "w": 119,
+       "h": 41
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "section > div > button"
+     },
+     "eds": {
+      "path": "div.chip-filter-bar > ul > li"
+     },
+     "rows": [
+      {
+       "key": "text:bean-to-cup",
+       "role": "text",
+       "text": "bean-to-cup",
+       "edsText": "bean-to-cup",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 11,
+        "w": 79,
+        "h": 18
+       },
+       "eds": {
+        "x": 19,
+        "y": 11,
+        "w": 79,
+        "h": 18,
+        "sel": "span.chip-filter-label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/23/500",
+        "eds": "14/23/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 149,
+       "y": 407,
+       "w": 116,
+       "h": 41
+      },
+      "eds": {
+       "x": 149,
+       "y": 407,
+       "w": 116,
+       "h": 41
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "section > div > button"
+     },
+     "eds": {
+      "path": "div.chip-filter-bar > ul > li"
+     },
+     "rows": [
+      {
+       "key": "text:espresso",
+       "role": "text",
+       "text": "espresso",
+       "edsText": "espresso",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 11,
+        "w": 59,
+        "h": 18
+       },
+       "eds": {
+        "x": 19,
+        "y": 11,
+        "w": 59,
+        "h": 18,
+        "sel": "span.chip-filter-label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/23/500",
+        "eds": "14/23/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 458,
+       "w": 96,
+       "h": 41
+      },
+      "eds": {
+       "x": 20,
+       "y": 458,
+       "w": 96,
+       "h": 41
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "section > div > button"
+     },
+     "eds": {
+      "path": "div.chip-filter-bar > ul > li"
+     },
+     "rows": [
+      {
+       "key": "text:filter",
+       "role": "text",
+       "text": "filter",
+       "edsText": "filter",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 11,
+        "w": 34,
+        "h": 18
+       },
+       "eds": {
+        "x": 19,
+        "y": 11,
+        "w": 34,
+        "h": 18,
+        "sel": "span.chip-filter-label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/23/500",
+        "eds": "14/23/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 126,
+       "y": 458,
+       "w": 71,
+       "h": 41
+      },
+      "eds": {
+       "x": 126,
+       "y": 458,
+       "w": 71,
+       "h": 41
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "section > div > button"
+     },
+     "eds": {
+      "path": "div.chip-filter-bar > ul > li"
+     },
+     "rows": [
+      {
+       "key": "text:cold brew",
+       "role": "text",
+       "text": "cold brew",
+       "edsText": "cold brew",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 11,
+        "w": 67,
+        "h": 18
+       },
+       "eds": {
+        "x": 19,
+        "y": 11,
+        "w": 67,
+        "h": 18,
+        "sel": "span.chip-filter-label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/23/500",
+        "eds": "14/23/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 206,
+       "y": 458,
+       "w": 104,
+       "h": 41
+      },
+      "eds": {
+       "x": 206,
+       "y": 458,
+       "w": 104,
+       "h": 41
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "section:nth-of-type(4) article=.product-family-grid > .product-family-card",
+   "family": null,
+   "required": true,
+   "originMatches": 2,
+   "edsMatches": 2,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div > div > article"
+     },
+     "eds": {
+      "path": "div.product-family.block > div.product-family-grid > article.product-family-machine.product-family-card"
+     },
+     "rows": [
+      {
+       "key": "box:div#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 239
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 239,
+        "sel": "div.product-family-media",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "box:div.frame#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 239
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 239,
+        "sel": "div.product-family-slot",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/17/400",
+        "eds": "13/17/400"
+       }
+      },
+      {
+       "key": "box:div.ring#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 239
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 239,
+        "sel": "div.product-family-slot-ring",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/17/400",
+        "eds": "13/17/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 146,
+        "y": 95,
+        "w": 28,
+        "h": 28
+       },
+       "eds": {
+        "x": 146,
+        "y": 95,
+        "w": 28,
+        "h": 28,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/17/400",
+        "eds": "13/17/400"
+       }
+      },
+      {
+       "key": "text:the barista",
+       "role": "text",
+       "text": "the barista",
+       "edsText": "the barista",
+       "byPosition": false,
+       "origin": {
+        "x": 127,
+        "y": 129,
+        "w": 66,
+        "h": 17
+       },
+       "eds": {
+        "x": 127,
+        "y": 129,
+        "w": 66,
+        "h": 17,
+        "sel": "span.product-family-slot-caption",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/17/500",
+        "eds": "13/17/500"
+       }
+      },
+      {
+       "key": "text:espresso",
+       "role": "text",
+       "text": "espresso",
+       "edsText": "espresso",
+       "byPosition": false,
+       "origin": {
+        "x": 23,
+        "y": 261,
+        "w": 62,
+        "h": 14
+       },
+       "eds": {
+        "x": 23,
+        "y": 261,
+        "w": 62,
+        "h": 14,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/18/400",
+        "eds": "11/18/400"
+       }
+      },
+      {
+       "key": "heading:the barista",
+       "role": "heading",
+       "text": "the barista",
+       "edsText": "the barista",
+       "byPosition": false,
+       "origin": {
+        "x": 23,
+        "y": 286,
+        "w": 273,
+        "h": 28
+       },
+       "eds": {
+        "x": 23,
+        "y": 286,
+        "w": 273,
+        "h": 28,
+        "sel": "h3#the-barista",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/28/700",
+        "eds": "24/28/700"
+       }
+      },
+      {
+       "key": "text:a hands-on machine for the morning ritua",
+       "role": "text",
+       "text": "a hands-on machine for the morning ritualist.",
+       "edsText": "a hands-on machine for the morning ritualist.",
+       "byPosition": false,
+       "origin": {
+        "x": 23,
+        "y": 323,
+        "w": 185,
+        "h": 43
+       },
+       "eds": {
+        "x": 23,
+        "y": 323,
+        "w": 185,
+        "h": 43,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/23/400",
+        "eds": "15/23/400"
+       }
+      },
+      {
+       "key": "box:div#2",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 23,
+        "y": 387,
+        "w": 273,
+        "h": 48
+       },
+       "eds": {
+        "x": 23,
+        "y": 387,
+        "w": 273,
+        "h": 48,
+        "sel": "div.product-family-foot",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "text:$899",
+       "role": "text",
+       "text": "$899",
+       "edsText": "$899",
+       "byPosition": false,
+       "origin": {
+        "x": 23,
+        "y": 406,
+        "w": 50,
+        "h": 25
+       },
+       "eds": {
+        "x": 23,
+        "y": 406,
+        "w": 50,
+        "h": 25,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/32/700",
+        "eds": "20/32/700"
+       }
+      },
+      {
+       "key": "link:join the list →",
+       "role": "link",
+       "text": "join the list →",
+       "edsText": "join the list →",
+       "byPosition": false,
+       "origin": {
+        "x": 206,
+        "y": 407,
+        "w": 91,
+        "h": 24
+       },
+       "eds": {
+        "x": 205,
+        "y": 407,
+        "w": 91,
+        "h": 24,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/600",
+        "eds": "14/22/600"
+       }
+      },
+      {
+       "key": "text:join the list",
+       "role": "text",
+       "text": "join the list",
+       "edsText": "join the list",
+       "byPosition": false,
+       "origin": {
+        "x": 206,
+        "y": 407,
+        "w": 71,
+        "h": 22
+       },
+       "eds": {
+        "x": 205,
+        "y": 407,
+        "w": 71,
+        "h": 22,
+        "sel": "span.product-family-action-label",
+        "role": "text"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/600",
+        "eds": "14/22/600"
+       }
+      },
+      {
+       "key": "text:→",
+       "role": "text",
+       "text": "→",
+       "edsText": "→",
+       "byPosition": false,
+       "origin": {
+        "x": 283,
+        "y": 407,
+        "w": 14,
+        "h": 22
+       },
+       "eds": {
+        "x": 283,
+        "y": 407,
+        "w": 14,
+        "h": 22,
+        "sel": "span.arrow",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/600",
+        "eds": "14/22/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 2571,
+       "w": 320,
+       "h": 458
+      },
+      "eds": {
+       "x": 20,
+       "y": 2571,
+       "w": 320,
+       "h": 458
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 13,
+      "within": 13,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div > div > article"
+     },
+     "eds": {
+      "path": "div.product-family.block > div.product-family-grid > article.product-family-machine.product-family-card"
+     },
+     "rows": [
+      {
+       "key": "box:div#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 239
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 239,
+        "sel": "div.product-family-media",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "box:div.frame#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 239
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 239,
+        "sel": "div.product-family-slot",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/17/400",
+        "eds": "13/17/400"
+       }
+      },
+      {
+       "key": "box:div.ring#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 239
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 239,
+        "sel": "div.product-family-slot-ring",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/17/400",
+        "eds": "13/17/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 146,
+        "y": 95,
+        "w": 28,
+        "h": 28
+       },
+       "eds": {
+        "x": 146,
+        "y": 95,
+        "w": 28,
+        "h": 28,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/17/400",
+        "eds": "13/17/400"
+       }
+      },
+      {
+       "key": "text:the everyday",
+       "role": "text",
+       "text": "the everyday",
+       "edsText": "the everyday",
+       "byPosition": false,
+       "origin": {
+        "x": 122,
+        "y": 129,
+        "w": 75,
+        "h": 17
+       },
+       "eds": {
+        "x": 122,
+        "y": 129,
+        "w": 75,
+        "h": 17,
+        "sel": "span.product-family-slot-caption",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/17/500",
+        "eds": "13/17/500"
+       }
+      },
+      {
+       "key": "text:espresso",
+       "role": "text",
+       "text": "espresso",
+       "edsText": "espresso",
+       "byPosition": false,
+       "origin": {
+        "x": 23,
+        "y": 261,
+        "w": 62,
+        "h": 14
+       },
+       "eds": {
+        "x": 23,
+        "y": 261,
+        "w": 62,
+        "h": 14,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/18/400",
+        "eds": "11/18/400"
+       }
+      },
+      {
+       "key": "heading:the everyday",
+       "role": "heading",
+       "text": "the everyday",
+       "edsText": "the everyday",
+       "byPosition": false,
+       "origin": {
+        "x": 23,
+        "y": 286,
+        "w": 273,
+        "h": 28
+       },
+       "eds": {
+        "x": 23,
+        "y": 286,
+        "w": 273,
+        "h": 28,
+        "sel": "h3#the-everyday",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/28/700",
+        "eds": "24/28/700"
+       }
+      },
+      {
+       "key": "text:honest espresso, every single morning.",
+       "role": "text",
+       "text": "honest espresso, every single morning.",
+       "edsText": "honest espresso, every single morning.",
+       "byPosition": false,
+       "origin": {
+        "x": 23,
+        "y": 323,
+        "w": 262,
+        "h": 20
+       },
+       "eds": {
+        "x": 23,
+        "y": 323,
+        "w": 262,
+        "h": 20,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/23/400",
+        "eds": "15/23/400"
+       }
+      },
+      {
+       "key": "box:div#2",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 23,
+        "y": 364,
+        "w": 273,
+        "h": 48
+       },
+       "eds": {
+        "x": 23,
+        "y": 364,
+        "w": 273,
+        "h": 48,
+        "sel": "div.product-family-foot",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/28/400",
+        "eds": "17/28/400"
+       }
+      },
+      {
+       "key": "text:$499",
+       "role": "text",
+       "text": "$499",
+       "edsText": "$499",
+       "byPosition": false,
+       "origin": {
+        "x": 23,
+        "y": 382,
+        "w": 50,
+        "h": 25
+       },
+       "eds": {
+        "x": 23,
+        "y": 382,
+        "w": 50,
+        "h": 25,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/32/700",
+        "eds": "20/32/700"
+       }
+      },
+      {
+       "key": "link:join the list →",
+       "role": "link",
+       "text": "join the list →",
+       "edsText": "join the list →",
+       "byPosition": false,
+       "origin": {
+        "x": 206,
+        "y": 384,
+        "w": 91,
+        "h": 24
+       },
+       "eds": {
+        "x": 205,
+        "y": 384,
+        "w": 91,
+        "h": 24,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/600",
+        "eds": "14/22/600"
+       }
+      },
+      {
+       "key": "text:join the list",
+       "role": "text",
+       "text": "join the list",
+       "edsText": "join the list",
+       "byPosition": false,
+       "origin": {
+        "x": 206,
+        "y": 384,
+        "w": 71,
+        "h": 22
+       },
+       "eds": {
+        "x": 205,
+        "y": 384,
+        "w": 71,
+        "h": 22,
+        "sel": "span.product-family-action-label",
+        "role": "text"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/600",
+        "eds": "14/22/600"
+       }
+      },
+      {
+       "key": "text:→",
+       "role": "text",
+       "text": "→",
+       "edsText": "→",
+       "byPosition": false,
+       "origin": {
+        "x": 283,
+        "y": 384,
+        "w": 14,
+        "h": 22
+       },
+       "eds": {
+        "x": 283,
+        "y": 384,
+        "w": 14,
+        "h": 22,
+        "sel": "span.arrow",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/600",
+        "eds": "14/22/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 3058,
+       "w": 320,
+       "h": 435
+      },
+      "eds": {
+       "x": 20,
+       "y": 3058,
+       "w": 320,
+       "h": 435
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 13,
+      "within": 13,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "section:nth-of-type(3) article li=.product-family-points li",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div > ul > li"
+     },
+     "eds": {
+      "path": "div.product-family-points > ul > li"
+     },
+     "rows": [
+      {
+       "key": "text:→",
+       "role": "text",
+       "text": "→",
+       "edsText": "→",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 24,
+        "sel": "span.product-family-point-arrow",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "text:learns your taste cup by cup, no dialing",
+       "role": "text",
+       "text": "learns your taste cup by cup, no dialing-in",
+       "edsText": "learns your taste cup by cup, no dialing-in",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 1,
+        "w": 229,
+        "h": 45
+       },
+       "eds": {
+        "x": 26,
+        "y": 1,
+        "w": 229,
+        "h": 45,
+        "sel": "span.product-family-point-run",
+        "role": "text"
+       },
+       "dx": 1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 47,
+       "y": 1507,
+       "w": 269,
+       "h": 47
+      },
+      "eds": {
+       "x": 47,
+       "y": 1507,
+       "w": 269,
+       "h": 47
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div > ul > li"
+     },
+     "eds": {
+      "path": "div.product-family-points > ul > li"
+     },
+     "rows": [
+      {
+       "key": "text:→",
+       "role": "text",
+       "text": "→",
+       "edsText": "→",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 24,
+        "sel": "span.product-family-point-arrow",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "text:reads your calendar and mood to pace the",
+       "role": "text",
+       "text": "reads your calendar and mood to pace the morning",
+       "edsText": "reads your calendar and mood to pace the morning",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 1,
+        "w": 237,
+        "h": 45
+       },
+       "eds": {
+        "x": 26,
+        "y": 1,
+        "w": 237,
+        "h": 45,
+        "sel": "span.product-family-point-run",
+        "role": "text"
+       },
+       "dx": 1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 47,
+       "y": 1563,
+       "w": 269,
+       "h": 47
+      },
+      "eds": {
+       "x": 47,
+       "y": 1563,
+       "w": 269,
+       "h": 47
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div > ul > li"
+     },
+     "eds": {
+      "path": "div.product-family-points > ul > li"
+     },
+     "rows": [
+      {
+       "key": "text:→",
+       "role": "text",
+       "text": "→",
+       "edsText": "→",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 24,
+        "sel": "span.product-family-point-arrow",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "text:reorders beans before you run out",
+       "role": "text",
+       "text": "reorders beans before you run out",
+       "edsText": "reorders beans before you run out",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 1,
+        "w": 217,
+        "h": 45
+       },
+       "eds": {
+        "x": 26,
+        "y": 1,
+        "w": 217,
+        "h": 45,
+        "sel": "span.product-family-point-run",
+        "role": "text"
+       },
+       "dx": 1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 47,
+       "y": 1618,
+       "w": 269,
+       "h": 47
+      },
+      "eds": {
+       "x": 47,
+       "y": 1618,
+       "w": 269,
+       "h": 47
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 13,
+  "within": 53,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

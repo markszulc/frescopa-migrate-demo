@@ -1,0 +1,166 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "flavour-dna",
+  "title": "Flavour dna",
+  "properties": [
+    {
+      "name": "eyebrow",
+      "type": "text",
+      "part": "eyebrow"
+    },
+    {
+      "name": "heading",
+      "type": "text",
+      "required": true,
+      "part": "heading"
+    },
+    {
+      "name": "body",
+      "type": "text",
+      "part": "lede"
+    },
+    {
+      "name": "points",
+      "type": "list",
+      "part": "points",
+      "of": [
+        {
+          "name": "point",
+          "type": "richtext",
+          "description": "<strong>label</strong> text"
+        }
+      ]
+    },
+    {
+      "name": "axes",
+      "type": "list",
+      "part": "radar",
+      "of": [
+        {
+          "name": "axis",
+          "type": "text"
+        }
+      ],
+      "description": "radar: six axis names"
+    },
+    {
+      "name": "profiles",
+      "type": "list",
+      "part": "control",
+      "of": [
+        {
+          "name": "label",
+          "type": "text",
+          "part": "control"
+        },
+        {
+          "name": "readout",
+          "type": "richtext",
+          "part": "readout"
+        },
+        {
+          "name": "values",
+          "type": "text",
+          "description": "six numbers 0–1"
+        }
+      ],
+      "description": "radar: one row per profile"
+    },
+    {
+      "name": "days",
+      "type": "list",
+      "part": "day",
+      "of": [
+        {
+          "name": "day",
+          "type": "number",
+          "part": "day"
+        },
+        {
+          "name": "brew",
+          "type": "richtext",
+          "part": "brew",
+          "description": "tag p + heading + note p; empty = muted day"
+        },
+        {
+          "name": "state",
+          "type": "select",
+          "options": [
+            "active"
+          ]
+        }
+      ],
+      "description": "calendar: month | year row, weekday list, one row per day"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "copy",
+      "selector": ".flavour-dna-copy"
+    },
+    {
+      "part": "eyebrow",
+      "selector": ".flavour-dna-eyebrow"
+    },
+    {
+      "part": "heading",
+      "selector": ".flavour-dna-heading"
+    },
+    {
+      "part": "lede",
+      "selector": ".flavour-dna-lede"
+    },
+    {
+      "part": "points",
+      "selector": ".flavour-dna-points"
+    },
+    {
+      "part": "viz",
+      "selector": ".flavour-dna-viz"
+    },
+    {
+      "part": "radar",
+      "selector": ".dna-chart"
+    },
+    {
+      "part": "readout",
+      "selector": ".dna-readout-item",
+      "repeats": true
+    },
+    {
+      "part": "control",
+      "selector": ".dna-btn",
+      "repeats": true
+    },
+    {
+      "part": "calendar",
+      "selector": ".cal-panel"
+    },
+    {
+      "part": "day",
+      "selector": ".cal-day",
+      "repeats": true
+    },
+    {
+      "part": "brew",
+      "selector": ".brew-item",
+      "repeats": true
+    }
+  ],
+  "looks": [
+    {
+      "name": "default",
+      "description": "flavour radar that morphs between profiles, 3 s autocycle"
+    },
+    {
+      "name": "calendar",
+      "class": "calendar",
+      "description": "mood calendar: day select + brew readout, 3 s autocycle"
+    },
+    {
+      "name": "paired",
+      "class": "paired",
+      "description": "landing split: two columns at every width, no reveal, text link under the lede"
+    }
+  ]
+}

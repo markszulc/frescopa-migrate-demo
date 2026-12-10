@@ -1,0 +1,58 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "page-intro",
+  "title": "Page intro",
+  "properties": [
+    {
+      "name": "eyebrow",
+      "type": "text",
+      "part": "eyebrow",
+      "description": "short text before the heading"
+    },
+    {
+      "name": "heading",
+      "type": "text",
+      "required": true,
+      "part": "title",
+      "description": "the page h1"
+    },
+    {
+      "name": "lede",
+      "type": "text",
+      "part": "lede",
+      "description": "paragraphs after the heading"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "inner",
+      "selector": ".page-intro-inner"
+    },
+    {
+      "part": "eyebrow",
+      "selector": ".page-intro-eyebrow"
+    },
+    {
+      "part": "title",
+      "selector": ".page-intro-title"
+    },
+    {
+      "part": "lede",
+      "selector": ".page-intro-lede"
+    }
+  ],
+  "looks": [
+    {
+      "name": "default",
+      "description": "paper-2 band under the fixed solid header; lede held to 54ch"
+    },
+    {
+      "name": "narrow",
+      "description": "title held to 18ch, lede to 56ch (beverages)"
+    },
+    {
+      "name": "crumbs",
+      "description": "the eyebrow slot holds an authored breadcrumb list (flex, mono 0.72rem uppercase, ink-soft; last item ink; a presentational aria-hidden \"/\" drawn before each later item); title 1rem below; lede held to 52ch (machines)"
+    }
+  ]
+}

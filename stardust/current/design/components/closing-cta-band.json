@@ -1,0 +1,24 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "closing-cta-band",
+  "title": "Closing cta band",
+  "properties": [
+    {
+      "name": "eyebrow",
+      "type": "text"
+    },
+    {
+      "name": "heading",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "body",
+      "type": "text"
+    },
+    {
+      "name": "ctas",
+      "type": "text"
+    }
+  ]
+}

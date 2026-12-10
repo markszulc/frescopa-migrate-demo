@@ -1,0 +1,97 @@
+{
+  "slug": "frescopa-atelier-landing-html",
+  "type": "program",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "photo-hero",
+    "closing-cta-band",
+    "flavour-dna"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "lp-hero",
+    "lp-sec",
+    "lp-sec",
+    "lp-sec",
+    "lp-sec",
+    "lp-quote",
+    "lp-sec",
+    "lp-sec",
+    "lp-sec",
+    "lp-close"
+  ],
+  "canonShas": {
+    "header": "9f62227cdd40",
+    "footer": "1e269c1363e2",
+    "css": "122fd378525b"
+  },
+  "deviations": [],
+  "migrationDecisions": [
+    {
+      "kind": "main-wrapper",
+      "note": "render input wraps the gated prototype sections in <main style=display:contents> (source has no <main>); prototype untouched"
+    }
+  ],
+  "metadata": {
+    "title": "Every morning, perfected.",
+    "description": null,
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Every morning, perfected.",
+    "url": "https://markszulc.github.io/frescopa-atelier/landing.html"
+  },
+  "migratedAt": "2026-12-10T00:52:32Z",
+  "designSha": "49ef1fad6a28",
+  "migrationJsonSha": "cd0228fe1b83",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "6fd53453c5bd",
+  "sourceProposedSha": "7b7542eab801",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [],
+  "gateEvidence": {},
+  "contentDeviations": [],
+  "assetsBundled": 7,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "index.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "atelier.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "atelier.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "atelier.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "atelier.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "atelier.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "atelier.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "frescopa-atelier/landing.html",
+  "outputPathDefault": null,
+  "sidecar": "frescopa-atelier/landing._meta.json",
+  "driverVersion": "1"
+}

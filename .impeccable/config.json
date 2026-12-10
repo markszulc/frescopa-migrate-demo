@@ -1,0 +1,20 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "hanken-grotesk-fallback",
+        "createdAt": "2026-12-10T01:04:57.181Z",
+        "reason": "stardust deploy step 4: metric-matched local fallback face for the brand font, not a new typeface"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "schibsted-grotesk-fallback",
+        "createdAt": "2026-12-10T01:04:57.190Z",
+        "reason": "stardust deploy step 4: metric-matched local fallback face for the brand font, not a new typeface"
+      }
+    ]
+  }
+}

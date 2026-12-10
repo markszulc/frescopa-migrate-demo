@@ -1,0 +1,27 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://markszulc.github.io/frescopa-atelier/",
+  "width": 360,
+  "vh": 900,
+  "height": 8972,
+  "chunks": 10,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 2,
+    "intervals": 0,
+    "chains": 2,
+    "delays": [
+      3000
+    ]
+  },
+  "at": "2026-12-09T23:40:18.717Z"
+}

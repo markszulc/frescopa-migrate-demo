@@ -1,0 +1,20 @@
+[live-session] waiting to pace live navigations to markszulc.github.io (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 708 ms
+
+Content diff @ 360px (profile "generic", roots: .sc-host, header, footer)
+root ".sc-host"
+  source: 58 text nodes — 4 headings, 4 eyebrows, 25 CTAs, 25 body; 8 img
+  build: 58 text nodes — 11 headings, 2 eyebrows, 27 CTAs, 18 body; 8 img
+  editable texts (outermost h*/p/ul/ol): source 21 / build 21
+  attributes (placeholder/aria-label/title): source 13 / build 13; icons: source 6 / build 6
+  accepted (invisible, nothing lost): 7 ROLE UPGRADE body → heading — "How the Atelier learns your taste", "In praise of the slow pour", "A morning in our SoHo café", "Single origin, explained" …
+root "header": absent on both sides (no <header> / [role="banner"] outside the main root(s)) — not compared
+root "footer": absent on both sides (no <footer> / [role="contentinfo"] outside the main root(s)) — not compared
+
+Findings: 6 (4 structural 🔴)
+Tiers: looks-same 🔴 4 · nothing-lost 🟡 0 · accepted 🟢 7 (owner 0, auto 7) · advisory 2
+  🔴 ROLE SWAP [.sc-host]: "The Atelier" is a eyebrow in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.sc-host]: "June 2026 · 6 min read" is a eyebrow in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 MISSING PLACEHOLDER [.sc-host]: source <image-slot> placeholder="Single origin, explained" has no build <image-slot> with that placeholder. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🔴 MISSING PLACEHOLDER [.sc-host]: source <image-slot> placeholder="Dialling in your first espresso" has no build <image-slot> with that placeholder. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA ARIA-LABEL [.sc-host]: build <img-slot> aria-label="Single origin, explained" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.sc-host]: build <img-slot> aria-label="Dialling in your first espresso" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).

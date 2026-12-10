@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-10T00:36:40.887Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-10T00:43:22.328Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-10T00:44:51.913Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-10T03-02-59-368Z",
+          "at": "2026-12-10T03:04:32.036Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-10T03-08-22-189Z",
+          "at": "2026-12-10T03:09:52.857Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T03-10-44-435Z",
+          "at": "2026-12-10T03:12:15.388Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T03-13-04-932Z",
+          "at": "2026-12-10T03:14:35.843Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T03-24-12-679Z",
+          "at": "2026-12-10T03:25:41.475Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-10T03-31-14-792Z",
+          "at": "2026-12-10T03:33:07.841Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "extend",
+          "reason": "round 1 spent on an instrument defect: stardust/replica/units.json build selectors for the 5 cafe families still targeted the prototype DOM (.cf-*), 0 EDS matches — evidence published-round1-units-selectors.json; selectors moved to the EDS DOM before round 2",
+          "at": "2026-12-10T03:12:43.460Z",
+          "counted": 3
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "media-split",
+  "title": "Media split",
+  "properties": [
+    {
+      "name": "image",
+      "type": "image",
+      "required": true,
+      "part": "media",
+      "description": "cell order is visual order"
+    },
+    {
+      "name": "eyebrow",
+      "type": "text",
+      "part": "eyebrow"
+    },
+    {
+      "name": "heading",
+      "type": "text",
+      "required": true,
+      "part": "title"
+    },
+    {
+      "name": "body",
+      "type": "text",
+      "part": "text"
+    },
+    {
+      "name": "picks-label",
+      "type": "text",
+      "part": "label",
+      "description": "paragraph right before the list"
+    },
+    {
+      "name": "chips",
+      "type": "list",
+      "part": "chips",
+      "of": [
+        {
+          "name": "chip",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "cta",
+      "type": "link",
+      "part": "foot"
+    },
+    {
+      "name": "meta",
+      "type": "text",
+      "part": "foot",
+      "description": "plain paragraph after the CTA"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "grid",
+      "selector": ".media-split-grid"
+    },
+    {
+      "part": "media",
+      "selector": ".media-split-media"
+    },
+    {
+      "part": "body",
+      "selector": ".media-split-body"
+    },
+    {
+      "part": "eyebrow",
+      "selector": ".media-split-eyebrow"
+    },
+    {
+      "part": "title",
+      "selector": ".media-split-title"
+    },
+    {
+      "part": "text",
+      "selector": ".media-split-text"
+    },
+    {
+      "part": "picks",
+      "selector": ".media-split-picks"
+    },
+    {
+      "part": "label",
+      "selector": ".media-split-label"
+    },
+    {
+      "part": "chips",
+      "selector": ".media-split-chips"
+    },
+    {
+      "part": "foot",
+      "selector": ".media-split-foot"
+    },
+    {
+      "part": "head",
+      "selector": ".media-split-head"
+    },
+    {
+      "part": "link",
+      "selector": ".media-split-link"
+    },
+    {
+      "part": "placeholder",
+      "selector": ".media-split-slot"
+    },
+    {
+      "part": "badge",
+      "selector": ".media-split-badge"
+    },
+    {
+      "part": "meta",
+      "selector": ".media-split-meta"
+    }
+  ],
+  "looks": [
+    {
+      "name": "default",
+      "description": "framed 5:4 photo beside a copy column, auto-fit 320px grid; section Style tinted for the paper-2 ground"
+    },
+    {
+      "name": "rooms",
+      "description": "café: the section head (eyebrow + h2, 22ch) reabsorbed above repeated text | photo splits; smaller kicker and title, a text-link CTA (growing underline, arrow nudge)"
+    },
+    {
+      "name": "flagship",
+      "description": "café: one bordered card (r-xl, shadow) — the empty-image placeholder with a burgundy badge beside the body: kicker, title, text, mono tag pills, a ruled meta row (address, hours), terracotta button"
+    }
+  ]
+}

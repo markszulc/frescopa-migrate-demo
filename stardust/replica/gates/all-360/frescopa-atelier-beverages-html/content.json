@@ -1,0 +1,3022 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-10T03:40:35.320Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://markszulc.github.io/frescopa-atelier/beverages.html",
+  "at": "2026-12-10T03:40:34.460Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 4207,
+  "root": null,
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "header.fr-hdr.is-scrolled > div.fr-hdr__inner > a.fr-hdr__brand",
+    "x": 20,
+    "y": 24,
+    "w": 110,
+    "h": 30,
+    "text": "fréscopa",
+    "href": "/frescopa-atelier/index.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.fr-hdr__inner > a.fr-hdr__brand > img.fr-hdr__logo.fr-hdr__logo--dark",
+    "x": 20,
+    "y": 24,
+    "w": 110,
+    "h": 30,
+    "text": "",
+    "file": "frescopa-logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.fr-hdr__inner > div.fr-hdr__utils > button.fr-iconbtn",
+    "x": 161,
+    "y": 19,
+    "w": 40,
+    "h": 40,
+    "text": "search"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.fr-hdr__inner > div.fr-hdr__utils > button.fr-iconbtn",
+    "x": 207,
+    "y": 19,
+    "w": 40,
+    "h": 40,
+    "text": "account"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.fr-hdr__utils > div.fr-hdr__cart-wrap > button.fr-iconbtn",
+    "x": 252,
+    "y": 19,
+    "w": 40,
+    "h": 40,
+    "text": "cart, 0 items"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.fr-hdr__inner > div.fr-hdr__utils > button.fr-hdr__toggle",
+    "x": 298,
+    "y": 18,
+    "w": 42,
+    "h": 42,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.fr-hdr__inner > div.fr-hdr__utils > button.fr-hdr__toggle",
+    "x": 298,
+    "y": 18,
+    "w": 42,
+    "h": 42,
+    "label": "menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "section > div > span",
+    "x": 20,
+    "y": 119,
+    "w": 78,
+    "h": 15,
+    "text": "Beverages"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "section > div > h1",
+    "x": 20,
+    "y": 149,
+    "w": 320,
+    "h": 81,
+    "level": 1,
+    "text": "three ways to fill a cup."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "section > div > p",
+    "x": 20,
+    "y": 246,
+    "w": 320,
+    "h": 144,
+    "text": "Coffee, tea, and cold-pressed juice — each sourced carefully, made in small batc"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > img",
+    "x": 21,
+    "y": 468,
+    "w": 318,
+    "h": 254,
+    "text": "coffee",
+    "file": "espresso-pour"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > span",
+    "x": 20,
+    "y": 752,
+    "w": 320,
+    "h": 19,
+    "text": "Coffee"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > h2",
+    "x": 20,
+    "y": 785,
+    "w": 320,
+    "h": 31,
+    "level": 2,
+    "text": "roasted for your ritual"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 20,
+    "y": 830,
+    "w": 320,
+    "h": 140,
+    "text": "House blends built for consistency, traceable single origins for the days you wa"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > span",
+    "x": 20,
+    "y": 991,
+    "w": 320,
+    "h": 17,
+    "text": "Worth starting with"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > span",
+    "x": 20,
+    "y": 1017,
+    "w": 124,
+    "h": 39,
+    "text": "Morning Blend"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > span",
+    "x": 152,
+    "y": 1017,
+    "w": 175,
+    "h": 39,
+    "text": "Single Origin Ethiopian"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > span",
+    "x": 20,
+    "y": 1064,
+    "w": 130,
+    "h": 39,
+    "text": "Espresso Blend"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div.sc-host-x > a.fr-btn.fr-btn--terracotta",
+    "x": 20,
+    "y": 1133,
+    "w": 175,
+    "h": 46,
+    "text": "shop all coffee →",
+    "href": "/frescopa-atelier/coffee.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > span",
+    "x": 20,
+    "y": 1198,
+    "w": 136,
+    "h": 18,
+    "text": "From $10 · 10 blends"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > span",
+    "x": 20,
+    "y": 1305,
+    "w": 320,
+    "h": 19,
+    "text": "Tea"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > h2",
+    "x": 20,
+    "y": 1338,
+    "w": 320,
+    "h": 31,
+    "level": 2,
+    "text": "a quieter kind of cup"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 20,
+    "y": 1384,
+    "w": 320,
+    "h": 112,
+    "text": "Eight blends across black, green and herbal, plus a small reserve of rare leaf. "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > span",
+    "x": 20,
+    "y": 1516,
+    "w": 320,
+    "h": 17,
+    "text": "Worth starting with"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > span",
+    "x": 20,
+    "y": 1543,
+    "w": 142,
+    "h": 39,
+    "text": "English Breakfast"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > span",
+    "x": 170,
+    "y": 1543,
+    "w": 121,
+    "h": 39,
+    "text": "Green Sencha"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > span",
+    "x": 20,
+    "y": 1590,
+    "w": 166,
+    "h": 39,
+    "text": "Darjeeling First Flush"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div.sc-host-x > a.fr-btn.fr-btn--terracotta",
+    "x": 20,
+    "y": 1659,
+    "w": 155,
+    "h": 46,
+    "text": "shop all tea →",
+    "href": "/frescopa-atelier/beverages.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > span",
+    "x": 194,
+    "y": 1673,
+    "w": 129,
+    "h": 18,
+    "text": "From $9 · 10 blends"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > img",
+    "x": 21,
+    "y": 1734,
+    "w": 318,
+    "h": 254,
+    "text": "tea",
+    "file": "tea-moment"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > img",
+    "x": 21,
+    "y": 2080,
+    "w": 318,
+    "h": 254,
+    "text": "cold-press juice",
+    "file": "citrus-juice"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > span",
+    "x": 20,
+    "y": 2364,
+    "w": 320,
+    "h": 19,
+    "text": "Cold-press juice"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > h2",
+    "x": 20,
+    "y": 2397,
+    "w": 320,
+    "h": 31,
+    "level": 2,
+    "text": "bottled bright"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 20,
+    "y": 2442,
+    "w": 320,
+    "h": 112,
+    "text": "Cold-pressed singles and blends, plus concentrates to mix your own. No added sug"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > span",
+    "x": 20,
+    "y": 2575,
+    "w": 320,
+    "h": 17,
+    "text": "Worth starting with"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > span",
+    "x": 20,
+    "y": 2602,
+    "w": 78,
+    "h": 39,
+    "text": "Orange"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > span",
+    "x": 106,
+    "y": 2602,
+    "w": 120,
+    "h": 39,
+    "text": "Green Revival"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > span",
+    "x": 20,
+    "y": 2648,
+    "w": 140,
+    "h": 39,
+    "text": "Beetroot & Berry"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div.sc-host-x > a.fr-btn.fr-btn--terracotta",
+    "x": 20,
+    "y": 2718,
+    "w": 165,
+    "h": 46,
+    "text": "shop all juice →",
+    "href": "/frescopa-atelier/beverages.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div > span",
+    "x": 20,
+    "y": 2782,
+    "w": 166,
+    "h": 18,
+    "text": "From $5.50 · 25 pressings"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "section > div > span",
+    "x": 126,
+    "y": 2908,
+    "w": 108,
+    "h": 16,
+    "text": "Can't decide?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "section > div > h2",
+    "x": 20,
+    "y": 2944,
+    "w": 320,
+    "h": 66,
+    "level": 2,
+    "text": "taste the whole range at a café."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "section > div > p",
+    "x": 20,
+    "y": 3026,
+    "w": 320,
+    "h": 83,
+    "text": "Sit at the bar and work through coffee, tea and juice with our team. It's the fa"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div.sc-host-x > a.fr-btn.fr-btn--cream",
+    "x": 106,
+    "y": 3136,
+    "w": 149,
+    "h": 46,
+    "text": "find a café →",
+    "href": "/frescopa-atelier/cafe.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.fr-ftr__inner > div.fr-ftr__brand > img.fr-ftr__logo",
+    "x": 20,
+    "y": 3294,
+    "w": 140,
+    "h": 38,
+    "text": "fréscopa",
+    "file": "frescopa-logo-light"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.fr-ftr__inner > div.fr-ftr__brand > p.fr-ftr__tag",
+    "x": 20,
+    "y": 3352,
+    "w": 320,
+    "h": 74,
+    "text": "Warm mornings, made effortless. Coffee, tea, and cold-pressed juice, and the mac"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.fr-ftr__brand > form.fr-ftr__signup > label.fr-ftr__signup-label",
+    "x": 20,
+    "y": 3457,
+    "w": 320,
+    "h": 31,
+    "text": "A little warmth in your inbox."
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "form.fr-ftr__signup > div.fr-ftr__signup-row > button.fr-btn.fr-btn--cream",
+    "x": 240,
+    "y": 3501,
+    "w": 100,
+    "h": 58,
+    "text": "sign up"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > h3",
+    "x": 20,
+    "y": 3599,
+    "w": 148,
+    "h": 13,
+    "level": 3,
+    "text": "shop"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > a",
+    "x": 20,
+    "y": 3628,
+    "w": 148,
+    "h": 36,
+    "text": "coffee",
+    "href": "/frescopa-atelier/beverages.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > a",
+    "x": 20,
+    "y": 3664,
+    "w": 148,
+    "h": 36,
+    "text": "tea",
+    "href": "/frescopa-atelier/beverages.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > a",
+    "x": 20,
+    "y": 3700,
+    "w": 148,
+    "h": 36,
+    "text": "cold-pressed juice",
+    "href": "/frescopa-atelier/beverages.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > a",
+    "x": 20,
+    "y": 3737,
+    "w": 148,
+    "h": 36,
+    "text": "machines",
+    "href": "/frescopa-atelier/beverages.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > a",
+    "x": 20,
+    "y": 3773,
+    "w": 148,
+    "h": 36,
+    "text": "accessories",
+    "href": "/frescopa-atelier/beverages.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > h3",
+    "x": 192,
+    "y": 3599,
+    "w": 148,
+    "h": 13,
+    "level": 3,
+    "text": "company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > a",
+    "x": 192,
+    "y": 3628,
+    "w": 148,
+    "h": 36,
+    "text": "our story",
+    "href": "/frescopa-atelier/beverages.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > a",
+    "x": 192,
+    "y": 3664,
+    "w": 148,
+    "h": 36,
+    "text": "sustainability",
+    "href": "/frescopa-atelier/beverages.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > a",
+    "x": 192,
+    "y": 3700,
+    "w": 148,
+    "h": 36,
+    "text": "fréscopa café",
+    "href": "/frescopa-atelier/beverages.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > a",
+    "x": 192,
+    "y": 3737,
+    "w": 148,
+    "h": 36,
+    "text": "careers",
+    "href": "/frescopa-atelier/beverages.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > h3",
+    "x": 20,
+    "y": 3833,
+    "w": 148,
+    "h": 13,
+    "level": 3,
+    "text": "support"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > a",
+    "x": 20,
+    "y": 3862,
+    "w": 148,
+    "h": 36,
+    "text": "contact us",
+    "href": "/frescopa-atelier/beverages.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > a",
+    "x": 20,
+    "y": 3898,
+    "w": 148,
+    "h": 36,
+    "text": "delivery & returns",
+    "href": "/frescopa-atelier/beverages.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > a",
+    "x": 20,
+    "y": 3934,
+    "w": 148,
+    "h": 36,
+    "text": "register your atelier",
+    "href": "/frescopa-atelier/beverages.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "nav.fr-ftr__cols > div.fr-ftr__col > a",
+    "x": 20,
+    "y": 3970,
+    "w": 148,
+    "h": 36,
+    "text": "help centre",
+    "href": "/frescopa-atelier/beverages.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.fr-ftr__legal > div.fr-ftr__social > a",
+    "x": 20,
+    "y": 4080,
+    "w": 38,
+    "h": 38,
+    "text": "instagram",
+    "href": "/frescopa-atelier/beverages.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.fr-ftr__legal > div.fr-ftr__social > a",
+    "x": 69,
+    "y": 4080,
+    "w": 38,
+    "h": 38,
+    "text": "pinterest",
+    "href": "/frescopa-atelier/beverages.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.fr-ftr__legal > div.fr-ftr__social > a",
+    "x": 118,
+    "y": 4080,
+    "w": 38,
+    "h": 38,
+    "text": "youtube",
+    "href": "/frescopa-atelier/beverages.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "footer.fr-ftr > div.fr-ftr__legal > p.fr-ftr__meta",
+    "x": 20,
+    "y": 4134,
+    "w": 320,
+    "h": 41,
+    "text": "© 2026 Fréscopa · Privacy · Terms · A fictional brand, created for demonstration"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 5,
+    "textNodes": 63,
+    "controls": 31,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--bc0af512--aemcoder.aem.live/frescopa-atelier/beverages",
+  "at": "2026-12-10T03:40:35.253Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 4207,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header.block > div.header-inner > a.header-brand",
+    "x": 20,
+    "y": 24,
+    "w": 110,
+    "h": 30,
+    "text": "fréscopa",
+    "href": "/frescopa-atelier/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.header-brand > span.icon.icon-frescopa-logo > img",
+    "x": 20,
+    "y": 24,
+    "w": 110,
+    "h": 30,
+    "text": "",
+    "file": "frescopa-logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header-inner > div.header-utils > button.iconbtn",
+    "x": 161,
+    "y": 19,
+    "w": 40,
+    "h": 40,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header-inner > div.header-utils > button.iconbtn",
+    "x": 207,
+    "y": 19,
+    "w": 40,
+    "h": 40,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header-inner > div.header-utils > button.iconbtn",
+    "x": 252,
+    "y": 19,
+    "w": 40,
+    "h": 40,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header-inner > div.header-utils > button.nav-toggle",
+    "x": 298,
+    "y": 18,
+    "w": 42,
+    "h": 42,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header-inner > div.header-utils > button.nav-toggle",
+    "x": 298,
+    "y": 18,
+    "w": 42,
+    "h": 42,
+    "label": "menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.page-intro-inner > div.page-intro-eyebrow > p",
+    "x": 20,
+    "y": 112,
+    "w": 320,
+    "h": 28,
+    "text": "Beverages"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.page-intro-inner > div.page-intro-title > h1#three-ways-to-fill-a-cup",
+    "x": 20,
+    "y": 149,
+    "w": 320,
+    "h": 81,
+    "level": 1,
+    "text": "three ways to fill a cup."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.page-intro-inner > div.page-intro-lede > p",
+    "x": 20,
+    "y": 246,
+    "w": 320,
+    "h": 144,
+    "text": "Coffee, tea, and cold-pressed juice — each sourced carefully, made in small batc"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-split-media > picture > img",
+    "x": 21,
+    "y": 468,
+    "w": 318,
+    "h": 254,
+    "text": "coffee",
+    "file": "media_132718180b6190179a138b13595a42c32f"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-split-body > div.media-split-eyebrow > p",
+    "x": 20,
+    "y": 752,
+    "w": 320,
+    "h": 19,
+    "text": "Coffee"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-split-body > div.media-split-title > h2#roasted-for-your-ritual",
+    "x": 20,
+    "y": 785,
+    "w": 320,
+    "h": 31,
+    "level": 2,
+    "text": "roasted for your ritual"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-split-body > div.media-split-text > p",
+    "x": 20,
+    "y": 830,
+    "w": 320,
+    "h": 140,
+    "text": "House blends built for consistency, traceable single origins for the days you wa"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-split-picks > div.media-split-label > p",
+    "x": 20,
+    "y": 991,
+    "w": 320,
+    "h": 17,
+    "text": "Worth starting with"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-split-chips > ul > li",
+    "x": 20,
+    "y": 1018,
+    "w": 124,
+    "h": 39,
+    "text": "Morning Blend"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-split-chips > ul > li",
+    "x": 152,
+    "y": 1018,
+    "w": 175,
+    "h": 39,
+    "text": "Single Origin Ethiopian"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-split-chips > ul > li",
+    "x": 20,
+    "y": 1064,
+    "w": 130,
+    "h": 39,
+    "text": "Espresso Blend"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-split-foot > p.button-wrapper > a.button.primary",
+    "x": 20,
+    "y": 1133,
+    "w": 175,
+    "h": 46,
+    "text": "shop all coffee →",
+    "href": "/frescopa-atelier/coffee.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-split-body > div.media-split-foot > p",
+    "x": 20,
+    "y": 1198,
+    "w": 136,
+    "h": 18,
+    "text": "From $10 · 10 blends"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-split-body > div.media-split-eyebrow > p",
+    "x": 20,
+    "y": 1305,
+    "w": 320,
+    "h": 19,
+    "text": "Tea"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-split-body > div.media-split-title > h2#a-quieter-kind-of-cup",
+    "x": 20,
+    "y": 1338,
+    "w": 320,
+    "h": 31,
+    "level": 2,
+    "text": "a quieter kind of cup"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-split-body > div.media-split-text > p",
+    "x": 20,
+    "y": 1384,
+    "w": 320,
+    "h": 112,
+    "text": "Eight blends across black, green and herbal, plus a small reserve of rare leaf. "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-split-picks > div.media-split-label > p",
+    "x": 20,
+    "y": 1516,
+    "w": 320,
+    "h": 17,
+    "text": "Worth starting with"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-split-chips > ul > li",
+    "x": 20,
+    "y": 1543,
+    "w": 142,
+    "h": 39,
+    "text": "English Breakfast"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-split-chips > ul > li",
+    "x": 170,
+    "y": 1543,
+    "w": 121,
+    "h": 39,
+    "text": "Green Sencha"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-split-chips > ul > li",
+    "x": 20,
+    "y": 1590,
+    "w": 166,
+    "h": 39,
+    "text": "Darjeeling First Flush"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-split-foot > p.button-wrapper > a.button.primary",
+    "x": 20,
+    "y": 1659,
+    "w": 155,
+    "h": 46,
+    "text": "shop all tea →",
+    "href": "/frescopa-atelier/beverages"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-split-body > div.media-split-foot > p",
+    "x": 195,
+    "y": 1673,
+    "w": 129,
+    "h": 18,
+    "text": "From $9 · 10 blends"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-split-media > picture > img",
+    "x": 21,
+    "y": 1734,
+    "w": 318,
+    "h": 254,
+    "text": "tea",
+    "file": "media_126153dedaaab1e3fdd811716e201bae4b"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-split-media > picture > img",
+    "x": 21,
+    "y": 2080,
+    "w": 318,
+    "h": 254,
+    "text": "cold-press juice",
+    "file": "media_11963a4969e9d029a1613bfbdb474e2380"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-split-body > div.media-split-eyebrow > p",
+    "x": 20,
+    "y": 2364,
+    "w": 320,
+    "h": 19,
+    "text": "Cold-press juice"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-split-body > div.media-split-title > h2#bottled-bright",
+    "x": 20,
+    "y": 2397,
+    "w": 320,
+    "h": 31,
+    "level": 2,
+    "text": "bottled bright"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-split-body > div.media-split-text > p",
+    "x": 20,
+    "y": 2442,
+    "w": 320,
+    "h": 112,
+    "text": "Cold-pressed singles and blends, plus concentrates to mix your own. No added sug"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-split-picks > div.media-split-label > p",
+    "x": 20,
+    "y": 2575,
+    "w": 320,
+    "h": 17,
+    "text": "Worth starting with"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-split-chips > ul > li",
+    "x": 20,
+    "y": 2602,
+    "w": 78,
+    "h": 39,
+    "text": "Orange"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-split-chips > ul > li",
+    "x": 106,
+    "y": 2602,
+    "w": 120,
+    "h": 39,
+    "text": "Green Revival"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-split-chips > ul > li",
+    "x": 20,
+    "y": 2648,
+    "w": 140,
+    "h": 39,
+    "text": "Beetroot & Berry"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-split-foot > p.button-wrapper > a.button.primary",
+    "x": 20,
+    "y": 2718,
+    "w": 165,
+    "h": 46,
+    "text": "shop all juice →",
+    "href": "/frescopa-atelier/beverages"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-split-body > div.media-split-foot > p",
+    "x": 20,
+    "y": 2782,
+    "w": 166,
+    "h": 18,
+    "text": "From $5.50 · 25 pressings"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.closing-cta-band-inner > div.closing-cta-band-eyebrow.reveal > p",
+    "x": 20,
+    "y": 2901,
+    "w": 320,
+    "h": 28,
+    "text": "Can't decide?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.closing-cta-band-inner > div.closing-cta-band-promise.reveal > h2#taste-the-whole-range-at-a-café",
+    "x": 20,
+    "y": 2944,
+    "w": 320,
+    "h": 66,
+    "level": 2,
+    "text": "taste the whole range at a café."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.closing-cta-band-inner > div.closing-cta-band-sub.reveal > p",
+    "x": 20,
+    "y": 3026,
+    "w": 320,
+    "h": 83,
+    "text": "Sit at the bar and work through coffee, tea and juice with our team. It's the fa"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.closing-cta-band-actions.reveal > p.button-wrapper > a.button.primary",
+    "x": 105,
+    "y": 3136,
+    "w": 149,
+    "h": 46,
+    "text": "find a café →",
+    "href": "/frescopa-atelier/cafe"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p.footer-logo > span.icon.icon-frescopa-logo-light > img",
+    "x": 20,
+    "y": 3294,
+    "w": 140,
+    "h": 38,
+    "text": "fréscopa",
+    "file": "frescopa-logo-light"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-inner > div.footer-brand > p.footer-tag",
+    "x": 20,
+    "y": 3352,
+    "w": 320,
+    "h": 74,
+    "text": "Warm mornings, made effortless. Coffee, tea, and cold-pressed juice, and the mac"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-brand > form.signup > label.signup-label",
+    "x": 20,
+    "y": 3457,
+    "w": 320,
+    "h": 31,
+    "text": "A little warmth in your inbox."
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "form.signup > div.signup-row > button.btn.btn-cream",
+    "x": 240,
+    "y": 3501,
+    "w": 100,
+    "h": 58,
+    "text": "sign up"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.footer-cols > div.footer-col > h3#shop",
+    "x": 20,
+    "y": 3599,
+    "w": 148,
+    "h": 13,
+    "level": 3,
+    "text": "shop"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 20,
+    "y": 3628,
+    "w": 148,
+    "h": 36,
+    "text": "coffee",
+    "href": "/frescopa-atelier/beverages"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 20,
+    "y": 3664,
+    "w": 148,
+    "h": 36,
+    "text": "tea",
+    "href": "/frescopa-atelier/beverages"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 20,
+    "y": 3701,
+    "w": 148,
+    "h": 36,
+    "text": "cold-pressed juice",
+    "href": "/frescopa-atelier/beverages"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 20,
+    "y": 3737,
+    "w": 148,
+    "h": 36,
+    "text": "machines",
+    "href": "/frescopa-atelier/beverages"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 20,
+    "y": 3773,
+    "w": 148,
+    "h": 36,
+    "text": "accessories",
+    "href": "/frescopa-atelier/beverages"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.footer-cols > div.footer-col > h3#company",
+    "x": 192,
+    "y": 3599,
+    "w": 148,
+    "h": 13,
+    "level": 3,
+    "text": "company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 192,
+    "y": 3628,
+    "w": 148,
+    "h": 36,
+    "text": "our story",
+    "href": "/frescopa-atelier/beverages"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 192,
+    "y": 3664,
+    "w": 148,
+    "h": 36,
+    "text": "sustainability",
+    "href": "/frescopa-atelier/beverages"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 192,
+    "y": 3701,
+    "w": 148,
+    "h": 36,
+    "text": "fréscopa café",
+    "href": "/frescopa-atelier/beverages"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 192,
+    "y": 3737,
+    "w": 148,
+    "h": 36,
+    "text": "careers",
+    "href": "/frescopa-atelier/beverages"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.footer-cols > div.footer-col > h3#support",
+    "x": 20,
+    "y": 3833,
+    "w": 148,
+    "h": 13,
+    "level": 3,
+    "text": "support"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 20,
+    "y": 3862,
+    "w": 148,
+    "h": 36,
+    "text": "contact us",
+    "href": "/frescopa-atelier/beverages"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 20,
+    "y": 3898,
+    "w": 148,
+    "h": 36,
+    "text": "delivery & returns",
+    "href": "/frescopa-atelier/beverages"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 20,
+    "y": 3934,
+    "w": 148,
+    "h": 36,
+    "text": "register your atelier",
+    "href": "/frescopa-atelier/beverages"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 20,
+    "y": 3970,
+    "w": 148,
+    "h": 36,
+    "text": "help centre",
+    "href": "/frescopa-atelier/beverages"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-social > li > a",
+    "x": 20,
+    "y": 4080,
+    "w": 38,
+    "h": 38,
+    "text": "",
+    "href": "/frescopa-atelier/beverages"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-social > li > a",
+    "x": 69,
+    "y": 4080,
+    "w": 38,
+    "h": 38,
+    "text": "",
+    "href": "/frescopa-atelier/beverages"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-social > li > a",
+    "x": 118,
+    "y": 4080,
+    "w": 38,
+    "h": 38,
+    "text": "",
+    "href": "/frescopa-atelier/beverages"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer.block > div.footer-legal > p.footer-meta",
+    "x": 20,
+    "y": 4134,
+    "w": 320,
+    "h": 41,
+    "text": "© Fréscopa · Privacy · Terms · A fictional brand, created for demonstration."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 5,
+    "textNodes": 65,
+    "controls": 31,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "three ways to fill a cup.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "roasted for your ritual",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 7,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 7,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "a quieter kind of cup",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 7,
+    "image": 2
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 7,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "bottled bright",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 7,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 7,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "taste the whole range at a café.",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 0,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 20,
+    "y": 119,
+    "w": 78,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 147,
+    "w": 199,
+    "h": 43
+   },
+   {
+    "x": 20,
+    "y": 188,
+    "w": 189,
+    "h": 43
+   },
+   {
+    "x": 20,
+    "y": 248,
+    "w": 302,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 277,
+    "w": 302,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 306,
+    "w": 307,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 334,
+    "w": 271,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 363,
+    "w": 116,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 753,
+    "w": 53,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 783,
+    "w": 310,
+    "h": 35
+   },
+   {
+    "x": 20,
+    "y": 832,
+    "w": 264,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 860,
+    "w": 302,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 888,
+    "w": 266,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 916,
+    "w": 319,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 944,
+    "w": 158,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 992,
+    "w": 140,
+    "h": 14
+   },
+   {
+    "x": 35,
+    "y": 1027,
+    "w": 93,
+    "h": 18
+   },
+   {
+    "x": 167,
+    "y": 1027,
+    "w": 144,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 1074,
+    "w": 99,
+    "h": 18
+   },
+   {
+    "x": 45,
+    "y": 1146,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 155,
+    "y": 1146,
+    "w": 15,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 1199,
+    "w": 136,
+    "h": 14
+   },
+   {
+    "x": 20,
+    "y": 1306,
+    "w": 26,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 1336,
+    "w": 282,
+    "h": 35
+   },
+   {
+    "x": 20,
+    "y": 1386,
+    "w": 277,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 1414,
+    "w": 300,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 1442,
+    "w": 311,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 1470,
+    "w": 211,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 1517,
+    "w": 140,
+    "h": 14
+   },
+   {
+    "x": 35,
+    "y": 1553,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 185,
+    "y": 1553,
+    "w": 90,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 1600,
+    "w": 135,
+    "h": 18
+   },
+   {
+    "x": 45,
+    "y": 1671,
+    "w": 81,
+    "h": 20
+   },
+   {
+    "x": 135,
+    "y": 1671,
+    "w": 15,
+    "h": 20
+   },
+   {
+    "x": 194,
+    "y": 1674,
+    "w": 129,
+    "h": 14
+   },
+   {
+    "x": 20,
+    "y": 2365,
+    "w": 127,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 2395,
+    "w": 190,
+    "h": 35
+   },
+   {
+    "x": 20,
+    "y": 2444,
+    "w": 286,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 2472,
+    "w": 308,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 2500,
+    "w": 295,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 2528,
+    "w": 315,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 2576,
+    "w": 140,
+    "h": 14
+   },
+   {
+    "x": 35,
+    "y": 2611,
+    "w": 47,
+    "h": 18
+   },
+   {
+    "x": 121,
+    "y": 2611,
+    "w": 89,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 2658,
+    "w": 109,
+    "h": 18
+   },
+   {
+    "x": 45,
+    "y": 2730,
+    "w": 91,
+    "h": 20
+   },
+   {
+    "x": 145,
+    "y": 2730,
+    "w": 15,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 2783,
+    "w": 166,
+    "h": 14
+   },
+   {
+    "x": 126,
+    "y": 2908,
+    "w": 108,
+    "h": 16
+   },
+   {
+    "x": 63,
+    "y": 2941,
+    "w": 235,
+    "h": 38
+   },
+   {
+    "x": 68,
+    "y": 2974,
+    "w": 224,
+    "h": 38
+   },
+   {
+    "x": 32,
+    "y": 3028,
+    "w": 297,
+    "h": 22
+   },
+   {
+    "x": 46,
+    "y": 3056,
+    "w": 268,
+    "h": 22
+   },
+   {
+    "x": 33,
+    "y": 3083,
+    "w": 294,
+    "h": 22
+   },
+   {
+    "x": 131,
+    "y": 3148,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 214,
+    "y": 3148,
+    "w": 15,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3354,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3379,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3404,
+    "w": 109,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3460,
+    "w": 254,
+    "h": 24
+   },
+   {
+    "x": 265,
+    "y": 3519,
+    "w": 50,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3598,
+    "w": 36,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 3636,
+    "w": 44,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3672,
+    "w": 24,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3708,
+    "w": 127,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3744,
+    "w": 64,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3780,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 192,
+    "y": 3598,
+    "w": 66,
+    "h": 15
+   },
+   {
+    "x": 192,
+    "y": 3636,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 192,
+    "y": 3672,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 192,
+    "y": 3708,
+    "w": 99,
+    "h": 20
+   },
+   {
+    "x": 192,
+    "y": 3744,
+    "w": 54,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3832,
+    "w": 60,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 3870,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3906,
+    "w": 123,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3942,
+    "w": 138,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3978,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 4135,
+    "w": 306,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4155,
+    "w": 154,
+    "h": 17
+   }
+  ],
+  "eds": [
+   {
+    "x": 20,
+    "y": 118,
+    "w": 78,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 147,
+    "w": 199,
+    "h": 43
+   },
+   {
+    "x": 20,
+    "y": 188,
+    "w": 189,
+    "h": 43
+   },
+   {
+    "x": 20,
+    "y": 248,
+    "w": 302,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 277,
+    "w": 302,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 306,
+    "w": 307,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 334,
+    "w": 271,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 363,
+    "w": 116,
+    "h": 23
+   },
+   {
+    "x": 20,
+    "y": 753,
+    "w": 53,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 783,
+    "w": 310,
+    "h": 35
+   },
+   {
+    "x": 20,
+    "y": 832,
+    "w": 264,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 860,
+    "w": 302,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 888,
+    "w": 266,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 916,
+    "w": 319,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 944,
+    "w": 158,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 992,
+    "w": 140,
+    "h": 14
+   },
+   {
+    "x": 35,
+    "y": 1027,
+    "w": 93,
+    "h": 18
+   },
+   {
+    "x": 167,
+    "y": 1027,
+    "w": 144,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 1074,
+    "w": 99,
+    "h": 18
+   },
+   {
+    "x": 45,
+    "y": 1146,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 155,
+    "y": 1146,
+    "w": 15,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 1199,
+    "w": 136,
+    "h": 14
+   },
+   {
+    "x": 20,
+    "y": 1306,
+    "w": 26,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 1336,
+    "w": 282,
+    "h": 35
+   },
+   {
+    "x": 20,
+    "y": 1386,
+    "w": 277,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 1414,
+    "w": 300,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 1442,
+    "w": 311,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 1470,
+    "w": 211,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 1517,
+    "w": 140,
+    "h": 14
+   },
+   {
+    "x": 35,
+    "y": 1553,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 185,
+    "y": 1553,
+    "w": 90,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 1600,
+    "w": 135,
+    "h": 18
+   },
+   {
+    "x": 45,
+    "y": 1671,
+    "w": 81,
+    "h": 20
+   },
+   {
+    "x": 135,
+    "y": 1671,
+    "w": 15,
+    "h": 20
+   },
+   {
+    "x": 195,
+    "y": 1674,
+    "w": 129,
+    "h": 14
+   },
+   {
+    "x": 20,
+    "y": 2365,
+    "w": 127,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 2395,
+    "w": 190,
+    "h": 35
+   },
+   {
+    "x": 20,
+    "y": 2444,
+    "w": 286,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 2472,
+    "w": 308,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 2500,
+    "w": 295,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 2528,
+    "w": 315,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 2576,
+    "w": 140,
+    "h": 14
+   },
+   {
+    "x": 35,
+    "y": 2611,
+    "w": 47,
+    "h": 18
+   },
+   {
+    "x": 121,
+    "y": 2611,
+    "w": 89,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 2658,
+    "w": 109,
+    "h": 18
+   },
+   {
+    "x": 45,
+    "y": 2730,
+    "w": 91,
+    "h": 20
+   },
+   {
+    "x": 145,
+    "y": 2730,
+    "w": 15,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 2783,
+    "w": 166,
+    "h": 14
+   },
+   {
+    "x": 126,
+    "y": 2906,
+    "w": 108,
+    "h": 16
+   },
+   {
+    "x": 63,
+    "y": 2941,
+    "w": 235,
+    "h": 38
+   },
+   {
+    "x": 68,
+    "y": 2974,
+    "w": 224,
+    "h": 38
+   },
+   {
+    "x": 32,
+    "y": 3028,
+    "w": 297,
+    "h": 22
+   },
+   {
+    "x": 46,
+    "y": 3056,
+    "w": 268,
+    "h": 22
+   },
+   {
+    "x": 33,
+    "y": 3083,
+    "w": 294,
+    "h": 22
+   },
+   {
+    "x": 130,
+    "y": 3148,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 214,
+    "y": 3148,
+    "w": 15,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3354,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3379,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3404,
+    "w": 109,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3460,
+    "w": 254,
+    "h": 24
+   },
+   {
+    "x": 265,
+    "y": 3519,
+    "w": 50,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3598,
+    "w": 36,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 3636,
+    "w": 44,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3672,
+    "w": 24,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3708,
+    "w": 127,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3744,
+    "w": 64,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3781,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 192,
+    "y": 3598,
+    "w": 66,
+    "h": 15
+   },
+   {
+    "x": 192,
+    "y": 3636,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 192,
+    "y": 3672,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 192,
+    "y": 3708,
+    "w": 99,
+    "h": 20
+   },
+   {
+    "x": 192,
+    "y": 3744,
+    "w": 54,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3832,
+    "w": 60,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 3870,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3906,
+    "w": 123,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3942,
+    "w": 138,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3978,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 4135,
+    "w": 14,
+    "h": 17
+   },
+   {
+    "x": 34,
+    "y": 4135,
+    "w": 29,
+    "h": 17
+   },
+   {
+    "x": 63,
+    "y": 4135,
+    "w": 263,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4155,
+    "w": 154,
+    "h": 17
+   }
+  ]
+ }
+}

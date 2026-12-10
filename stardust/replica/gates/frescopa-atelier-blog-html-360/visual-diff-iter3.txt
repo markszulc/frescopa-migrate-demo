@@ -1,0 +1,476 @@
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/frescopa-atelier-blog-html-360/vdiff-iter3/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 1000,
+  "textLen": 1776,
+  "images": [
+   {
+    "src": "frescopa-logo-light.svg",
+    "natural": "1391x378",
+    "rendered": "110x30",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa-logo.svg",
+    "natural": "1391x378",
+    "rendered": "110x30",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hero-machine.jpg",
+    "natural": "1408x768",
+    "rendered": "320x340",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "espresso-pour.jpg",
+    "natural": "1408x768",
+    "rendered": "318x211",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cafe-interior.jpg",
+    "natural": "1408x768",
+    "rendered": "318x211",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tea-moment.jpg",
+    "natural": "1408x768",
+    "rendered": "318x211",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "sustainability.jpg",
+    "natural": "1408x768",
+    "rendered": "318x211",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa-logo-light.svg",
+    "natural": "1391x378",
+    "rendered": "140x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Notes on the morning ritual.",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "35.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "How the Atelier learns your tast",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "28.8px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "In praise of the slow pour",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "22.4px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "A morning in our SoHo café",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "22.4px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Single origin, explained",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "22.4px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Tea, and the quiet hour",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "22.4px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Nothing wasted, right down to th",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "22.4px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Dialling in your first espresso",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "22.4px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Shop",
+    "color": "oklch(0.79 0.128 74)",
+    "fontSize": "11.52px",
+    "family": "Hanken Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "color": "oklch(0.79 0.128 74)",
+    "fontSize": "11.52px",
+    "family": "Hanken Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Support",
+    "color": "oklch(0.79 0.128 74)",
+    "fontSize": "11.52px",
+    "family": "Hanken Grotesk",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "The Journal",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "Featured",
+    "color": "oklch(0.515 0.108 40)"
+   },
+   {
+    "text": "The Atelier",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "June 2026 · 6 min read",
+    "color": "oklch(0.43 0.022 52)"
+   },
+   {
+    "text": "Brewing",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "May 2026 · 4 min",
+    "color": "oklch(0.43 0.022 52)"
+   },
+   {
+    "text": "Café life",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "May 2026 · 3 min",
+    "color": "oklch(0.43 0.022 52)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "fr-ftr__brand",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "fr-ftr__cols",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "fr-ftr__legal",
+    "width": 360,
+    "left": 0
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 4854,
+  "textLen": 1776,
+  "images": [
+   {
+    "src": "frescopa-logo-light.svg",
+    "natural": "1391x378",
+    "rendered": "110x30",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa-logo.svg",
+    "natural": "1391x378",
+    "rendered": "110x30",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hero-machine.jpg",
+    "natural": "1408x768",
+    "rendered": "320x340",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "espresso-pour.jpg",
+    "natural": "1408x768",
+    "rendered": "318x211",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cafe-interior.jpg",
+    "natural": "1408x768",
+    "rendered": "318x211",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tea-moment.jpg",
+    "natural": "1408x768",
+    "rendered": "318x211",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "sustainability.jpg",
+    "natural": "1408x768",
+    "rendered": "318x211",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa-logo-light.svg",
+    "natural": "1391x378",
+    "rendered": "140x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Notes on the morning ritual.",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "35.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "How the Atelier learns your tast",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "28.8px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "In praise of the slow pour",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "22.4px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "A morning in our SoHo café",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "22.4px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Single origin, explained",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "22.4px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Tea, and the quiet hour",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "22.4px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Nothing wasted, right down to th",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "22.4px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Dialling in your first espresso",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "22.4px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Shop",
+    "color": "oklch(0.79 0.128 74)",
+    "fontSize": "11.52px",
+    "family": "Hanken Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "color": "oklch(0.79 0.128 74)",
+    "fontSize": "11.52px",
+    "family": "Hanken Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Support",
+    "color": "oklch(0.79 0.128 74)",
+    "fontSize": "11.52px",
+    "family": "Hanken Grotesk",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "The Journal",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "Featured",
+    "color": "oklch(0.515 0.108 40)"
+   },
+   {
+    "text": "The Atelier",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "June 2026 · 6 min read",
+    "color": "oklch(0.43 0.022 52)"
+   },
+   {
+    "text": "Brewing",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "May 2026 · 4 min",
+    "color": "oklch(0.43 0.022 52)"
+   },
+   {
+    "text": "Café life",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "May 2026 · 3 min",
+    "color": "oklch(0.43 0.022 52)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "container",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "feature__body",
+    "width": 320,
+    "left": 21
+   },
+   {
+    "sel": "post",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "post",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "post",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "post",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "post",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "post",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "footer__brand",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "footer__cols",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "container",
+    "width": 360,
+    "left": 0
+   }
+  ]
+ }
+}

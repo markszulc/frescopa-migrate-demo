@@ -1,0 +1,605 @@
+[live-session] waiting to pace live navigations to markszulc.github.io (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 72 ms
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/frescopa-atelier-landing-html-1440/vdiff-iter2/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 1000,
+  "textLen": 4148,
+  "images": [
+   {
+    "src": "frescopa-logo-light.svg",
+    "natural": "1391x378",
+    "rendered": "110x30",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa-logo.svg",
+    "natural": "1391x378",
+    "rendered": "110x30",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hero-machine.jpg",
+    "natural": "1408x768",
+    "rendered": "1440x940",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hero-machine.jpg",
+    "natural": "1408x768",
+    "rendered": "864x486",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "espresso-pour.jpg",
+    "natural": "1408x768",
+    "rendered": "1440x720",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa-logo-light.svg",
+    "natural": "1391x378",
+    "rendered": "140x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Every morning,perfected.",
+    "color": "oklch(0.945 0.016 80)",
+    "fontSize": "80px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Barista craft, with a mind of it",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "48px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "It learns you",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "24px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "It reads the room",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "24px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Nothing wasted",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "24px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "It learns your taste. Here's how",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "48px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "It tastes every cup",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "21.6px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "It builds your flavour DNA",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "21.6px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "It reads the morning",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "21.6px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "It acts on its own",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "21.6px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Your taste, drawn one cup at a t",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "48px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Two minutes in a real kitchen.",
+    "color": "oklch(0.945 0.016 80)",
+    "fontSize": "48px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "The verdict, three months in.",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "48px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Everything considered, nothing f",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "41.6px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Start with the machine, or the w",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "48px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Atelier",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "24px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Atelier + a year of beans",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "24px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Atelier + Barista Kit",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "24px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Shop",
+    "color": "oklch(0.79 0.128 74)",
+    "fontSize": "11.52px",
+    "family": "Hanken Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "color": "oklch(0.79 0.128 74)",
+    "fontSize": "11.52px",
+    "family": "Hanken Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Support",
+    "color": "oklch(0.79 0.128 74)",
+    "fontSize": "11.52px",
+    "family": "Hanken Grotesk",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Meet the Atelier",
+    "color": "oklch(0.79 0.128 74)"
+   },
+   {
+    "text": "Ritual, meet intelligenc",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "How it actually works",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "How it learns you",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "See it in the morning",
+    "color": "oklch(0.79 0.128 74)"
+   },
+   {
+    "text": "What owners say",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "In the details",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "Ways to buy",
+    "color": "oklch(0.605 0.116 44)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "fr-ftr__inner",
+    "width": 1120,
+    "left": 160
+   },
+   {
+    "sel": "fr-ftr__legal",
+    "width": 1120,
+    "left": 160
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 8631,
+  "textLen": 4148,
+  "images": [
+   {
+    "src": "frescopa-logo-light.svg",
+    "natural": "1391x378",
+    "rendered": "110x30",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa-logo.svg",
+    "natural": "1391x378",
+    "rendered": "110x30",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hero-machine.jpg",
+    "natural": "1408x768",
+    "rendered": "1440x940",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hero-machine.jpg",
+    "natural": "1408x768",
+    "rendered": "864x486",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "espresso-pour.jpg",
+    "natural": "1408x768",
+    "rendered": "1440x720",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa-logo-light.svg",
+    "natural": "1391x378",
+    "rendered": "140x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Every morning,perfected.",
+    "color": "oklch(0.945 0.016 80)",
+    "fontSize": "80px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Barista craft, with a mind of it",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "48px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "It learns you",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "24px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "It reads the room",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "24px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Nothing wasted",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "24px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "It learns your taste. Here's how",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "48px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "It tastes every cup",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "21.6px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "It builds your flavour DNA",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "21.6px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "It reads the morning",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "21.6px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "It acts on its own",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "21.6px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Your taste, drawn one cup at a t",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "48px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Two minutes in a real kitchen.",
+    "color": "oklch(0.945 0.016 80)",
+    "fontSize": "48px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "The verdict, three months in.",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "48px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Everything considered, nothing f",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "41.6px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Start with the machine, or the w",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "48px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Atelier",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "24px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Atelier + a year of beans",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "24px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Atelier + Barista Kit",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "24px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Shop",
+    "color": "oklch(0.79 0.128 74)",
+    "fontSize": "11.52px",
+    "family": "Hanken Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "color": "oklch(0.79 0.128 74)",
+    "fontSize": "11.52px",
+    "family": "Hanken Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Support",
+    "color": "oklch(0.79 0.128 74)",
+    "fontSize": "11.52px",
+    "family": "Hanken Grotesk",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Meet the Atelier",
+    "color": "oklch(0.79 0.128 74)"
+   },
+   {
+    "text": "Ritual, meet intelligenc",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "How it actually works",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "How it learns you",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "See it in the morning",
+    "color": "oklch(0.79 0.128 74)"
+   },
+   {
+    "text": "What owners say",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "In the details",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "Ways to buy",
+    "color": "oklch(0.605 0.116 44)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "lp-hero__inner",
+    "width": 1120,
+    "left": 160
+   },
+   {
+    "sel": "lp-grid",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "lp-grid",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "container",
+    "width": 1120,
+    "left": 160
+   },
+   {
+    "sel": "lp-film__inner",
+    "width": 960,
+    "left": 240
+   },
+   {
+    "sel": "lp-quote__inner",
+    "width": 1120,
+    "left": 160
+   },
+   {
+    "sel": "lp-reviews__head",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "container",
+    "width": 1120,
+    "left": 160
+   },
+   {
+    "sel": "lp-grid",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "container",
+    "width": 1120,
+    "left": 160
+   },
+   {
+    "sel": "container",
+    "width": 1120,
+    "left": 160
+   },
+   {
+    "sel": "container",
+    "width": 1120,
+    "left": 160
+   }
+  ]
+ }
+}

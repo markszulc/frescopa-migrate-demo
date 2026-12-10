@@ -1,0 +1,306 @@
+/* tile-grid — lifted from frescopa-atelier-landing-html.css (.lp-sec, .lp-head, .lp-grid,
+   .lp-card, .lp-step, .lp-review, .lp-bundle, .lp-score), mobile-first */
+
+/* design-system page: no smooth scroll (queued as a foundation request) */
+/* stylelint-disable no-descending-specificity -- rules grouped per part; no overlap */
+html:has(main .tile-grid) {
+  scroll-behavior: auto;
+}
+
+main > .section.tile-grid-container {
+  padding-block: clamp(4.5rem, 3rem + 6vw, 9.5rem);
+}
+
+/* ---------- head ---------- */
+.tile-grid .tile-grid-copy {
+  max-width: 44ch;
+}
+
+.tile-grid.steps .tile-grid-copy {
+  max-width: 52ch;
+}
+
+.tile-grid.reviews .tile-grid-copy {
+  max-width: 30ch;
+}
+
+.tile-grid .tile-grid-eyebrow p {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7em;
+  font-family: var(--font-mono);
+  font-size: var(--fs-eyebrow);
+  font-weight: 500;
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--terracotta);
+}
+
+.tile-grid .tile-grid-eyebrow p::before {
+  content: "";
+  width: 1.6em;
+  height: 1px;
+  background: currentcolor;
+  opacity: 0.5;
+}
+
+.tile-grid .tile-grid-title {
+  margin-top: 1rem;
+}
+
+.tile-grid .tile-grid-title :is(h1, h2) {
+  font-size: clamp(2rem, 1.4rem + 2.4vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--burgundy);
+}
+
+.tile-grid .tile-grid-lede {
+  margin-top: 1.1rem;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+
+.tile-grid.reviews .tile-grid-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.tile-grid .tile-grid-aside {
+  text-align: right;
+}
+
+.tile-grid .tile-grid-score {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--burgundy);
+}
+
+.tile-grid .tile-grid-aside .tile-grid-stars {
+  margin-top: 0.4rem;
+}
+
+.tile-grid .tile-grid-aside-note {
+  margin-top: 0.4rem;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.tile-grid .tile-grid-stars {
+  display: inline-flex;
+  gap: 2px;
+  fill: var(--amber);
+}
+
+/* ---------- grid ---------- */
+.tile-grid .tile-grid-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(258px, 1fr));
+  gap: 1.8rem;
+  margin-top: 3rem;
+}
+
+.tile-grid.steps .tile-grid-items {
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.6rem;
+}
+
+.tile-grid:is(.reviews, .bundles) .tile-grid-items {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  align-items: stretch;
+}
+
+.tile-grid .tile-grid-item {
+  padding: 2rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-md);
+}
+
+.tile-grid .tile-grid-name :is(h3, h4) {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--burgundy);
+}
+
+.tile-grid .tile-grid-text {
+  margin-top: 0.7rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+
+/* steps: a numbered circle over each step */
+.tile-grid.steps .tile-grid-item {
+  padding: 1.8rem;
+}
+
+.tile-grid .tile-grid-num p {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--cream);
+  background: var(--terracotta);
+}
+
+.tile-grid.steps .tile-grid-name {
+  margin-top: 1.1rem;
+}
+
+.tile-grid.steps .tile-grid-name :is(h3, h4) {
+  font-size: 1.35rem;
+}
+
+.tile-grid.steps .tile-grid-text {
+  margin-top: 0.6rem;
+}
+
+.tile-grid .tile-grid-note {
+  max-width: 60ch;
+  margin-top: 1.8rem;
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+}
+
+/* reviews: stars, quote, attribution */
+.tile-grid.reviews .tile-grid-item {
+  display: flex;
+  flex-direction: column;
+  padding: 1.8rem;
+}
+
+.tile-grid.reviews .tile-grid-item > .tile-grid-stars {
+  align-self: flex-start;
+}
+
+/* the authored quote / text fills the tile's free height (the source's flex: 1 element) */
+.tile-grid .tile-grid-quote,
+.tile-grid .tile-grid-quote blockquote,
+.tile-grid.bundles .tile-grid-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.tile-grid .tile-grid-quote blockquote,
+.tile-grid .tile-grid-quote blockquote p,
+.tile-grid.bundles .tile-grid-text p {
+  flex: 1 1 0%;
+}
+
+.tile-grid .tile-grid-quote {
+  flex: 1 1 0%;
+  margin-top: 1rem;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--ink);
+}
+
+.tile-grid .tile-grid-cite {
+  margin-top: 1.2rem;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+/* bundles: price group, action, the badged tile is featured */
+.tile-grid.bundles .tile-grid-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.tile-grid.bundles .tile-grid-text {
+  flex: 1 1 0%;
+  margin-top: 0.6rem;
+}
+
+.tile-grid.bundles .tile-grid-item.is-featured {
+  position: relative;
+  border: 2px solid var(--terracotta);
+  box-shadow: var(--shadow-lg);
+}
+
+.tile-grid .tile-grid-kicker:not(.tile-grid-num) {
+  position: absolute;
+  top: -0.8rem;
+  left: 2rem;
+}
+
+.tile-grid .tile-grid-kicker:not(.tile-grid-num) p {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.4em 0.75em;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--cream);
+  background: var(--burgundy);
+  border-radius: var(--r-pill);
+}
+
+.tile-grid .tile-grid-price {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  margin-top: 1.2rem;
+}
+
+.tile-grid .tile-grid-amount {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.tile-grid .tile-grid-price:has(> :only-child) {
+  display: block;
+}
+
+.tile-grid .tile-grid-was {
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.tile-grid .tile-grid-was :is(del, s) {
+  display: inline-block;
+}
+
+.tile-grid .tile-grid-action {
+  margin-top: 1.2rem;
+}
+
+.tile-grid .tile-grid-action p {
+  display: flex;
+}
+
+/* the source's design-system buttons: line box 1, border colour in the transition, and the
+   global a:hover colour outranking the button colour */
+.tile-grid a.button:any-link {
+  line-height: 1;
+  transition:
+    transform var(--dur-1) var(--ease-quint),
+    background-color var(--dur-1) var(--ease-quint),
+    box-shadow var(--dur-1) var(--ease-quint),
+    color var(--dur-1) var(--ease-quint),
+    border-color var(--dur-1) var(--ease-quint);
+}
+
+.tile-grid a.button:any-link:hover {
+  color: var(--terracotta-deep);
+}
+
+.tile-grid a.button.secondary:any-link:hover {
+  border-color: color-mix(in oklch, currentcolor 55%, transparent);
+}

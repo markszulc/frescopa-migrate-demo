@@ -1,0 +1,169 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "tile-grid",
+  "title": "Tile grid",
+  "looks": [
+    {
+      "name": "default",
+      "description": "feature cards, auto-fit 258px grid"
+    },
+    {
+      "name": "steps",
+      "class": "steps",
+      "description": "numbered terracotta circle over each step, auto-fit 240px, 52ch head"
+    },
+    {
+      "name": "reviews",
+      "class": "reviews",
+      "description": "star row + quote + attribution, head with a right-aligned score"
+    },
+    {
+      "name": "bundles",
+      "class": "bundles",
+      "description": "buying options: price group, CTA, badged tile featured (2px terracotta border)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "eyebrow",
+      "type": "text",
+      "part": "eyebrow",
+      "description": "head row: text before the heading"
+    },
+    {
+      "name": "heading",
+      "type": "text",
+      "required": true,
+      "part": "title"
+    },
+    {
+      "name": "lede",
+      "type": "text",
+      "part": "lede"
+    },
+    {
+      "name": "score",
+      "type": "text",
+      "part": "aside",
+      "description": "head row, second cell: the number (gets the star row), then its note"
+    },
+    {
+      "name": "tiles",
+      "type": "list",
+      "required": true,
+      "part": "items",
+      "of": [
+        {
+          "name": "kicker",
+          "type": "text",
+          "part": "kicker",
+          "description": "text before the tile heading: step number (steps) or badge (bundles; the badged tile is featured)"
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "part": "name"
+        },
+        {
+          "name": "text",
+          "type": "text",
+          "part": "text"
+        },
+        {
+          "name": "price",
+          "type": "text",
+          "part": "price",
+          "description": "plain lines after the text; the first is the amount, the rest small (strikethrough = was price)"
+        },
+        {
+          "name": "quote",
+          "type": "text",
+          "part": "quote",
+          "description": "reviews: blockquote"
+        },
+        {
+          "name": "attribution",
+          "type": "text",
+          "part": "cite"
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "part": "action"
+        }
+      ]
+    },
+    {
+      "name": "note",
+      "type": "text",
+      "part": "note",
+      "description": "trailing row of plain text under the grid"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".tile-grid-head"
+    },
+    {
+      "part": "copy",
+      "selector": ".tile-grid-copy"
+    },
+    {
+      "part": "eyebrow",
+      "selector": ".tile-grid-eyebrow"
+    },
+    {
+      "part": "title",
+      "selector": ".tile-grid-title"
+    },
+    {
+      "part": "lede",
+      "selector": ".tile-grid-lede"
+    },
+    {
+      "part": "aside",
+      "selector": ".tile-grid-aside"
+    },
+    {
+      "part": "items",
+      "selector": ".tile-grid-items"
+    },
+    {
+      "part": "item",
+      "selector": ".tile-grid-item"
+    },
+    {
+      "part": "kicker",
+      "selector": ".tile-grid-kicker"
+    },
+    {
+      "part": "name",
+      "selector": ".tile-grid-name"
+    },
+    {
+      "part": "text",
+      "selector": ".tile-grid-text"
+    },
+    {
+      "part": "price",
+      "selector": ".tile-grid-price"
+    },
+    {
+      "part": "quote",
+      "selector": ".tile-grid-quote"
+    },
+    {
+      "part": "cite",
+      "selector": ".tile-grid-cite"
+    },
+    {
+      "part": "action",
+      "selector": ".tile-grid-action"
+    },
+    {
+      "part": "note",
+      "selector": ".tile-grid-note"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "live": "stardust/replica/motion/frescopa-atelier.json",
+  "build": "stardust/replica/motion/frescopa-atelier-build.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 0,
+  "counts": {
+    "behaviors": 24,
+    "parity": 18,
+    "missing": 0,
+    "extra": 0,
+    "tolerance": 0,
+    "dead": 6,
+    "advisory": 0
+  },
+  "verdicts": [
+    {
+      "cls": "header",
+      "name": "scroll-morph",
+      "state": "parity",
+      "note": "Δheight 0px, restore on first upward sample, 600ms",
+      "line": "motion header scroll-morph: parity (Δheight 0px, restore on first upward sample, 600ms)"
+    },
+    {
+      "cls": "widget",
+      "name": ".dna__btn[data-profile=sunday]",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget .dna__btn[data-profile=sunday]: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "widget",
+      "name": "button.cal__day",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget button.cal__day: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "hover",
+      "name": ".card",
+      "state": "parity",
+      "note": "img.transform, self.boxShadow, self.transform; 800ms",
+      "line": "motion hover .card: parity (img.transform, self.boxShadow, self.transform; 800ms)"
+    },
+    {
+      "cls": "hover",
+      "name": ".btn--terracotta",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .btn--terracotta: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".nav a",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .nav a: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".link",
+      "state": "parity",
+      "note": "span.transform; 600ms",
+      "line": "motion hover .link: parity (span.transform; 600ms)"
+    },
+    {
+      "cls": "hover",
+      "name": ".footer__col a",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .footer__col a: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".dna__btn",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .dna__btn: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "transition",
+      "name": "background-color",
+      "state": "parity",
+      "note": "27 event(s) on live, 27 on build, 600ms",
+      "line": "motion transition background-color: parity (27 event(s) on live, 27 on build, 600ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "background-size",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 600ms",
+      "line": "motion transition background-size: parity (2 event(s) on live, 2 on build, 600ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-bottom-color",
+      "state": "parity",
+      "note": "12 event(s) on live, 12 on build, 600ms",
+      "line": "motion transition border-bottom-color: parity (12 event(s) on live, 12 on build, 600ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-left-color",
+      "state": "parity",
+      "note": "12 event(s) on live, 12 on build, 600ms",
+      "line": "motion transition border-left-color: parity (12 event(s) on live, 12 on build, 600ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-right-color",
+      "state": "parity",
+      "note": "12 event(s) on live, 12 on build, 600ms",
+      "line": "motion transition border-right-color: parity (12 event(s) on live, 12 on build, 600ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-top-color",
+      "state": "parity",
+      "note": "12 event(s) on live, 12 on build, 600ms",
+      "line": "motion transition border-top-color: parity (12 event(s) on live, 12 on build, 600ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "box-shadow",
+      "state": "parity",
+      "note": "5 event(s) on live, 5 on build, 600ms",
+      "line": "motion transition box-shadow: parity (5 event(s) on live, 5 on build, 600ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "color",
+      "state": "parity",
+      "note": "27 event(s) on live, 27 on build, 600ms",
+      "line": "motion transition color: parity (27 event(s) on live, 27 on build, 600ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "opacity",
+      "state": "parity",
+      "note": "23 event(s) on live, 23 on build, 900ms",
+      "line": "motion transition opacity: parity (23 event(s) on live, 23 on build, 900ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "transform",
+      "state": "parity",
+      "note": "32 event(s) on live, 32 on build, 900ms",
+      "line": "motion transition transform: parity (32 event(s) on live, 32 on build, 900ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "width",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 0ms",
+      "line": "motion transition width: parity (2 event(s) on live, 2 on build, 0ms)"
+    },
+    {
+      "cls": "class",
+      "name": "is-active",
+      "state": "parity",
+      "note": "added 12× on live, 12× on build",
+      "line": "motion class is-active: parity (added 12× on live, 12× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "is-hidden",
+      "state": "parity",
+      "note": "added 3× on live, 3× on build",
+      "line": "motion class is-hidden: parity (added 3× on live, 3× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "is-in",
+      "state": "parity",
+      "note": "added 20× on live, 20× on build",
+      "line": "motion class is-in: parity (added 20× on live, 20× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "is-scrolled",
+      "state": "parity",
+      "note": "added 2× on live, 2× on build",
+      "line": "motion class is-scrolled: parity (added 2× on live, 2× on build)"
+    }
+  ]
+}

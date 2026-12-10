@@ -1,0 +1,328 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:migrate",
+    "writtenAt": "2026-12-10T00:53:24Z",
+    "stardustVersion": "0.55.0"
+  },
+  "site": {
+    "originUrl": "https://markszulc.github.io/frescopa-atelier/",
+    "deployUrl": null,
+    "extractedAt": "2026-12-09T23:21:18.168Z",
+    "pageCap": 0,
+    "totalDiscovered": 9,
+    "crawled": 7
+  },
+  "direction": null,
+  "handsOff": true,
+  "flow": "replica",
+  "flowChosenAt": "2026-12-09T23:21:18.168Z",
+  "flowSource": "user-phrase",
+  "pages": [
+    {
+      "slug": "frescopa-atelier",
+      "url": "https://markszulc.github.io/frescopa-atelier/",
+      "title": "Fréscopa Atelier — Every morning, perfected.",
+      "type": "landing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T23:19:57.977Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-09T23:49:01Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-10T00:53:24Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/frescopa-atelier.json",
+      "prototypePath": "stardust/prototypes/frescopa-atelier-proposed.html",
+      "migratedPath": "stardust/migrated/frescopa-atelier/index.html"
+    },
+    {
+      "slug": "frescopa-atelier-index-html",
+      "url": "https://markszulc.github.io/frescopa-atelier/index.html",
+      "title": "Fréscopa Atelier — Every morning, perfected.",
+      "type": "landing",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T23:20:10.093Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/frescopa-atelier-index-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "duplicateOf": "frescopa-atelier"
+    },
+    {
+      "slug": "frescopa-atelier-landing-html",
+      "url": "https://markszulc.github.io/frescopa-atelier/landing.html",
+      "title": "Every morning,perfected.",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T23:20:14.632Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-10T00:40:21Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-10T00:53:24Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/frescopa-atelier-landing-html.json",
+      "prototypePath": "stardust/prototypes/frescopa-atelier-landing-html-proposed.html",
+      "migratedPath": "stardust/migrated/frescopa-atelier/landing.html"
+    },
+    {
+      "slug": "frescopa-atelier-blog-html",
+      "url": "https://markszulc.github.io/frescopa-atelier/blog.html",
+      "title": "Notes on the morning ritual.",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T23:20:04.180Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-10T00:11:03Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-10T00:53:24Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/frescopa-atelier-blog-html.json",
+      "prototypePath": "stardust/prototypes/frescopa-atelier-blog-html-proposed.html",
+      "migratedPath": "stardust/migrated/frescopa-atelier/blog.html"
+    },
+    {
+      "slug": "frescopa-atelier-machines-html",
+      "url": "https://markszulc.github.io/frescopa-atelier/machines.html",
+      "title": "Made in the workshop.",
+      "type": "catalog",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T23:20:14.626Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-10T00:25:00Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-10T00:25:00Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-10T00:53:24Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/frescopa-atelier-machines-html.json",
+      "prototypePath": "stardust/prototypes/frescopa-atelier-machines-html-proposed.html",
+      "migratedPath": "stardust/migrated/frescopa-atelier/machines.html"
+    },
+    {
+      "slug": "frescopa-atelier-beverages-html",
+      "url": "https://markszulc.github.io/frescopa-atelier/beverages.html",
+      "title": "Three ways to fill a cup.",
+      "type": "category",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T23:20:01.256Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-10T00:25:34Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-10T00:53:24Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/frescopa-atelier-beverages-html.json",
+      "prototypePath": "stardust/prototypes/frescopa-atelier-beverages-html-proposed.html",
+      "migratedPath": "stardust/migrated/frescopa-atelier/beverages.html"
+    },
+    {
+      "slug": "frescopa-atelier-cafe-html",
+      "url": "https://markszulc.github.io/frescopa-atelier/cafe.html",
+      "title": "Come taste the whole of Fréscopa.",
+      "type": "unique",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T23:20:05.962Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-10T00:45:21Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-10T00:53:24Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/frescopa-atelier-cafe-html.json",
+      "prototypePath": "stardust/prototypes/frescopa-atelier-cafe-html-proposed.html",
+      "migratedPath": "stardust/migrated/frescopa-atelier/cafe.html"
+    }
+  ],
+  "migrate": {
+    "at": "2026-12-10T00:52:32Z",
+    "outputDir": "stardust/migrated/",
+    "selfContained": true,
+    "pageMap": [
+      {
+        "sourceUrl": "/frescopa-atelier/",
+        "outputPath": "frescopa-atelier/index.html",
+        "slug": "frescopa-atelier",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/frescopa-atelier/landing.html",
+        "outputPath": "frescopa-atelier/landing.html",
+        "slug": "frescopa-atelier-landing-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/frescopa-atelier/blog.html",
+        "outputPath": "frescopa-atelier/blog.html",
+        "slug": "frescopa-atelier-blog-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/frescopa-atelier/machines.html",
+        "outputPath": "frescopa-atelier/machines.html",
+        "slug": "frescopa-atelier-machines-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/frescopa-atelier/beverages.html",
+        "outputPath": "frescopa-atelier/beverages.html",
+        "slug": "frescopa-atelier-beverages-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/frescopa-atelier/cafe.html",
+        "outputPath": "frescopa-atelier/cafe.html",
+        "slug": "frescopa-atelier-cafe-html",
+        "outputPathDefault": null
+      }
+    ],
+    "totalAssetsBundled": 27,
+    "bundledAssets": [
+      "canon.css",
+      "canon.js",
+      "fonts/HankenGrotesk-italic-latin-ext.woff2",
+      "fonts/HankenGrotesk-italic-latin.woff2",
+      "fonts/HankenGrotesk-normal-latin-ext.woff2",
+      "fonts/HankenGrotesk-normal-latin.woff2",
+      "fonts/SchibstedGrotesk-italic-latin-ext.woff2",
+      "fonts/SchibstedGrotesk-italic-latin.woff2",
+      "fonts/SchibstedGrotesk-normal-latin-ext.woff2",
+      "fonts/SchibstedGrotesk-normal-latin.woff2",
+      "fonts/fonts.css",
+      "frescopa-atelier-beverages-html.css",
+      "frescopa-atelier-blog-html.css",
+      "frescopa-atelier-cafe-html.css",
+      "frescopa-atelier-cafe-html.js",
+      "frescopa-atelier-landing-html.css",
+      "frescopa-atelier-machines-html.css",
+      "frescopa-atelier-machines-html.js",
+      "frescopa-atelier.css",
+      "frescopa-logo-light.svg",
+      "frescopa-logo.svg",
+      "images/cafe-interior.jpg",
+      "images/citrus-juice.jpg",
+      "images/espresso-pour.jpg",
+      "images/hero-machine.jpg",
+      "images/sustainability.jpg",
+      "images/tea-moment.jpg"
+    ],
+    "pages": [
+      {
+        "slug": "frescopa-atelier",
+        "file": "stardust/migrated/frescopa-atelier/index.html",
+        "assetsBundled": 20
+      },
+      {
+        "slug": "frescopa-atelier-landing-html",
+        "file": "stardust/migrated/frescopa-atelier/landing.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "frescopa-atelier-blog-html",
+        "file": "stardust/migrated/frescopa-atelier/blog.html",
+        "assetsBundled": 10
+      },
+      {
+        "slug": "frescopa-atelier-machines-html",
+        "file": "stardust/migrated/frescopa-atelier/machines.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "frescopa-atelier-beverages-html",
+        "file": "stardust/migrated/frescopa-atelier/beverages.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "frescopa-atelier-cafe-html",
+        "file": "stardust/migrated/frescopa-atelier/cafe.html",
+        "assetsBundled": 10
+      }
+    ],
+    "missingAssets": [],
+    "cleanedAssets": [],
+    "lastRun": {
+      "at": "2026-12-10T00:52:32Z",
+      "rendered": [
+        "frescopa-atelier",
+        "frescopa-atelier-landing-html",
+        "frescopa-atelier-blog-html",
+        "frescopa-atelier-machines-html",
+        "frescopa-atelier-beverages-html",
+        "frescopa-atelier-cafe-html"
+      ],
+      "unchanged": [],
+      "refused": [],
+      "passthrough": []
+    }
+  }
+}

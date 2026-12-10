@@ -1,0 +1,176 @@
+{
+  "generatedAt": "2026-12-10T05:14:09.630Z",
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://markszulc.github.io/frescopa-atelier/index.html",
+    "liveHost": "main--bc0af512--aemcoder.aem.live"
+  },
+  "stageCount": {
+    "identified": 7,
+    "prototyped": 6,
+    "deployed": 6,
+    "optimised": 6
+  },
+  "stageExclusive": {
+    "identified": 1,
+    "prototyped": 0,
+    "deployed": 0,
+    "optimised": 6
+  },
+  "pages": [
+    {
+      "slug": "frescopa-atelier",
+      "path": "/frescopa-atelier",
+      "stage": "optimised",
+      "templateId": "frescopa-atelier",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "frescopa-atelier-beverages-html",
+      "path": "/frescopa-atelier/beverages",
+      "stage": "optimised",
+      "templateId": "frescopa-atelier-beverages-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "frescopa-atelier-blog-html",
+      "path": "/frescopa-atelier/blog",
+      "stage": "optimised",
+      "templateId": "frescopa-atelier-blog-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "frescopa-atelier-cafe-html",
+      "path": "/frescopa-atelier/cafe",
+      "stage": "optimised",
+      "templateId": "frescopa-atelier-cafe-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "frescopa-atelier-index-html",
+      "path": "/frescopa-atelier/index.html",
+      "stage": "identified",
+      "templateId": "landing",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "frescopa-atelier-landing-html",
+      "path": "/frescopa-atelier/landing",
+      "stage": "optimised",
+      "templateId": "frescopa-atelier-landing-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "frescopa-atelier-machines-html",
+      "path": "/frescopa-atelier/machines",
+      "stage": "optimised",
+      "templateId": "frescopa-atelier-machines-html",
+      "isTemplate": true,
+      "openFindings": 0
+    }
+  ],
+  "templates": [
+    {
+      "id": "frescopa-atelier",
+      "archetype": "frescopa-atelier",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "frescopa-atelier-beverages-html",
+      "archetype": "frescopa-atelier-beverages-html",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "frescopa-atelier-blog-html",
+      "archetype": "frescopa-atelier-blog-html",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "frescopa-atelier-cafe-html",
+      "archetype": "frescopa-atelier-cafe-html",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "frescopa-atelier-landing-html",
+      "archetype": "frescopa-atelier-landing-html",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "frescopa-atelier-machines-html",
+      "archetype": "frescopa-atelier-machines-html",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    }
+  ],
+  "blocks": {
+    "total": 8,
+    "converted": 8
+  },
+  "quality": {
+    "overall": 100,
+    "dimensions": {
+      "brand-tensions": null,
+      "design-ux": null,
+      "accessibility": null,
+      "seo": null,
+      "content-conversion": null,
+      "ai-search": 100,
+      "cross-page": null
+    },
+    "severity": {
+      "P1": 0,
+      "P2": 0,
+      "P3": 0
+    },
+    "history": [
+      100
+    ]
+  },
+  "findings": {
+    "byFixability": {
+      "out-of-scope": 6
+    },
+    "byAutofix": {}
+  }
+}

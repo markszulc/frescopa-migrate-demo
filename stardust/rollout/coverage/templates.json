@@ -1,0 +1,129 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-10T00:53:43.895Z",
+    "readArtifacts": [
+      "stardust/migrated"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-10T05:10:05.066Z",
+  "templates": [
+    {
+      "id": "frescopa-atelier",
+      "representativeSlug": "frescopa-atelier",
+      "pages": [
+        "frescopa-atelier"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "card-grid",
+        "closing-cta-band",
+        "flavour-dna",
+        "photo-hero"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "frescopa-atelier-beverages-html",
+      "representativeSlug": "frescopa-atelier-beverages-html",
+      "pages": [
+        "frescopa-atelier-beverages-html"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "closing-cta-band",
+        "media-split",
+        "page-intro"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "frescopa-atelier-blog-html",
+      "representativeSlug": "frescopa-atelier-blog-html",
+      "pages": [
+        "frescopa-atelier-blog-html"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "card-grid",
+        "chip-filter",
+        "page-intro"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "frescopa-atelier-cafe-html",
+      "representativeSlug": "frescopa-atelier-cafe-html",
+      "pages": [
+        "frescopa-atelier-cafe-html"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "card-grid",
+        "closing-cta-band",
+        "media-split",
+        "photo-hero"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "frescopa-atelier-landing-html",
+      "representativeSlug": "frescopa-atelier-landing-html",
+      "pages": [
+        "frescopa-atelier-landing-html"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "closing-cta-band",
+        "flavour-dna",
+        "photo-hero"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "frescopa-atelier-machines-html",
+      "representativeSlug": "frescopa-atelier-machines-html",
+      "pages": [
+        "frescopa-atelier-machines-html"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "chip-filter",
+        "page-intro",
+        "product-family"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    }
+  ]
+}

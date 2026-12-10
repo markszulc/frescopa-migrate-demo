@@ -1,0 +1,79 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "product-family",
+  "title": "Product family",
+  "properties": [
+    {
+      "name": "eyebrow",
+      "type": "text",
+      "part": "eyebrow",
+      "description": "head row, heading cell: short text before the heading (family · tier)"
+    },
+    {
+      "name": "heading",
+      "type": "text",
+      "required": true,
+      "part": "title",
+      "description": "head row: the family h2"
+    },
+    {
+      "name": "lede",
+      "type": "text",
+      "part": "lede",
+      "description": "head row, heading cell: text after the heading"
+    },
+    {
+      "name": "how-it-differs",
+      "type": "text",
+      "part": "note",
+      "description": "head row, second cell: first line = label, the rest = note text"
+    },
+    {
+      "name": "family-label",
+      "type": "text",
+      "part": "family",
+      "description": "a row with neither heading nor picture (\"Also in this family\"); the machines after it render as compact rows"
+    },
+    {
+      "name": "products",
+      "type": "list",
+      "required": true,
+      "part": "machine",
+      "description": "one row per machine: picture cell (may be empty) | text cell",
+      "of": [
+        { "name": "image", "type": "image", "part": "media", "description": "optional; without one the empty-image placeholder is drawn (caption = name, aria-hidden)" },
+        { "name": "badge", "type": "text", "part": "badge", "description": "a line before the category — pill over the photo" },
+        { "name": "category", "type": "text", "part": "cat", "description": "the last line before the name" },
+        { "name": "name", "type": "text", "required": true, "part": "name", "description": "h3" },
+        { "name": "blurb", "type": "text", "part": "blurb" },
+        { "name": "points", "type": "list", "part": "points", "description": "a list makes the machine the flagship feature; each point gets a drawn arrow" },
+        { "name": "price", "type": "text", "part": "price", "description": "a line starting with a currency sign" },
+        { "name": "action", "type": "link", "part": "action", "description": "plain link = small text link; <strong> = terracotta button; <em> = cream button; a trailing → becomes span.arrow" }
+      ]
+    }
+  ],
+  "anatomy": [
+    { "part": "head", "selector": ".product-family-head" },
+    { "part": "eyebrow", "selector": ".product-family-eyebrow" },
+    { "part": "title", "selector": ".product-family-title" },
+    { "part": "lede", "selector": ".product-family-lede" },
+    { "part": "note", "selector": ".product-family-note" },
+    { "part": "machine", "selector": ".product-family-machine", "repeats": true },
+    { "part": "media", "selector": ".product-family-media" },
+    { "part": "badge", "selector": ".product-family-badge" },
+    { "part": "cat", "selector": ".product-family-cat" },
+    { "part": "name", "selector": ".product-family-name" },
+    { "part": "blurb", "selector": ".product-family-blurb" },
+    { "part": "points", "selector": ".product-family-points" },
+    { "part": "price", "selector": ".product-family-price" },
+    { "part": "action", "selector": ".product-family-action" },
+    { "part": "family", "selector": ".product-family-family" },
+    { "part": "grid", "selector": ".product-family-grid" }
+  ],
+  "looks": [
+    {
+      "name": "default",
+      "description": "one family band (section-metadata `Cat | <label>` for chip-filter); visible bands striped paper / paper-2, re-striped when a filter hides one. Layout by content: a machine with points = flagship feature (photo | body, xl radius, shadow-md); machines after a family label = compact rows (190px media | text + buy); a lone remaining machine = solo card (xl radius, shadow-sm, cream button); several = card grid (auto-fill 280px, 4:3 media). The card grid closes every band (empty when no cards), keeping the source's 2.2rem foot."
+    }
+  ]
+}

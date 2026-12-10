@@ -1,0 +1,177 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/plan",
+    "writtenAt": "2026-12-10T00:54:24.865Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-10T00:54:24.865Z",
+  "fragments": [],
+  "deliveryOrder": [
+    "frescopa-atelier",
+    "frescopa-atelier-beverages-html",
+    "frescopa-atelier-blog-html",
+    "frescopa-atelier-cafe-html",
+    "frescopa-atelier-landing-html",
+    "frescopa-atelier-machines-html"
+  ],
+  "steps": [
+    {
+      "slug": "frescopa-atelier",
+      "path": "/frescopa-atelier",
+      "templateId": "frescopa-atelier",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "photo-hero",
+          "edsBlockName": "photo-hero"
+        },
+        {
+          "id": "closing-cta-band",
+          "edsBlockName": "closing-cta-band"
+        },
+        {
+          "id": "flavour-dna",
+          "edsBlockName": "flavour-dna"
+        },
+        {
+          "id": "card-grid",
+          "edsBlockName": "card-grid"
+        }
+      ],
+      "reuse": []
+    },
+    {
+      "slug": "frescopa-atelier-beverages-html",
+      "path": "/frescopa-atelier/beverages",
+      "templateId": "frescopa-atelier-beverages-html",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "page-intro",
+          "edsBlockName": "page-intro"
+        },
+        {
+          "id": "media-split",
+          "edsBlockName": "media-split"
+        }
+      ],
+      "reuse": [
+        {
+          "id": "closing-cta-band",
+          "edsBlockName": "closing-cta-band",
+          "convertedBy": "frescopa-atelier"
+        }
+      ]
+    },
+    {
+      "slug": "frescopa-atelier-blog-html",
+      "path": "/frescopa-atelier/blog",
+      "templateId": "frescopa-atelier-blog-html",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "chip-filter",
+          "edsBlockName": "chip-filter"
+        }
+      ],
+      "reuse": [
+        {
+          "id": "page-intro",
+          "edsBlockName": "page-intro",
+          "convertedBy": "frescopa-atelier-beverages-html"
+        },
+        {
+          "id": "card-grid",
+          "edsBlockName": "card-grid",
+          "convertedBy": "frescopa-atelier"
+        }
+      ]
+    },
+    {
+      "slug": "frescopa-atelier-cafe-html",
+      "path": "/frescopa-atelier/cafe",
+      "templateId": "frescopa-atelier-cafe-html",
+      "status": "pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": [
+        {
+          "id": "photo-hero",
+          "edsBlockName": "photo-hero",
+          "convertedBy": "frescopa-atelier"
+        },
+        {
+          "id": "closing-cta-band",
+          "edsBlockName": "closing-cta-band",
+          "convertedBy": "frescopa-atelier"
+        },
+        {
+          "id": "media-split",
+          "edsBlockName": "media-split",
+          "convertedBy": "frescopa-atelier-beverages-html"
+        },
+        {
+          "id": "card-grid",
+          "edsBlockName": "card-grid",
+          "convertedBy": "frescopa-atelier"
+        }
+      ]
+    },
+    {
+      "slug": "frescopa-atelier-landing-html",
+      "path": "/frescopa-atelier/landing",
+      "templateId": "frescopa-atelier-landing-html",
+      "status": "pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": [
+        {
+          "id": "photo-hero",
+          "edsBlockName": "photo-hero",
+          "convertedBy": "frescopa-atelier"
+        },
+        {
+          "id": "closing-cta-band",
+          "edsBlockName": "closing-cta-band",
+          "convertedBy": "frescopa-atelier"
+        },
+        {
+          "id": "flavour-dna",
+          "edsBlockName": "flavour-dna",
+          "convertedBy": "frescopa-atelier"
+        }
+      ]
+    },
+    {
+      "slug": "frescopa-atelier-machines-html",
+      "path": "/frescopa-atelier/machines",
+      "templateId": "frescopa-atelier-machines-html",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "product-family",
+          "edsBlockName": "product-family"
+        }
+      ],
+      "reuse": [
+        {
+          "id": "page-intro",
+          "edsBlockName": "page-intro",
+          "convertedBy": "frescopa-atelier-beverages-html"
+        },
+        {
+          "id": "chip-filter",
+          "edsBlockName": "chip-filter",
+          "convertedBy": "frescopa-atelier-blog-html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1076 @@
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/frescopa-atelier-cafe-html-1440/vdiff-iter1/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 1000,
+  "textLen": 7767,
+  "images": [
+   {
+    "src": "frescopa-logo-light.svg",
+    "natural": "1391x378",
+    "rendered": "110x30",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa-logo.svg",
+    "natural": "1391x378",
+    "rendered": "110x30",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cafe-interior.jpg",
+    "natural": "1408x768",
+    "rendered": "1440x720",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "espresso-pour.jpg",
+    "natural": "1408x768",
+    "rendered": "482x385",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hero-machine.jpg",
+    "natural": "1408x768",
+    "rendered": "482x385",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tea-moment.jpg",
+    "natural": "1408x768",
+    "rendered": "482x385",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa-logo-light.svg",
+    "natural": "1391x378",
+    "rendered": "140x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Come taste the whole of Fréscopa",
+    "color": "oklch(0.945 0.016 80)",
+    "fontSize": "70.4px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Reasons to make the trip.",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "44.8px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Taste before you commit",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "20px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Meet the machines",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "20px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Learn from the team",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "20px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Somewhere to linger",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "20px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Three rooms, one long morning.",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "44.8px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Every drink we make, poured to o",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "35.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Get your hands on the whole line",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "35.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Learn something, meet someone.",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "35.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "This week at the table.",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "44.8px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Origins cupping",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "20.8px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Latte-art lab",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "20.8px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Home brewing 101",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "20.8px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Slow morning cupping",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "20.8px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "There's a Fréscopa in your town.",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "57.6px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Fréscopa flagship",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "38.4px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Williamsburg",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Seaport",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Back Bay",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Rittenhouse",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Georgetown",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Ponce City Market",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa West Loop",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Wicker Park",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa North Loop",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Crossroads",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa RiNo",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa South Congress",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa The Domain",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Deep Ellum",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa The Heights",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Wynwood",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Warehouse District",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Ferry Building",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Hayes Valley",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Capitol Hill",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Ballard",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Pearl District",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Arts District",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Silver Lake",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Little Italy",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Roosevelt Row",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "A guided hour with the machine t",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "44.8px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Reserve your tour",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "24px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "The kettle's on. The door's open",
+    "color": "oklch(0.945 0.016 80)",
+    "fontSize": "51.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Shop",
+    "color": "oklch(0.79 0.128 74)",
+    "fontSize": "11.52px",
+    "family": "Hanken Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "color": "oklch(0.79 0.128 74)",
+    "fontSize": "11.52px",
+    "family": "Hanken Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Support",
+    "color": "oklch(0.79 0.128 74)",
+    "fontSize": "11.52px",
+    "family": "Hanken Grotesk",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "The café & showroom",
+    "color": "oklch(0.79 0.128 74)"
+   },
+   {
+    "text": "Why come in",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "The experience",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "01 · The taste bar",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "02 · The showroom",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "03 · The table",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "What's on",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "Free with a drink unless",
+    "color": "oklch(0.43 0.022 52)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "fr-ftr__inner",
+    "width": 1120,
+    "left": 160
+   },
+   {
+    "sel": "fr-ftr__legal",
+    "width": 1120,
+    "left": 160
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 7373,
+  "textLen": 7767,
+  "images": [
+   {
+    "src": "frescopa-logo-light.svg",
+    "natural": "1391x378",
+    "rendered": "110x30",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa-logo.svg",
+    "natural": "1391x378",
+    "rendered": "110x30",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cafe-interior.jpg",
+    "natural": "1408x768",
+    "rendered": "1440x720",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "espresso-pour.jpg",
+    "natural": "1408x768",
+    "rendered": "482x385",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hero-machine.jpg",
+    "natural": "1408x768",
+    "rendered": "482x385",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tea-moment.jpg",
+    "natural": "1408x768",
+    "rendered": "482x385",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa-logo-light.svg",
+    "natural": "1391x378",
+    "rendered": "140x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Come taste the whole of Fréscopa",
+    "color": "oklch(0.945 0.016 80)",
+    "fontSize": "70.4px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Reasons to make the trip.",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "44.8px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Taste before you commit",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "20px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Meet the machines",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "20px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Learn from the team",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "20px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Somewhere to linger",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "20px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Three rooms, one long morning.",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "44.8px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Every drink we make, poured to o",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "35.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Get your hands on the whole line",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "35.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Learn something, meet someone.",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "35.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "This week at the table.",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "44.8px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Origins cupping",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "20.8px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Latte-art lab",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "20.8px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Home brewing 101",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "20.8px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Slow morning cupping",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "20.8px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "There's a Fréscopa in your town.",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "57.6px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Fréscopa flagship",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "38.4px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Williamsburg",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Seaport",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Back Bay",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Rittenhouse",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Georgetown",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Ponce City Market",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa West Loop",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Wicker Park",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa North Loop",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Crossroads",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa RiNo",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa South Congress",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa The Domain",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Deep Ellum",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa The Heights",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Wynwood",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Warehouse District",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Ferry Building",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Hayes Valley",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Capitol Hill",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Ballard",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Pearl District",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Arts District",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Silver Lake",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Little Italy",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fréscopa Roosevelt Row",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "19.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "A guided hour with the machine t",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "44.8px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Reserve your tour",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "24px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "You're on the list, .",
+    "color": "oklch(0.34 0.093 25)",
+    "fontSize": "27.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "The kettle's on. The door's open",
+    "color": "oklch(0.945 0.016 80)",
+    "fontSize": "51.2px",
+    "family": "Schibsted Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Shop",
+    "color": "oklch(0.79 0.128 74)",
+    "fontSize": "11.52px",
+    "family": "Hanken Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Company",
+    "color": "oklch(0.79 0.128 74)",
+    "fontSize": "11.52px",
+    "family": "Hanken Grotesk",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Support",
+    "color": "oklch(0.79 0.128 74)",
+    "fontSize": "11.52px",
+    "family": "Hanken Grotesk",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "The café & showroom",
+    "color": "oklch(0.79 0.128 74)"
+   },
+   {
+    "text": "Why come in",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "The experience",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "01 · The taste bar",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "02 · The showroom",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "03 · The table",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "What's on",
+    "color": "oklch(0.605 0.116 44)"
+   },
+   {
+    "text": "Free with a drink unless",
+    "color": "oklch(0.43 0.022 52)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "cf-hero__inner",
+    "width": 1120,
+    "left": 160
+   },
+   {
+    "sel": "cf-reasons",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "cf-room",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "cf-room",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "cf-room",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "cf-whatson__head",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "cf-events",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "cf-flag",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "cf-finder__grid",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "cf-tour",
+    "width": 1024,
+    "left": 208
+   },
+   {
+    "sel": "container",
+    "width": 1120,
+    "left": 160
+   },
+   {
+    "sel": "container",
+    "width": 1120,
+    "left": 160
+   }
+  ]
+ }
+}

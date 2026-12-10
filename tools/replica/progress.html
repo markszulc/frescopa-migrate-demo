@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Migration result</title>
+<link rel="stylesheet" href="spectrum.css">
+<style>
+  body { background-color: var(--spectrum-bg-app); }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 24px 64px; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .meta { color: var(--spectrum-text-subdued); margin: 0 0 24px; }
+  .spectrum-panel { margin-bottom: 16px; }
+  .spectrum-panel-header { margin: 0; padding: 0 16px; }
+  details.spectrum-panel > summary { cursor: pointer; list-style: none; }
+  details.spectrum-panel > summary::-webkit-details-marker { display: none; }
+  details.spectrum-panel > summary > h2 { margin: 0; font: inherit; }
+  details.spectrum-panel > summary > h2::before { content: "\25B8"; display: inline-block; width: 1em; margin-right: 6px; color: var(--spectrum-text-subdued); }
+  details.spectrum-panel[open] > summary > h2::before { content: "\25BE"; }
+  .panel-body { padding: 16px; }
+  .panel-body > :last-child { margin-bottom: 0; }
+  .bar { height: 8px; border-radius: 9999px; background-color: var(--spectrum-gray-200); overflow: hidden; }
+  .bar span { display: block; height: 100%; background-color: var(--spectrum-accent-bg); }
+  ol.steps { list-style: none; padding: 0; margin: 0; }
+  ol.steps li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; }
+  ol.steps li + li { border-top: 1px solid var(--spectrum-gray-200); }
+  details summary { cursor: pointer; }
+  table.pages { margin-top: 8px; }
+  table.pages td { word-break: break-all; }
+  table.pages td .spectrum-badge { word-break: normal; }
+  @media (max-width: 400px) { table.pages th, table.pages td { padding: 8px 4px; } }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: 8px; text-align: left; border-bottom: 1px solid var(--spectrum-gray-200); }
+  th { color: var(--spectrum-text-subdued); font-weight: 700; }
+  .panel-body h3 { margin: 16px 0 4px; }
+  ol.todo { padding-left: 20px; margin: 0 0 16px; }
+  ol.todo li { margin: 6px 0; }
+  ul.all { columns: 2; margin: 4px 0; padding-left: 18px; }
+  .spectrum-panel-header .spectrum-badge { margin-left: 8px; vertical-align: middle; }
+  #blocks-used table.blocks { table-layout: fixed; }
+  #blocks-used table.blocks th:nth-child(1) { width: 26%; }
+  #blocks-used table.blocks th:nth-child(2) { width: 32%; }
+  #blocks-used td { overflow-wrap: break-word; vertical-align: top; }
+  #blocks-used td:last-child { overflow-wrap: anywhere; }
+  #blocks-used tr.group td { border-top: 1px solid var(--spectrum-gray-300); }
+  #blocks-used td.block { font-weight: 700; }
+  #blocks-used .block-pages { display: block; font-weight: 400; color: var(--spectrum-text-subdued); }
+  #blocks-used .variant { display: inline-block; padding: 0 6px; margin: 0 4px 2px 0; border: 1px solid var(--spectrum-gray-300); border-radius: var(--spectrum-radius-sm); font-family: var(--spectrum-font-code); }
+  #blocks-used .variant-inline { font-family: var(--spectrum-font-code); font-weight: 400; color: var(--spectrum-text-subdued); }
+  #blocks-used .default, #blocks-used .blocks-count { color: var(--spectrum-text-subdued); }
+  #blocks-used .default { font-style: italic; }
+  #blocks-used .blocks-count { margin: 0; }
+  #blocks-used button.more { padding: 0; border: 0; background: none; color: var(--spectrum-text-accent); font: inherit; cursor: pointer; text-decoration: underline; }
+  #blocks-used .blocks-popover { width: min(520px, 90vw); max-height: 80vh; overflow: auto; overflow-wrap: anywhere; padding: 16px 20px; border: 1px solid var(--spectrum-gray-300); border-radius: var(--spectrum-radius-lg); background-color: var(--spectrum-bg-layer-1); box-shadow: var(--spectrum-shadow-elevated); }
+  #blocks-used .blocks-popover::backdrop { background-color: color-mix(in srgb, var(--spectrum-gray-900) 35%, transparent); }
+  #blocks-used .popover-head { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
+  #blocks-used .popover-head h3 { margin: 0; }
+  #blocks-used ul.popover-pages { columns: 2; padding-left: 20px; margin: 12px 0 0; }
+  #blocks-used ul.popover-pages li { padding: 4px 0; break-inside: avoid; }
+  /* A browser without the popover API would show every page list inline; ':popover-open' is invalid there. */
+  @supports not selector(:popover-open) {
+    #blocks-used .blocks-popover, #blocks-used .more { display: none; }
+  }
+  #blocks-used .bp-radio { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  #blocks-used .bp-page, #blocks-used .bp-range { display: none; }
+  #blocks-used .pager { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 12px; flex-wrap: wrap; }
+  #blocks-used .labels { display: flex; flex-wrap: wrap; gap: 4px; }
+  #blocks-used .bp-radio:focus-visible ~ .pager label { outline: 2px solid var(--spectrum-focus-ring); }
+  #bp-1:checked ~ table .bp-page-1 { display: table-row-group; }
+  #bp-1:checked ~ .pager .bp-range-1 { display: inline; }
+  #bp-1:checked ~ .pager label[for="bp-1"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-2:checked ~ table .bp-page-2 { display: table-row-group; }
+  #bp-2:checked ~ .pager .bp-range-2 { display: inline; }
+  #bp-2:checked ~ .pager label[for="bp-2"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-3:checked ~ table .bp-page-3 { display: table-row-group; }
+  #bp-3:checked ~ .pager .bp-range-3 { display: inline; }
+  #bp-3:checked ~ .pager label[for="bp-3"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Migration result</h1>
+    <span class="spectrum-badge spectrum-badge--positive">Ready</span>
+  </header>
+  <p class="meta">Source site: <a href="https://markszulc.github.io/frescopa-atelier/index.html" target="_blank" rel="noopener">https://markszulc.github.io/frescopa-atelier/index.html</a><br>Preview site: <a href="https://main--bc0af512--aemcoder.aem.page/" target="_blank" rel="noopener">https://main--bc0af512--aemcoder.aem.page/</a><br>Finished: 2026-12-10 05:15 UTC</p>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>What's done</h2></summary>
+    <div class="panel-body">
+      <p>Your site is fully moved: all six pages are live on the new platform and match your current site side by side on desktop, mobile and wide screens. Old addresses forward to the new pages, links and interactive features check out, and your authors have a ready-made library of the site&#39;s building blocks.</p>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>Next steps</h2></summary>
+    <div class="panel-body">
+      <p>Handover: a short list of optional follow-ups for you, such as connecting the newsletter signup to your mailing list and switching on any analytics you want.</p>
+      <ol class="todo">
+        <li><strong>Make it yours.</strong> Move this result into your own site and GitHub repository: use <strong>Make it yours</strong> on this migration in AEM Coder.</li>
+        <li><strong>Review the pages</strong> on the <a href="https://main--bc0af512--aemcoder.aem.page/" target="_blank" rel="noopener">preview site</a>.</li>
+      </ol>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>Pages</h2></summary>
+    <div class="panel-body">
+      <p>This migration covers 9 pages. 6 of 9 are published on the preview site; 6 have passed the side-by-side check against the original.</p>
+      <details open>
+        <summary>9 pages in this migration</summary>
+        <table class="pages">
+          <thead><tr><th>Source page</th><th>On the preview site</th><th>Status</th></tr></thead>
+          <tbody>
+          <tr><td><a href="https://markszulc.github.io/frescopa-atelier/" target="_blank" rel="noopener">https://markszulc.github.io/frescopa-atelier/</a></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier" target="_blank" rel="noopener">Fréscopa Atelier — Every morning, perfected.</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://markszulc.github.io/frescopa-atelier/%7B%7B%20featured.href%20%7D%7D" target="_blank" rel="noopener">https://markszulc.github.io/frescopa-atelier/%7B%7B%20featured.href%20%7D%7D</a></td><td>—</td><td><span class="spectrum-badge">Upcoming</span></td></tr>
+          <tr><td><a href="https://markszulc.github.io/frescopa-atelier/%7B%7B%20post.href%20%7D%7D" target="_blank" rel="noopener">https://markszulc.github.io/frescopa-atelier/%7B%7B%20post.href%20%7D%7D</a></td><td>—</td><td><span class="spectrum-badge">Upcoming</span></td></tr>
+          <tr><td><a href="https://markszulc.github.io/frescopa-atelier/beverages.html" target="_blank" rel="noopener">https://markszulc.github.io/frescopa-atelier/beverages.html</a></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/beverages" target="_blank" rel="noopener">Three ways to fill a cup.</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://markszulc.github.io/frescopa-atelier/blog.html" target="_blank" rel="noopener">https://markszulc.github.io/frescopa-atelier/blog.html</a></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/blog" target="_blank" rel="noopener">Notes on the morning ritual.</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://markszulc.github.io/frescopa-atelier/cafe.html" target="_blank" rel="noopener">https://markszulc.github.io/frescopa-atelier/cafe.html</a></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/cafe" target="_blank" rel="noopener">Come taste the whole of Fréscopa.</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://markszulc.github.io/frescopa-atelier/index.html" target="_blank" rel="noopener">https://markszulc.github.io/frescopa-atelier/index.html</a></td><td>—</td><td><span class="spectrum-badge">Upcoming</span></td></tr>
+          <tr><td><a href="https://markszulc.github.io/frescopa-atelier/landing.html" target="_blank" rel="noopener">https://markszulc.github.io/frescopa-atelier/landing.html</a></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/landing" target="_blank" rel="noopener">Every morning, perfected.</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://markszulc.github.io/frescopa-atelier/machines.html" target="_blank" rel="noopener">https://markszulc.github.io/frescopa-atelier/machines.html</a></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/machines" target="_blank" rel="noopener">Made in the workshop.</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          </tbody>
+        </table>
+      </details>
+    </div>
+  </details>
+
+  <details class="spectrum-panel">
+    <summary class="spectrum-panel-header"><h2>Page templates</h2></summary>
+    <div class="panel-body">
+      <table>
+        <thead><tr><th>Template</th><th>Pages</th><th>Desktop</th><th>Mobile</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>Machines range</td><td>1</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Beverages</td><td>1</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Home page</td><td>2</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Journal</td><td>1</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Atelier machine story</td><td>1</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Café</td><td>1</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" id="blocks-used">
+    <summary class="spectrum-panel-header"><h2>Blocks used</h2></summary>
+    <div class="panel-body">
+      <p>13 blocks in 38 variants across 6 pages. These are the building blocks your authors will work with.</p>
+      <input type="radio" name="blocks-page" id="bp-1" class="bp-radio" checked>
+      <input type="radio" name="blocks-page" id="bp-2" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-3" class="bp-radio">
+      <table class="blocks">
+        <thead><tr><th>Block</th><th>Variant</th><th>Pages</th></tr></thead>
+        <tbody class="bp-page bp-page-1">
+          <tr class="group"><td class="block" rowspan="4">closing-cta-band<span class="block-pages">4 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier" target="_blank" rel="noopener">Fréscopa Atelier — Every morning, perfected.</a></td></tr>
+          <tr><td><span class="variant">corner-glow</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/beverages" target="_blank" rel="noopener">Three ways to fill a cup.</a></td></tr>
+          <tr><td><span class="variant">corner-glow</span><span class="variant">invite</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/cafe" target="_blank" rel="noopener">Come taste the whole of Fréscopa.</a></td></tr>
+          <tr><td><span class="variant">story</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/landing" target="_blank" rel="noopener">Every morning, perfected.</a></td></tr>
+          <tr class="group"><td class="block" rowspan="7">card-grid<span class="block-pages">3 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier" target="_blank" rel="noopener">Fréscopa Atelier — Every morning, perfected.</a></td></tr>
+          <tr><td><span class="variant">events</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/cafe" target="_blank" rel="noopener">Come taste the whole of Fréscopa.</a></td></tr>
+          <tr><td><span class="variant">feature</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/blog" target="_blank" rel="noopener">Notes on the morning ritual.</a></td></tr>
+          <tr><td><span class="variant">finder</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/cafe" target="_blank" rel="noopener">Come taste the whole of Fréscopa.</a></td></tr>
+          <tr><td><span class="variant">posts</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/blog" target="_blank" rel="noopener">Notes on the morning ritual.</a></td></tr>
+          <tr><td><span class="variant">reasons</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/cafe" target="_blank" rel="noopener">Come taste the whole of Fréscopa.</a></td></tr>
+          <tr><td><span class="variant">stats</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/cafe" target="_blank" rel="noopener">Come taste the whole of Fréscopa.</a></td></tr>
+          <tr class="group"><td class="block" rowspan="3">page-intro<span class="block-pages">3 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/blog" target="_blank" rel="noopener">Notes on the morning ritual.</a></td></tr>
+          <tr><td><span class="variant">crumbs</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/machines" target="_blank" rel="noopener">Made in the workshop.</a></td></tr>
+          <tr><td><span class="variant">narrow</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/beverages" target="_blank" rel="noopener">Three ways to fill a cup.</a></td></tr>
+          <tr class="group"><td class="block" rowspan="5">photo-hero<span class="block-pages">3 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier" target="_blank" rel="noopener">Fréscopa Atelier — Every morning, perfected.</a></td></tr>
+          <tr><td><span class="variant">band</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier" target="_blank" rel="noopener">Fréscopa Atelier — Every morning, perfected.</a></td></tr>
+          <tr><td><span class="variant">cafe</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/cafe" target="_blank" rel="noopener">Come taste the whole of Fréscopa.</a></td></tr>
+          <tr><td><span class="variant">quote</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/landing" target="_blank" rel="noopener">Every morning, perfected.</a></td></tr>
+          <tr><td><span class="variant">story</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/landing" target="_blank" rel="noopener">Every morning, perfected.</a></td></tr>
+          <tr class="group"><td class="block" rowspan="2">chip-filter<span class="block-pages">2 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/blog" target="_blank" rel="noopener">Notes on the morning ritual.</a></td></tr>
+          <tr><td><span class="variant">sticky</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/machines" target="_blank" rel="noopener">Made in the workshop.</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-2">
+          <tr class="group"><td class="block" rowspan="3">flavour-dna<span class="block-pages">2 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier" target="_blank" rel="noopener">Fréscopa Atelier — Every morning, perfected.</a></td></tr>
+          <tr><td><span class="variant">calendar</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier" target="_blank" rel="noopener">Fréscopa Atelier — Every morning, perfected.</a></td></tr>
+          <tr><td><span class="variant">paired</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/landing" target="_blank" rel="noopener">Every morning, perfected.</a></td></tr>
+          <tr class="group"><td class="block" rowspan="3">media-split<span class="block-pages">2 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/beverages" target="_blank" rel="noopener">Three ways to fill a cup.</a> <span class="blocks-count">×3</span></td></tr>
+          <tr><td><span class="variant">flagship</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/cafe" target="_blank" rel="noopener">Come taste the whole of Fréscopa.</a></td></tr>
+          <tr><td><span class="variant">rooms</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/cafe" target="_blank" rel="noopener">Come taste the whole of Fréscopa.</a></td></tr>
+          <tr class="group"><td class="block">chip-band<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/landing" target="_blank" rel="noopener">Every morning, perfected.</a></td></tr>
+          <tr class="group"><td class="block" rowspan="3">columns<span class="block-pages">1 page</span></td><td><span class="variant">intro</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier" target="_blank" rel="noopener">Fréscopa Atelier — Every morning, perfected.</a></td></tr>
+          <tr><td><span class="variant">quotes</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier" target="_blank" rel="noopener">Fréscopa Atelier — Every morning, perfected.</a></td></tr>
+          <tr><td><span class="variant">split</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier" target="_blank" rel="noopener">Fréscopa Atelier — Every morning, perfected.</a></td></tr>
+          <tr class="group"><td class="block">film-band<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/landing" target="_blank" rel="noopener">Every morning, perfected.</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-3">
+          <tr class="group"><td class="block">product-family<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/machines" target="_blank" rel="noopener">Made in the workshop.</a> <span class="blocks-count">×4</span></td></tr>
+          <tr class="group"><td class="block" rowspan="4">tile-grid<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/landing" target="_blank" rel="noopener">Every morning, perfected.</a></td></tr>
+          <tr><td><span class="variant">bundles</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/landing" target="_blank" rel="noopener">Every morning, perfected.</a></td></tr>
+          <tr><td><span class="variant">reviews</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/landing" target="_blank" rel="noopener">Every morning, perfected.</a></td></tr>
+          <tr><td><span class="variant">steps</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/landing" target="_blank" rel="noopener">Every morning, perfected.</a></td></tr>
+          <tr class="group"><td class="block">widget<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--bc0af512--aemcoder.aem.page/frescopa-atelier/cafe" target="_blank" rel="noopener">Come taste the whole of Fréscopa.</a></td></tr>
+        </tbody>
+      </table>
+      <nav class="pager" aria-label="Pages of blocks"><span class="bp-range bp-range-1">Blocks 1–5 of 13</span><span class="bp-range bp-range-2">Blocks 6–10 of 13</span><span class="bp-range bp-range-3">Blocks 11–13 of 13</span><div class="labels"><label for="bp-1" class="spectrum-button spectrum-button--quiet">1</label><label for="bp-2" class="spectrum-button spectrum-button--quiet">2</label><label for="bp-3" class="spectrum-button spectrum-button--quiet">3</label></div></nav>
+    </div>
+  </details>
+
+  <details class="spectrum-panel">
+    <summary class="spectrum-panel-header"><h2>Journey</h2></summary>
+    <div class="panel-body">
+      <ol class="steps">
+        <li>Analyzing your site<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Capturing brand and design<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Rebuilding page templates<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Publishing your pages<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Checking every page against the original<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Final checks<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+      </ol>
+    </div>
+  </details>
+</main>
+</body>
+</html>

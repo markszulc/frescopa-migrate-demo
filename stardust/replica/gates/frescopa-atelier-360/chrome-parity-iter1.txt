@@ -1,0 +1,20 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://markszulc.github.io/frescopa-atelier/ (live side from cache stardust/replica/gates/frescopa-atelier-360/chrome-live.json, probed 2026-12-09T23:34:35.437Z — delete the file to re-probe)
+  build: http://localhost:8791/frescopa-atelier-proposed.html
+
+■ header: 3 delta(s) — 0 paired of 0/0 texts, 5/4 icons
+  region live:  header.header — outermost <header>, box 0,0 360×77; selector body > header
+  region build: header.header — outermost <header>, box 0,0 360×77; selector body > header
+  REGION STYLE backgroundColor oklab(0.97 0.00139173 0.00990268 / 0.000398355) → oklch(0.97 0.01 82)
+  advisory     REST STATE: 5 live / 5 build text(s) inside panels not shown at rest left out (live: off-canvas 5; build: off-canvas 5) — --strict-names counts them
+  ICONS        5 live vs 4 build (svg/img) — harvest the live vectors verbatim (recreation-procedure.md § Asset harvest), never approximate
+  ICON         "Fréscopa home"  icon #1 near "Fréscopa home": Δw -97px (117→20); Δh -12px (32→20); signature "frescopa-logo.svg" → "viewBox=0 0 24 24 paths=2"
+
+■ footer: 3 delta(s) — 19 paired of 21/20 texts, 4/4 icons
+  region live:  footer.footer — outermost <footer>, box 0,8025 360×971; selector body > footer
+  region build: footer.footer — outermost <footer>, box 0,8025 360×971; selector body > footer
+  MISSING      "© Fréscopa · Privacy · Terms · A fiction"  live <p> "© Fréscopa · Privacy · Terms · A fictional brand" has no build element with the same text
+  MISSING      "2026"  live <span> "2026" has no build element with the same text
+  EXTRA        "© 2026 Fréscopa · Privacy · Terms · A fi"  build <p> "© 2026 Fréscopa · Privacy · Terms · A fictional " has no live source
+
+✗ 6 delta(s), 1 advisory group(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

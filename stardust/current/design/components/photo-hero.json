@@ -1,0 +1,33 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "photo-hero",
+  "title": "Photo hero",
+  "properties": [
+    {
+      "name": "eyebrow",
+      "type": "text"
+    },
+    {
+      "name": "heading",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "lede",
+      "type": "text"
+    },
+    {
+      "name": "primary-cta",
+      "type": "link"
+    },
+    {
+      "name": "secondary-cta",
+      "type": "link"
+    },
+    {
+      "name": "background-image",
+      "type": "image",
+      "required": true
+    }
+  ]
+}

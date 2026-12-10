@@ -1,0 +1,53 @@
+{
+  "_provenance": { "writtenBy": "stardust:dynamics", "writtenAt": "2026-12-10T05:10:00Z" },
+  "method": "rows from stardust/dynamic-features.md; each feature rebuilt in its block (footer, chip-filter, flavour-dna, widget cafe-tour) and replayed on the published origin",
+  "features": [
+    {
+      "id": "cr-main-empty-at-load-filled-after-client-rendered-page", "feature": "client-rendered design-system pages", "class": "CR", "pages": 5,
+      "disposition": "rebuild-native", "reproducibility": "self", "status": "done",
+      "verifiedBy": "content authored as documents: main h1 present on all 6 pages at load, 0 page errors",
+      "checks": [
+        { "type": "dom-count", "path": "/frescopa-atelier/beverages", "selector": "main h1", "min": 1 },
+        { "type": "dom-count", "path": "/frescopa-atelier/blog", "selector": "main h1", "min": 1 },
+        { "type": "dom-count", "path": "/frescopa-atelier/cafe", "selector": "main h1", "min": 1 },
+        { "type": "dom-count", "path": "/frescopa-atelier/landing", "selector": "main h1", "min": 1 },
+        { "type": "dom-count", "path": "/frescopa-atelier/machines", "selector": "main h1", "min": 1 },
+        { "type": "no-page-errors", "paths": ["/frescopa-atelier/", "/frescopa-atelier/beverages", "/frescopa-atelier/blog", "/frescopa-atelier/cafe", "/frescopa-atelier/landing", "/frescopa-atelier/machines"] }
+      ]
+    },
+    {
+      "id": "f-form-fr-ftr-signup-no-action-js-wired-1-fields", "feature": "footer newsletter signup (rows 2 + 3 merged)", "class": "F", "pages": 6,
+      "disposition": "rebuild-native", "reproducibility": "needs-backend", "status": "interim",
+      "verifiedBy": "form.signup with one email field in the footer on 6/6 pages; submit held on the page as on the source (no action there either)",
+      "owner": "Connect the newsletter signup to a mailing-list endpoint when one exists (owner decision D-1); the source posted nowhere",
+      "checks": [
+        { "type": "dom-count", "path": "/frescopa-atelier/", "selector": "form.signup input[type=email]", "min": 1 },
+        { "type": "dom-count", "path": "/frescopa-atelier/machines", "selector": "form.signup input[type=email]", "min": 1 }
+      ]
+    },
+    {
+      "id": "f-form-less-control-group-in-section-8-controls-submit-reque", "feature": "café tour request widget", "class": "F", "pages": 1,
+      "disposition": "client-only", "reproducibility": "self", "status": "done",
+      "verifiedBy": "widget cafe-tour renders its 5 controls on /frescopa-atelier/cafe",
+      "checks": [ { "type": "dom-count", "path": "/frescopa-atelier/cafe", "selector": ".widget form, .widget button", "min": 5 } ]
+    },
+    {
+      "id": "x-commerce-signals", "feature": "header cart icon + displayed prices", "class": "X", "pages": 6,
+      "disposition": "static-snapshot", "reproducibility": "needs-backend", "status": "done",
+      "verifiedBy": "prices and cart icon carried as captured content (static on the source too)", "snapshot": "2026-12-09",
+      "checks": []
+    },
+    {
+      "id": "client-widgets", "feature": "flavour-DNA radar, morning calendar, chip filters", "class": "W", "pages": 5,
+      "disposition": "rebuild-native", "reproducibility": "self", "status": "done",
+      "verifiedBy": "radar svg on home + landing, calendar on home, 6 chips on blog, 5 on machines",
+      "checks": [
+        { "type": "dom-count", "path": "/frescopa-atelier/", "selector": ".flavour-dna svg", "min": 1 },
+        { "type": "dom-count", "path": "/frescopa-atelier/", "selector": ".flavour-dna.calendar", "min": 1 },
+        { "type": "dom-count", "path": "/frescopa-atelier/landing", "selector": ".flavour-dna svg", "min": 1 },
+        { "type": "dom-count", "path": "/frescopa-atelier/blog", "selector": ".chip-filter-bar [role=button]", "min": 6 },
+        { "type": "dom-count", "path": "/frescopa-atelier/machines", "selector": ".chip-filter-bar [role=button]", "min": 5 }
+      ]
+    }
+  ]
+}

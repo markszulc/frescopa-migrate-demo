@@ -1,0 +1,13 @@
+[live-session] waiting to pace live navigations to markszulc.github.io (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 483 ms
+
+Content diff @ 360px (profile "generic", roots: .sc-host, header, footer)
+root ".sc-host"
+  source: 59 text nodes — 8 headings, 11 eyebrows, 22 CTAs, 18 body; 6 img
+  build: 59 text nodes — 8 headings, 11 eyebrows, 22 CTAs, 18 body; 6 img
+  editable texts (outermost h*/p/ul/ol): source 15 / build 15
+  attributes (placeholder/aria-label/title): source 11 / build 11; icons: source 6 / build 6
+root "header": absent on both sides (no <header> / [role="banner"] outside the main root(s)) — not compared
+root "footer": absent on both sides (no <footer> / [role="contentinfo"] outside the main root(s)) — not compared
+
+Findings: none — content + roles match
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 0

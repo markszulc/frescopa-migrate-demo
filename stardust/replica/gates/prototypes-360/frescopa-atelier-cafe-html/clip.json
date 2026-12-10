@@ -1,0 +1,6499 @@
+{
+ "url": "http://localhost:8791/frescopa-atelier-cafe-html-proposed.html",
+ "at": "2026-12-10T00:50:20.700Z",
+ "width": 360,
+ "status": 200,
+ "settlePasses": 2,
+ "docH": 10744,
+ "pageW": 360,
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 205,
+  "horizontal": 0,
+  "offPage": 5,
+  "textNodes": 349,
+  "controls": 74,
+  "total": 0
+ },
+ "findings": [
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > h3.cf-loc__name > span",
+   "text": "fréscopa rittenhouse",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 7864,
+    "r": 277,
+    "b": 7888,
+    "w": 197,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > span.cf-loc__city > span",
+   "text": "philadelphia, pa",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 7904,
+    "r": 179,
+    "b": 7917,
+    "w": 99,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.cf-loc > div.cf-loc__body > p.cf-loc__addr > span",
+   "text": "1820 walnut st, philadelphia, pa",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 7927,
+    "r": 286,
+    "b": 7945,
+    "w": 206,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "café",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 90,
+    "t": 7959,
+    "r": 116,
+    "b": 7972,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "workshops",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 142,
+    "t": 7959,
+    "r": 206,
+    "b": 7972,
+    "w": 64,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.cf-loc__hours > span",
+   "text": "mon–sun · 7am–7pm",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 8006,
+    "r": 191,
+    "b": 8019,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 8002,
+    "r": 310,
+    "b": 8026,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 8004,
+    "r": 291,
+    "b": 8022,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__foot > span.contents > a.link.link--sm > span.arrow",
+   "text": "→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 297,
+    "t": 8004,
+    "r": 310,
+    "b": 8022,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > h3.cf-loc__name > span",
+   "text": "fréscopa georgetown",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 8075,
+    "r": 279,
+    "b": 8099,
+    "w": 199,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > span.cf-loc__city > span",
+   "text": "washington, dc",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 8116,
+    "r": 178,
+    "b": 8129,
+    "w": 99,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.cf-loc > div.cf-loc__body > p.cf-loc__addr > span",
+   "text": "3040 m st nw, washington, dc",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 8138,
+    "r": 280,
+    "b": 8156,
+    "w": 200,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "café",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 90,
+    "t": 8170,
+    "r": 116,
+    "b": 8183,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "showroom",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 142,
+    "t": 8170,
+    "r": 204,
+    "b": 8183,
+    "w": 62,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.cf-loc__hours > span",
+   "text": "mon–sun · 7am–7pm",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 8218,
+    "r": 191,
+    "b": 8231,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 8213,
+    "r": 310,
+    "b": 8237,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 8215,
+    "r": 291,
+    "b": 8233,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__foot > span.contents > a.link.link--sm > span.arrow",
+   "text": "→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 297,
+    "t": 8215,
+    "r": 310,
+    "b": 8233,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 2,
+   "path": "div.cf-loc__body > div.cf-loc__head > h3.cf-loc__name > span",
+   "text": "fréscopa ponce city market",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 8287,
+    "r": 224,
+    "b": 8311,
+    "w": 145,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > span.cf-loc__city > span",
+   "text": "atlanta, ga",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 8349,
+    "r": 152,
+    "b": 8362,
+    "w": 72,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 2,
+   "path": "article.cf-loc > div.cf-loc__body > p.cf-loc__addr > span",
+   "text": "675 ponce de leon ave ne, atlanta, ga",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 8371,
+    "r": 255,
+    "b": 8389,
+    "w": 175,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "café",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 90,
+    "t": 8424,
+    "r": 116,
+    "b": 8437,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "showroom",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 142,
+    "t": 8424,
+    "r": 204,
+    "b": 8437,
+    "w": 62,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "workshops",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 229,
+    "t": 8424,
+    "r": 293,
+    "b": 8437,
+    "w": 64,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.cf-loc__hours > span",
+   "text": "mon–sun · 7am–8pm",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 8472,
+    "r": 191,
+    "b": 8485,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 8467,
+    "r": 310,
+    "b": 8491,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 8469,
+    "r": 291,
+    "b": 8487,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__foot > span.contents > a.link.link--sm > span.arrow",
+   "text": "→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 297,
+    "t": 8469,
+    "r": 310,
+    "b": 8487,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > h3.cf-loc__name > span",
+   "text": "fréscopa west loop",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 8540,
+    "r": 262,
+    "b": 8564,
+    "w": 183,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > span.cf-loc__city > span",
+   "text": "chicago, il",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 8581,
+    "r": 149,
+    "b": 8594,
+    "w": 69,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.cf-loc > div.cf-loc__body > p.cf-loc__addr > span",
+   "text": "905 w fulton market, chicago, il",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 8603,
+    "r": 292,
+    "b": 8621,
+    "w": 212,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "café",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 90,
+    "t": 8635,
+    "r": 116,
+    "b": 8648,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "showroom",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 142,
+    "t": 8635,
+    "r": 204,
+    "b": 8648,
+    "w": 62,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "workshops",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 229,
+    "t": 8635,
+    "r": 293,
+    "b": 8648,
+    "w": 64,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.cf-loc__hours > span",
+   "text": "mon–sun · 7am–7pm",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 8683,
+    "r": 191,
+    "b": 8696,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 8678,
+    "r": 310,
+    "b": 8702,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 8680,
+    "r": 291,
+    "b": 8698,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__foot > span.contents > a.link.link--sm > span.arrow",
+   "text": "→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 297,
+    "t": 8680,
+    "r": 310,
+    "b": 8698,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > h3.cf-loc__name > span",
+   "text": "fréscopa wicker park",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 8752,
+    "r": 279,
+    "b": 8776,
+    "w": 199,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > span.cf-loc__city > span",
+   "text": "chicago, il",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 8792,
+    "r": 149,
+    "b": 8805,
+    "w": 69,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.cf-loc > div.cf-loc__body > p.cf-loc__addr > span",
+   "text": "1547 n milwaukee ave, chicago, il",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 8815,
+    "r": 302,
+    "b": 8833,
+    "w": 222,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "café",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 90,
+    "t": 8847,
+    "r": 116,
+    "b": 8860,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.cf-loc__hours > span",
+   "text": "mon–sun · 6:30am–7pm",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 8894,
+    "r": 207,
+    "b": 8907,
+    "w": 127,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 8890,
+    "r": 310,
+    "b": 8914,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 8892,
+    "r": 291,
+    "b": 8910,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__foot > span.contents > a.link.link--sm > span.arrow",
+   "text": "→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 297,
+    "t": 8892,
+    "r": 310,
+    "b": 8910,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > h3.cf-loc__name > span",
+   "text": "fréscopa north loop",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 8963,
+    "r": 268,
+    "b": 8987,
+    "w": 188,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > span.cf-loc__city > span",
+   "text": "minneapolis, mn",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 9004,
+    "r": 180,
+    "b": 9017,
+    "w": 100,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 2,
+   "path": "article.cf-loc > div.cf-loc__body > p.cf-loc__addr > span",
+   "text": "215 n washington ave, minneapolis, mn",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 9026,
+    "r": 227,
+    "b": 9044,
+    "w": 147,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "café",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 90,
+    "t": 9079,
+    "r": 116,
+    "b": 9092,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "workshops",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 142,
+    "t": 9079,
+    "r": 206,
+    "b": 9092,
+    "w": 64,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.cf-loc__hours > span",
+   "text": "mon–sun · 7am–6pm",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 9127,
+    "r": 191,
+    "b": 9140,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 9122,
+    "r": 310,
+    "b": 9146,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 9124,
+    "r": 291,
+    "b": 9142,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__foot > span.contents > a.link.link--sm > span.arrow",
+   "text": "→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 297,
+    "t": 9124,
+    "r": 310,
+    "b": 9142,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > h3.cf-loc__name > span",
+   "text": "fréscopa crossroads",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 9196,
+    "r": 272,
+    "b": 9220,
+    "w": 193,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > span.cf-loc__city > span",
+   "text": "kansas city, mo",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 9236,
+    "r": 179,
+    "b": 9249,
+    "w": 99,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.cf-loc > div.cf-loc__body > p.cf-loc__addr > span",
+   "text": "1801 grand blvd, kansas city, mo",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 9258,
+    "r": 300,
+    "b": 9276,
+    "w": 221,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "café",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 90,
+    "t": 9291,
+    "r": 116,
+    "b": 9304,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.cf-loc__hours > span",
+   "text": "mon–sun · 7am–6pm",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 9338,
+    "r": 191,
+    "b": 9351,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 9333,
+    "r": 310,
+    "b": 9357,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 9335,
+    "r": 291,
+    "b": 9353,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__foot > span.contents > a.link.link--sm > span.arrow",
+   "text": "→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 297,
+    "t": 9335,
+    "r": 310,
+    "b": 9353,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > h3.cf-loc__name > span",
+   "text": "fréscopa rino",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 9407,
+    "r": 211,
+    "b": 9431,
+    "w": 131,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > span.cf-loc__city > span",
+   "text": "denver, co",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 241,
+    "t": 9416,
+    "r": 310,
+    "b": 9429,
+    "w": 69,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.cf-loc > div.cf-loc__body > p.cf-loc__addr > span",
+   "text": "2601 larimer st, denver, co",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 9438,
+    "r": 263,
+    "b": 9456,
+    "w": 183,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "café",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 90,
+    "t": 9470,
+    "r": 116,
+    "b": 9483,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "showroom",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 142,
+    "t": 9470,
+    "r": 204,
+    "b": 9483,
+    "w": 62,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.cf-loc__hours > span",
+   "text": "mon–sun · 7am–7pm",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 9518,
+    "r": 191,
+    "b": 9531,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 9513,
+    "r": 310,
+    "b": 9537,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 9515,
+    "r": 291,
+    "b": 9533,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__foot > span.contents > a.link.link--sm > span.arrow",
+   "text": "→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 297,
+    "t": 9515,
+    "r": 310,
+    "b": 9533,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 2,
+   "path": "div.cf-loc__body > div.cf-loc__head > h3.cf-loc__name > span",
+   "text": "fréscopa south congress",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 9587,
+    "r": 221,
+    "b": 9611,
+    "w": 141,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > span.cf-loc__city > span",
+   "text": "austin, tx",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 9649,
+    "r": 142,
+    "b": 9662,
+    "w": 62,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.cf-loc > div.cf-loc__body > p.cf-loc__addr > span",
+   "text": "1601 s congress ave, austin, tx",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 9671,
+    "r": 287,
+    "b": 9689,
+    "w": 207,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "café",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 90,
+    "t": 9703,
+    "r": 116,
+    "b": 9716,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "workshops",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 142,
+    "t": 9703,
+    "r": 206,
+    "b": 9716,
+    "w": 64,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.cf-loc__hours > span",
+   "text": "mon–sun · 7am–6pm",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 9751,
+    "r": 191,
+    "b": 9764,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 9746,
+    "r": 310,
+    "b": 9770,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 9748,
+    "r": 291,
+    "b": 9766,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__foot > span.contents > a.link.link--sm > span.arrow",
+   "text": "→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 297,
+    "t": 9748,
+    "r": 310,
+    "b": 9766,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > h3.cf-loc__name > span",
+   "text": "fréscopa the domain",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 9820,
+    "r": 276,
+    "b": 9844,
+    "w": 196,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > span.cf-loc__city > span",
+   "text": "austin, tx",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 9860,
+    "r": 142,
+    "b": 9873,
+    "w": 62,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.cf-loc > div.cf-loc__body > p.cf-loc__addr > span",
+   "text": "11700 domain blvd, austin, tx",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 9883,
+    "r": 277,
+    "b": 9901,
+    "w": 197,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "café",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 90,
+    "t": 9915,
+    "r": 116,
+    "b": 9928,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "showroom",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 142,
+    "t": 9915,
+    "r": 204,
+    "b": 9928,
+    "w": 62,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.cf-loc__hours > span",
+   "text": "mon–sun · 7am–8pm",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 9962,
+    "r": 191,
+    "b": 9975,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 9958,
+    "r": 310,
+    "b": 9982,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 9960,
+    "r": 291,
+    "b": 9978,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__foot > span.contents > a.link.link--sm > span.arrow",
+   "text": "→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 297,
+    "t": 9960,
+    "r": 310,
+    "b": 9978,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > h3.cf-loc__name > span",
+   "text": "fréscopa deep ellum",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 10031,
+    "r": 270,
+    "b": 10055,
+    "w": 190,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > span.cf-loc__city > span",
+   "text": "dallas, tx",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 10072,
+    "r": 143,
+    "b": 10085,
+    "w": 64,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.cf-loc > div.cf-loc__body > p.cf-loc__addr > span",
+   "text": "2822 main st, dallas, tx",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 10094,
+    "r": 235,
+    "b": 10112,
+    "w": 155,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "café",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 90,
+    "t": 10126,
+    "r": 116,
+    "b": 10139,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "showroom",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 142,
+    "t": 10126,
+    "r": 204,
+    "b": 10139,
+    "w": 62,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.cf-loc__hours > span",
+   "text": "mon–sun · 7am–7pm",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 10174,
+    "r": 191,
+    "b": 10187,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 10169,
+    "r": 310,
+    "b": 10193,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 10171,
+    "r": 291,
+    "b": 10189,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__foot > span.contents > a.link.link--sm > span.arrow",
+   "text": "→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 297,
+    "t": 10171,
+    "r": 310,
+    "b": 10189,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > h3.cf-loc__name > span",
+   "text": "fréscopa the heights",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 10243,
+    "r": 275,
+    "b": 10267,
+    "w": 195,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > span.cf-loc__city > span",
+   "text": "houston, tx",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 10283,
+    "r": 156,
+    "b": 10296,
+    "w": 76,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.cf-loc > div.cf-loc__body > p.cf-loc__addr > span",
+   "text": "714 yale st, houston, tx",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 10305,
+    "r": 237,
+    "b": 10323,
+    "w": 157,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "café",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 90,
+    "t": 10338,
+    "r": 116,
+    "b": 10351,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.cf-loc__hours > span",
+   "text": "mon–sun · 7am–7pm",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 10385,
+    "r": 191,
+    "b": 10398,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 10381,
+    "r": 310,
+    "b": 10405,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 10383,
+    "r": 291,
+    "b": 10401,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__foot > span.contents > a.link.link--sm > span.arrow",
+   "text": "→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 297,
+    "t": 10383,
+    "r": 310,
+    "b": 10401,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > h3.cf-loc__name > span",
+   "text": "fréscopa wynwood",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 10454,
+    "r": 260,
+    "b": 10478,
+    "w": 180,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > span.cf-loc__city > span",
+   "text": "miami, fl",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 10495,
+    "r": 134,
+    "b": 10508,
+    "w": 54,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.cf-loc > div.cf-loc__body > p.cf-loc__addr > span",
+   "text": "2750 nw 3rd ave, miami, fl",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 10517,
+    "r": 260,
+    "b": 10535,
+    "w": 180,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "café",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 90,
+    "t": 10549,
+    "r": 116,
+    "b": 10562,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "showroom",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 142,
+    "t": 10549,
+    "r": 204,
+    "b": 10562,
+    "w": 62,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "workshops",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 229,
+    "t": 10549,
+    "r": 293,
+    "b": 10562,
+    "w": 64,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.cf-loc__hours > span",
+   "text": "mon–sun · 7am–9pm",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 10597,
+    "r": 191,
+    "b": 10610,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 10592,
+    "r": 310,
+    "b": 10616,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 10594,
+    "r": 291,
+    "b": 10612,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__foot > span.contents > a.link.link--sm > span.arrow",
+   "text": "→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 297,
+    "t": 10594,
+    "r": 310,
+    "b": 10612,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 2,
+   "path": "div.cf-loc__body > div.cf-loc__head > h3.cf-loc__name > span",
+   "text": "fréscopa warehouse district",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 10666,
+    "r": 164,
+    "b": 10690,
+    "w": 84,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > span.cf-loc__city > span",
+   "text": "new orleans, la",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 10728,
+    "r": 181,
+    "b": 10741,
+    "w": 101,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.cf-loc > div.cf-loc__body > p.cf-loc__addr > span",
+   "text": "640 julia st, new orleans, la",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 10750,
+    "r": 268,
+    "b": 10768,
+    "w": 188,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "café",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 90,
+    "t": 10782,
+    "r": 116,
+    "b": 10795,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "workshops",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 142,
+    "t": 10782,
+    "r": 206,
+    "b": 10795,
+    "w": 64,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.cf-loc__hours > span",
+   "text": "mon–sun · 7am–7pm",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 10830,
+    "r": 191,
+    "b": 10843,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 10825,
+    "r": 310,
+    "b": 10849,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 10827,
+    "r": 291,
+    "b": 10845,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__foot > span.contents > a.link.link--sm > span.arrow",
+   "text": "→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 297,
+    "t": 10827,
+    "r": 310,
+    "b": 10845,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > h3.cf-loc__name > span",
+   "text": "fréscopa ferry building",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 10899,
+    "r": 294,
+    "b": 10923,
+    "w": 214,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > span.cf-loc__city > span",
+   "text": "san francisco, ca",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 10939,
+    "r": 193,
+    "b": 10952,
+    "w": 113,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.cf-loc > div.cf-loc__body > p.cf-loc__addr > span",
+   "text": "1 ferry building, san francisco, ca",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 10961,
+    "r": 304,
+    "b": 10979,
+    "w": 224,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "café",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 90,
+    "t": 10993,
+    "r": 116,
+    "b": 11006,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "showroom",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 142,
+    "t": 10993,
+    "r": 204,
+    "b": 11006,
+    "w": 62,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.cf-loc__hours > span",
+   "text": "mon–sun · 7am–7pm",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 11041,
+    "r": 191,
+    "b": 11054,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 11036,
+    "r": 310,
+    "b": 11060,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 11038,
+    "r": 291,
+    "b": 11056,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__foot > span.contents > a.link.link--sm > span.arrow",
+   "text": "→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 297,
+    "t": 11038,
+    "r": 310,
+    "b": 11056,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > h3.cf-loc__name > span",
+   "text": "fréscopa hayes valley",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 11110,
+    "r": 284,
+    "b": 11134,
+    "w": 204,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > span.cf-loc__city > span",
+   "text": "san francisco, ca",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 11150,
+    "r": 193,
+    "b": 11163,
+    "w": 113,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.cf-loc > div.cf-loc__body > p.cf-loc__addr > span",
+   "text": "556 hayes st, san francisco, ca",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 11173,
+    "r": 286,
+    "b": 11191,
+    "w": 207,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "café",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 90,
+    "t": 11205,
+    "r": 116,
+    "b": 11218,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.cf-loc__hours > span",
+   "text": "mon–sun · 6:30am–7pm",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 11252,
+    "r": 207,
+    "b": 11265,
+    "w": 127,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 11248,
+    "r": 310,
+    "b": 11272,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 11250,
+    "r": 291,
+    "b": 11268,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__foot > span.contents > a.link.link--sm > span.arrow",
+   "text": "→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 297,
+    "t": 11250,
+    "r": 310,
+    "b": 11268,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > h3.cf-loc__name > span",
+   "text": "fréscopa capitol hill",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 11321,
+    "r": 266,
+    "b": 11345,
+    "w": 186,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > span.cf-loc__city > span",
+   "text": "seattle, wa",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 11362,
+    "r": 152,
+    "b": 11375,
+    "w": 72,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.cf-loc > div.cf-loc__body > p.cf-loc__addr > span",
+   "text": "520 e pine st, seattle, wa",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 11384,
+    "r": 245,
+    "b": 11402,
+    "w": 165,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "café",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 90,
+    "t": 11416,
+    "r": 116,
+    "b": 11429,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "workshops",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 142,
+    "t": 11416,
+    "r": 206,
+    "b": 11429,
+    "w": 64,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.cf-loc__hours > span",
+   "text": "mon–sun · 6:30am–7pm",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 11464,
+    "r": 207,
+    "b": 11477,
+    "w": 127,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 11459,
+    "r": 310,
+    "b": 11483,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 11461,
+    "r": 291,
+    "b": 11479,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__foot > span.contents > a.link.link--sm > span.arrow",
+   "text": "→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 297,
+    "t": 11461,
+    "r": 310,
+    "b": 11479,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > h3.cf-loc__name > span",
+   "text": "fréscopa ballard",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 11533,
+    "r": 233,
+    "b": 11557,
+    "w": 153,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > span.cf-loc__city > span",
+   "text": "seattle, wa",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 11573,
+    "r": 152,
+    "b": 11586,
+    "w": 72,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.cf-loc > div.cf-loc__body > p.cf-loc__addr > span",
+   "text": "5405 ballard ave nw, seattle, wa",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 11595,
+    "r": 297,
+    "b": 11613,
+    "w": 217,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "café",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 90,
+    "t": 11628,
+    "r": 116,
+    "b": 11641,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "showroom",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 142,
+    "t": 11628,
+    "r": 204,
+    "b": 11641,
+    "w": 62,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.cf-loc__hours > span",
+   "text": "mon–sun · 7am–7pm",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 11675,
+    "r": 191,
+    "b": 11688,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 11671,
+    "r": 310,
+    "b": 11695,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 11673,
+    "r": 291,
+    "b": 11691,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__foot > span.contents > a.link.link--sm > span.arrow",
+   "text": "→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 297,
+    "t": 11673,
+    "r": 310,
+    "b": 11691,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > h3.cf-loc__name > span",
+   "text": "fréscopa pearl district",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 11744,
+    "r": 286,
+    "b": 11768,
+    "w": 206,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > span.cf-loc__city > span",
+   "text": "portland, or",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 11785,
+    "r": 161,
+    "b": 11798,
+    "w": 82,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.cf-loc > div.cf-loc__body > p.cf-loc__addr > span",
+   "text": "1130 nw everett st, portland, or",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 11807,
+    "r": 294,
+    "b": 11825,
+    "w": 214,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "café",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 90,
+    "t": 11839,
+    "r": 116,
+    "b": 11852,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "workshops",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 142,
+    "t": 11839,
+    "r": 206,
+    "b": 11852,
+    "w": 64,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.cf-loc__hours > span",
+   "text": "mon–sun · 7am–7pm",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 11887,
+    "r": 191,
+    "b": 11900,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 11882,
+    "r": 310,
+    "b": 11906,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 11884,
+    "r": 291,
+    "b": 11902,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__foot > span.contents > a.link.link--sm > span.arrow",
+   "text": "→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 297,
+    "t": 11884,
+    "r": 310,
+    "b": 11902,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > h3.cf-loc__name > span",
+   "text": "fréscopa arts district",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 11956,
+    "r": 277,
+    "b": 11980,
+    "w": 197,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > span.cf-loc__city > span",
+   "text": "los angeles, ca",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 11996,
+    "r": 178,
+    "b": 12009,
+    "w": 98,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.cf-loc > div.cf-loc__body > p.cf-loc__addr > span",
+   "text": "720 e 3rd st, los angeles, ca",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 12018,
+    "r": 268,
+    "b": 12036,
+    "w": 188,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "café",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 90,
+    "t": 12051,
+    "r": 116,
+    "b": 12064,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "showroom",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 142,
+    "t": 12051,
+    "r": 204,
+    "b": 12064,
+    "w": 62,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "workshops",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 229,
+    "t": 12051,
+    "r": 293,
+    "b": 12064,
+    "w": 64,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.cf-loc__hours > span",
+   "text": "mon–sun · 7am–8pm",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 12098,
+    "r": 191,
+    "b": 12111,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 12093,
+    "r": 310,
+    "b": 12117,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 12095,
+    "r": 291,
+    "b": 12113,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__foot > span.contents > a.link.link--sm > span.arrow",
+   "text": "→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 297,
+    "t": 12095,
+    "r": 310,
+    "b": 12113,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > h3.cf-loc__name > span",
+   "text": "fréscopa silver lake",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 12167,
+    "r": 267,
+    "b": 12191,
+    "w": 187,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > span.cf-loc__city > span",
+   "text": "los angeles, ca",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 12208,
+    "r": 178,
+    "b": 12221,
+    "w": 98,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.cf-loc > div.cf-loc__body > p.cf-loc__addr > span",
+   "text": "2909 sunset blvd, los angeles, ca",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 12230,
+    "r": 301,
+    "b": 12248,
+    "w": 221,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "café",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 90,
+    "t": 12262,
+    "r": 116,
+    "b": 12275,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.cf-loc__hours > span",
+   "text": "mon–sun · 6:30am–8pm",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 12310,
+    "r": 207,
+    "b": 12323,
+    "w": 127,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 12305,
+    "r": 310,
+    "b": 12329,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 12307,
+    "r": 291,
+    "b": 12325,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__foot > span.contents > a.link.link--sm > span.arrow",
+   "text": "→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 297,
+    "t": 12307,
+    "r": 310,
+    "b": 12325,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > h3.cf-loc__name > span",
+   "text": "fréscopa little italy",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 12378,
+    "r": 259,
+    "b": 12402,
+    "w": 179,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > span.cf-loc__city > span",
+   "text": "san diego, ca",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 12419,
+    "r": 164,
+    "b": 12432,
+    "w": 84,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.cf-loc > div.cf-loc__body > p.cf-loc__addr > span",
+   "text": "1660 india st, san diego, ca",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 12441,
+    "r": 261,
+    "b": 12459,
+    "w": 181,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "café",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 90,
+    "t": 12473,
+    "r": 116,
+    "b": 12486,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "showroom",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 142,
+    "t": 12473,
+    "r": 204,
+    "b": 12486,
+    "w": 62,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.cf-loc__hours > span",
+   "text": "mon–sun · 7am–7pm",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 12521,
+    "r": 191,
+    "b": 12534,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 12516,
+    "r": 310,
+    "b": 12540,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 12518,
+    "r": 291,
+    "b": 12536,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__foot > span.contents > a.link.link--sm > span.arrow",
+   "text": "→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 297,
+    "t": 12518,
+    "r": 310,
+    "b": 12536,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > h3.cf-loc__name > span",
+   "text": "fréscopa roosevelt row",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 12590,
+    "r": 302,
+    "b": 12614,
+    "w": 222,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__head > span.cf-loc__city > span",
+   "text": "phoenix, az",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 12630,
+    "r": 151,
+    "b": 12643,
+    "w": 71,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.cf-loc > div.cf-loc__body > p.cf-loc__addr > span",
+   "text": "814 n 2nd st, phoenix, az",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 12653,
+    "r": 244,
+    "b": 12671,
+    "w": 165,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__tags > span.cf-tag.cf-tag--sm > span",
+   "text": "café",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 90,
+    "t": 12685,
+    "r": 116,
+    "b": 12698,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.cf-loc__hours > span",
+   "text": "mon–sun · 7am–7pm",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 80,
+    "t": 12732,
+    "r": 191,
+    "b": 12745,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 12728,
+    "r": 310,
+    "b": 12752,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 228,
+    "t": 12730,
+    "r": 291,
+    "b": 12748,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.cf-loc__foot > span.contents > a.link.link--sm > span.arrow",
+   "text": "→",
+   "clipper": "div.cf-results__list",
+   "rect": {
+    "l": 297,
+    "t": 12730,
+    "r": 310,
+    "b": 12748,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 20,
+    "t": 7213,
+    "r": 340,
+    "b": 7853,
+    "w": 320,
+    "h": 640
+   },
+   "lines": 1
+  }
+ ],
+ "textBoxes": [
+  {
+   "x": 20,
+   "y": 230,
+   "w": 183,
+   "h": 16
+  },
+  {
+   "x": 20,
+   "y": 262,
+   "w": 217,
+   "h": 49
+  },
+  {
+   "x": 20,
+   "y": 302,
+   "w": 189,
+   "h": 49
+  },
+  {
+   "x": 20,
+   "y": 343,
+   "w": 237,
+   "h": 49
+  },
+  {
+   "x": 20,
+   "y": 410,
+   "w": 284,
+   "h": 22
+  },
+  {
+   "x": 20,
+   "y": 438,
+   "w": 266,
+   "h": 22
+  },
+  {
+   "x": 20,
+   "y": 466,
+   "w": 319,
+   "h": 22
+  },
+  {
+   "x": 20,
+   "y": 494,
+   "w": 282,
+   "h": 22
+  },
+  {
+   "x": 45,
+   "y": 561,
+   "w": 154,
+   "h": 20
+  },
+  {
+   "x": 208,
+   "y": 561,
+   "w": 15,
+   "h": 20
+  },
+  {
+   "x": 45,
+   "y": 621,
+   "w": 116,
+   "h": 20
+  },
+  {
+   "x": 20,
+   "y": 757,
+   "w": 93,
+   "h": 15
+  },
+  {
+   "x": 20,
+   "y": 784,
+   "w": 160,
+   "h": 38
+  },
+  {
+   "x": 20,
+   "y": 818,
+   "w": 201,
+   "h": 38
+  },
+  {
+   "x": 20,
+   "y": 937,
+   "w": 232,
+   "h": 25
+  },
+  {
+   "x": 20,
+   "y": 974,
+   "w": 302,
+   "h": 20
+  },
+  {
+   "x": 20,
+   "y": 999,
+   "w": 278,
+   "h": 20
+  },
+  {
+   "x": 20,
+   "y": 1024,
+   "w": 60,
+   "h": 20
+  },
+  {
+   "x": 20,
+   "y": 1112,
+   "w": 178,
+   "h": 25
+  },
+  {
+   "x": 20,
+   "y": 1149,
+   "w": 316,
+   "h": 20
+  },
+  {
+   "x": 20,
+   "y": 1174,
+   "w": 287,
+   "h": 20
+  },
+  {
+   "x": 20,
+   "y": 1262,
+   "w": 188,
+   "h": 25
+  },
+  {
+   "x": 20,
+   "y": 1299,
+   "w": 300,
+   "h": 20
+  },
+  {
+   "x": 20,
+   "y": 1324,
+   "w": 236,
+   "h": 20
+  },
+  {
+   "x": 20,
+   "y": 1412,
+   "w": 194,
+   "h": 25
+  },
+  {
+   "x": 20,
+   "y": 1449,
+   "w": 276,
+   "h": 20
+  },
+  {
+   "x": 20,
+   "y": 1474,
+   "w": 300,
+   "h": 20
+  },
+  {
+   "x": 20,
+   "y": 1498,
+   "w": 64,
+   "h": 20
+  },
+  {
+   "x": 20,
+   "y": 1624,
+   "w": 113,
+   "h": 15
+  },
+  {
+   "x": 20,
+   "y": 1650,
+   "w": 255,
+   "h": 38
+  },
+  {
+   "x": 20,
+   "y": 1685,
+   "w": 199,
+   "h": 38
+  },
+  {
+   "x": 20,
+   "y": 1771,
+   "w": 122,
+   "h": 14
+  },
+  {
+   "x": 20,
+   "y": 1800,
+   "w": 264,
+   "h": 32
+  },
+  {
+   "x": 20,
+   "y": 1829,
+   "w": 196,
+   "h": 32
+  },
+  {
+   "x": 20,
+   "y": 1875,
+   "w": 309,
+   "h": 22
+  },
+  {
+   "x": 20,
+   "y": 1903,
+   "w": 307,
+   "h": 22
+  },
+  {
+   "x": 20,
+   "y": 1930,
+   "w": 313,
+   "h": 22
+  },
+  {
+   "x": 20,
+   "y": 1958,
+   "w": 298,
+   "h": 22
+  },
+  {
+   "x": 20,
+   "y": 1986,
+   "w": 309,
+   "h": 22
+  },
+  {
+   "x": 20,
+   "y": 2014,
+   "w": 285,
+   "h": 22
+  },
+  {
+   "x": 20,
+   "y": 2062,
+   "w": 185,
+   "h": 22
+  },
+  {
+   "x": 213,
+   "y": 2062,
+   "w": 17,
+   "h": 22
+  },
+  {
+   "x": 20,
+   "y": 2413,
+   "w": 130,
+   "h": 14
+  },
+  {
+   "x": 20,
+   "y": 2442,
+   "w": 186,
+   "h": 32
+  },
+  {
+   "x": 20,
+   "y": 2471,
+   "w": 213,
+   "h": 32
+  },
+  {
+   "x": 20,
+   "y": 2517,
+   "w": 319,
+   "h": 22
+  },
+  {
+   "x": 20,
+   "y": 2545,
+   "w": 288,
+   "h": 22
+  },
+  {
+   "x": 20,
+   "y": 2572,
+   "w": 289,
+   "h": 22
+  },
+  {
+   "x": 20,
+   "y": 2600,
+   "w": 280,
+   "h": 22
+  },
+  {
+   "x": 20,
+   "y": 2628,
+   "w": 249,
+   "h": 22
+  },
+  {
+   "x": 20,
+   "y": 2656,
+   "w": 273,
+   "h": 22
+  },
+  {
+   "x": 20,
+   "y": 2683,
+   "w": 111,
+   "h": 22
+  },
+  {
+   "x": 20,
+   "y": 2732,
+   "w": 165,
+   "h": 22
+  },
+  {
+   "x": 193,
+   "y": 2732,
+   "w": 17,
+   "h": 22
+  },
+  {
+   "x": 20,
+   "y": 3083,
+   "w": 93,
+   "h": 14
+  },
+  {
+   "x": 20,
+   "y": 3112,
+   "w": 213,
+   "h": 32
+  },
+  {
+   "x": 20,
+   "y": 3140,
+   "w": 188,
+   "h": 32
+  },
+  {
+   "x": 20,
+   "y": 3187,
+   "w": 259,
+   "h": 22
+  },
+  {
+   "x": 20,
+   "y": 3214,
+   "w": 302,
+   "h": 22
+  },
+  {
+   "x": 20,
+   "y": 3242,
+   "w": 300,
+   "h": 22
+  },
+  {
+   "x": 20,
+   "y": 3270,
+   "w": 311,
+   "h": 22
+  },
+  {
+   "x": 20,
+   "y": 3298,
+   "w": 281,
+   "h": 22
+  },
+  {
+   "x": 20,
+   "y": 3325,
+   "w": 245,
+   "h": 22
+  },
+  {
+   "x": 20,
+   "y": 3374,
+   "w": 105,
+   "h": 22
+  },
+  {
+   "x": 133,
+   "y": 3374,
+   "w": 17,
+   "h": 22
+  },
+  {
+   "x": 20,
+   "y": 3787,
+   "w": 74,
+   "h": 15
+  },
+  {
+   "x": 20,
+   "y": 3814,
+   "w": 150,
+   "h": 38
+  },
+  {
+   "x": 20,
+   "y": 3849,
+   "w": 171,
+   "h": 38
+  },
+  {
+   "x": 20,
+   "y": 3903,
+   "w": 223,
+   "h": 15
+  },
+  {
+   "x": 45,
+   "y": 3983,
+   "w": 52,
+   "h": 14
+  },
+  {
+   "x": 45,
+   "y": 4006,
+   "w": 153,
+   "h": 25
+  },
+  {
+   "x": 45,
+   "y": 4040,
+   "w": 266,
+   "h": 19
+  },
+  {
+   "x": 45,
+   "y": 4063,
+   "w": 224,
+   "h": 19
+  },
+  {
+   "x": 45,
+   "y": 4121,
+   "w": 69,
+   "h": 14
+  },
+  {
+   "x": 280,
+   "y": 4118,
+   "w": 35,
+   "h": 20
+  },
+  {
+   "x": 45,
+   "y": 4215,
+   "w": 71,
+   "h": 14
+  },
+  {
+   "x": 45,
+   "y": 4238,
+   "w": 122,
+   "h": 25
+  },
+  {
+   "x": 45,
+   "y": 4272,
+   "w": 185,
+   "h": 19
+  },
+  {
+   "x": 45,
+   "y": 4295,
+   "w": 211,
+   "h": 19
+  },
+  {
+   "x": 45,
+   "y": 4318,
+   "w": 131,
+   "h": 19
+  },
+  {
+   "x": 45,
+   "y": 4376,
+   "w": 69,
+   "h": 14
+  },
+  {
+   "x": 289,
+   "y": 4373,
+   "w": 26,
+   "h": 20
+  },
+  {
+   "x": 45,
+   "y": 4470,
+   "w": 60,
+   "h": 14
+  },
+  {
+   "x": 45,
+   "y": 4493,
+   "w": 175,
+   "h": 25
+  },
+  {
+   "x": 45,
+   "y": 4527,
+   "w": 247,
+   "h": 19
+  },
+  {
+   "x": 45,
+   "y": 4550,
+   "w": 188,
+   "h": 19
+  },
+  {
+   "x": 45,
+   "y": 4609,
+   "w": 69,
+   "h": 14
+  },
+  {
+   "x": 280,
+   "y": 4605,
+   "w": 35,
+   "h": 20
+  },
+  {
+   "x": 45,
+   "y": 4703,
+   "w": 58,
+   "h": 14
+  },
+  {
+   "x": 45,
+   "y": 4726,
+   "w": 217,
+   "h": 25
+  },
+  {
+   "x": 45,
+   "y": 4760,
+   "w": 220,
+   "h": 19
+  },
+  {
+   "x": 45,
+   "y": 4783,
+   "w": 245,
+   "h": 19
+  },
+  {
+   "x": 45,
+   "y": 4841,
+   "w": 76,
+   "h": 14
+  },
+  {
+   "x": 280,
+   "y": 4838,
+   "w": 35,
+   "h": 20
+  },
+  {
+   "x": 20,
+   "y": 4988,
+   "w": 53,
+   "h": 15
+  },
+  {
+   "x": 20,
+   "y": 5013,
+   "w": 316,
+   "h": 43
+  },
+  {
+   "x": 20,
+   "y": 5049,
+   "w": 220,
+   "h": 43
+  },
+  {
+   "x": 20,
+   "y": 5106,
+   "w": 314,
+   "h": 23
+  },
+  {
+   "x": 20,
+   "y": 5134,
+   "w": 301,
+   "h": 23
+  },
+  {
+   "x": 20,
+   "y": 5162,
+   "w": 272,
+   "h": 23
+  },
+  {
+   "x": 20,
+   "y": 5191,
+   "w": 280,
+   "h": 23
+  },
+  {
+   "x": 20,
+   "y": 5219,
+   "w": 184,
+   "h": 23
+  },
+  {
+   "x": 20,
+   "y": 5309,
+   "w": 101,
+   "h": 39
+  },
+  {
+   "x": 20,
+   "y": 5351,
+   "w": 121,
+   "h": 14
+  },
+  {
+   "x": 20,
+   "y": 5389,
+   "w": 53,
+   "h": 39
+  },
+  {
+   "x": 20,
+   "y": 5431,
+   "w": 40,
+   "h": 14
+  },
+  {
+   "x": 20,
+   "y": 5469,
+   "w": 40,
+   "h": 39
+  },
+  {
+   "x": 20,
+   "y": 5511,
+   "w": 44,
+   "h": 14
+  },
+  {
+   "x": 20,
+   "y": 5549,
+   "w": 32,
+   "h": 39
+  },
+  {
+   "x": 20,
+   "y": 5591,
+   "w": 144,
+   "h": 14
+  },
+  {
+   "x": 112,
+   "y": 5844,
+   "w": 137,
+   "h": 17
+  },
+  {
+   "x": 47,
+   "y": 5702,
+   "w": 57,
+   "h": 14
+  },
+  {
+   "x": 47,
+   "y": 6023,
+   "w": 113,
+   "h": 14
+  },
+  {
+   "x": 47,
+   "y": 6046,
+   "w": 178,
+   "h": 34
+  },
+  {
+   "x": 47,
+   "y": 6076,
+   "w": 105,
+   "h": 34
+  },
+  {
+   "x": 47,
+   "y": 6123,
+   "w": 242,
+   "h": 21
+  },
+  {
+   "x": 47,
+   "y": 6149,
+   "w": 225,
+   "h": 21
+  },
+  {
+   "x": 47,
+   "y": 6175,
+   "w": 191,
+   "h": 21
+  },
+  {
+   "x": 47,
+   "y": 6201,
+   "w": 242,
+   "h": 21
+  },
+  {
+   "x": 47,
+   "y": 6227,
+   "w": 214,
+   "h": 21
+  },
+  {
+   "x": 47,
+   "y": 6253,
+   "w": 118,
+   "h": 21
+  },
+  {
+   "x": 57,
+   "y": 6302,
+   "w": 28,
+   "h": 13
+  },
+  {
+   "x": 113,
+   "y": 6302,
+   "w": 64,
+   "h": 13
+  },
+  {
+   "x": 204,
+   "y": 6302,
+   "w": 67,
+   "h": 13
+  },
+  {
+   "x": 47,
+   "y": 6366,
+   "w": 223,
+   "h": 20
+  },
+  {
+   "x": 47,
+   "y": 6396,
+   "w": 140,
+   "h": 20
+  },
+  {
+   "x": 72,
+   "y": 6455,
+   "w": 97,
+   "h": 20
+  },
+  {
+   "x": 177,
+   "y": 6455,
+   "w": 15,
+   "h": 20
+  },
+  {
+   "x": 37,
+   "y": 6631,
+   "w": 66,
+   "h": 18
+  },
+  {
+   "x": 145,
+   "y": 6631,
+   "w": 27,
+   "h": 18
+  },
+  {
+   "x": 215,
+   "y": 6631,
+   "w": 53,
+   "h": 18
+  },
+  {
+   "x": 37,
+   "y": 6678,
+   "w": 37,
+   "h": 18
+  },
+  {
+   "x": 116,
+   "y": 6678,
+   "w": 32,
+   "h": 18
+  },
+  {
+   "x": 95,
+   "y": 6950,
+   "w": 186,
+   "h": 17
+  },
+  {
+   "x": 20,
+   "y": 7179,
+   "w": 128,
+   "h": 15
+  },
+  {
+   "x": 80,
+   "y": 7230,
+   "w": 208,
+   "h": 24
+  },
+  {
+   "x": 80,
+   "y": 7270,
+   "w": 81,
+   "h": 13
+  },
+  {
+   "x": 80,
+   "y": 7292,
+   "w": 169,
+   "h": 18
+  },
+  {
+   "x": 90,
+   "y": 7325,
+   "w": 27,
+   "h": 13
+  },
+  {
+   "x": 142,
+   "y": 7325,
+   "w": 62,
+   "h": 13
+  },
+  {
+   "x": 80,
+   "y": 7372,
+   "w": 111,
+   "h": 13
+  },
+  {
+   "x": 228,
+   "y": 7369,
+   "w": 62,
+   "h": 18
+  },
+  {
+   "x": 297,
+   "y": 7369,
+   "w": 14,
+   "h": 18
+  },
+  {
+   "x": 80,
+   "y": 7441,
+   "w": 161,
+   "h": 24
+  },
+  {
+   "x": 80,
+   "y": 7482,
+   "w": 70,
+   "h": 13
+  },
+  {
+   "x": 80,
+   "y": 7504,
+   "w": 178,
+   "h": 18
+  },
+  {
+   "x": 90,
+   "y": 7536,
+   "w": 27,
+   "h": 13
+  },
+  {
+   "x": 142,
+   "y": 7536,
+   "w": 62,
+   "h": 13
+  },
+  {
+   "x": 80,
+   "y": 7584,
+   "w": 111,
+   "h": 13
+  },
+  {
+   "x": 228,
+   "y": 7581,
+   "w": 62,
+   "h": 18
+  },
+  {
+   "x": 297,
+   "y": 7581,
+   "w": 14,
+   "h": 18
+  },
+  {
+   "x": 80,
+   "y": 7652,
+   "w": 172,
+   "h": 24
+  },
+  {
+   "x": 80,
+   "y": 7693,
+   "w": 70,
+   "h": 13
+  },
+  {
+   "x": 80,
+   "y": 7715,
+   "w": 183,
+   "h": 18
+  },
+  {
+   "x": 90,
+   "y": 7747,
+   "w": 27,
+   "h": 13
+  },
+  {
+   "x": 80,
+   "y": 7795,
+   "w": 127,
+   "h": 13
+  },
+  {
+   "x": 228,
+   "y": 7792,
+   "w": 62,
+   "h": 18
+  },
+  {
+   "x": 297,
+   "y": 7792,
+   "w": 14,
+   "h": 18
+  },
+  {
+   "x": 20,
+   "y": 7950,
+   "w": 159,
+   "h": 15
+  },
+  {
+   "x": 20,
+   "y": 7981,
+   "w": 202,
+   "h": 38
+  },
+  {
+   "x": 20,
+   "y": 8013,
+   "w": 250,
+   "h": 38
+  },
+  {
+   "x": 20,
+   "y": 8045,
+   "w": 226,
+   "h": 38
+  },
+  {
+   "x": 20,
+   "y": 8101,
+   "w": 313,
+   "h": 22
+  },
+  {
+   "x": 20,
+   "y": 8129,
+   "w": 288,
+   "h": 22
+  },
+  {
+   "x": 20,
+   "y": 8157,
+   "w": 284,
+   "h": 22
+  },
+  {
+   "x": 20,
+   "y": 8185,
+   "w": 315,
+   "h": 22
+  },
+  {
+   "x": 20,
+   "y": 8212,
+   "w": 244,
+   "h": 22
+  },
+  {
+   "x": 20,
+   "y": 8266,
+   "w": 16,
+   "h": 21
+  },
+  {
+   "x": 47,
+   "y": 8266,
+   "w": 282,
+   "h": 21
+  },
+  {
+   "x": 20,
+   "y": 8303,
+   "w": 16,
+   "h": 21
+  },
+  {
+   "x": 47,
+   "y": 8303,
+   "w": 248,
+   "h": 21
+  },
+  {
+   "x": 47,
+   "y": 8329,
+   "w": 45,
+   "h": 21
+  },
+  {
+   "x": 20,
+   "y": 8366,
+   "w": 16,
+   "h": 21
+  },
+  {
+   "x": 47,
+   "y": 8366,
+   "w": 281,
+   "h": 21
+  },
+  {
+   "x": 45,
+   "y": 8446,
+   "w": 207,
+   "h": 29
+  },
+  {
+   "x": 45,
+   "y": 8493,
+   "w": 30,
+   "h": 14
+  },
+  {
+   "x": 45,
+   "y": 8583,
+   "w": 29,
+   "h": 14
+  },
+  {
+   "x": 228,
+   "y": 8583,
+   "w": 28,
+   "h": 14
+  },
+  {
+   "x": 45,
+   "y": 8677,
+   "w": 45,
+   "h": 14
+  },
+  {
+   "x": 45,
+   "y": 8767,
+   "w": 33,
+   "h": 14
+  },
+  {
+   "x": 45,
+   "y": 8860,
+   "w": 35,
+   "h": 14
+  },
+  {
+   "x": 187,
+   "y": 8860,
+   "w": 43,
+   "h": 14
+  },
+  {
+   "x": 230,
+   "y": 8860,
+   "w": 43,
+   "h": 14
+  },
+  {
+   "x": 45,
+   "y": 8952,
+   "w": 129,
+   "h": 14
+  },
+  {
+   "x": 174,
+   "y": 8952,
+   "w": 43,
+   "h": 14
+  },
+  {
+   "x": 60,
+   "y": 8986,
+   "w": 88,
+   "h": 17
+  },
+  {
+   "x": 185,
+   "y": 8986,
+   "w": 94,
+   "h": 17
+  },
+  {
+   "x": 60,
+   "y": 9031,
+   "w": 96,
+   "h": 17
+  },
+  {
+   "x": 60,
+   "y": 9076,
+   "w": 112,
+   "h": 17
+  },
+  {
+   "x": 70,
+   "y": 9137,
+   "w": 117,
+   "h": 20
+  },
+  {
+   "x": 196,
+   "y": 9137,
+   "w": 15,
+   "h": 20
+  },
+  {
+   "x": 45,
+   "y": 9189,
+   "w": 267,
+   "h": 17
+  },
+  {
+   "x": 45,
+   "y": 9208,
+   "w": 166,
+   "h": 17
+  },
+  {
+   "x": 117,
+   "y": 9370,
+   "w": 125,
+   "h": 16
+  },
+  {
+   "x": 66,
+   "y": 9404,
+   "w": 229,
+   "h": 39
+  },
+  {
+   "x": 54,
+   "y": 9438,
+   "w": 253,
+   "h": 39
+  },
+  {
+   "x": 31,
+   "y": 9494,
+   "w": 298,
+   "h": 23
+  },
+  {
+   "x": 29,
+   "y": 9522,
+   "w": 302,
+   "h": 23
+  },
+  {
+   "x": 137,
+   "y": 9550,
+   "w": 85,
+   "h": 23
+  },
+  {
+   "x": 131,
+   "y": 9617,
+   "w": 75,
+   "h": 20
+  },
+  {
+   "x": 214,
+   "y": 9617,
+   "w": 15,
+   "h": 20
+  },
+  {
+   "x": 111,
+   "y": 9677,
+   "w": 138,
+   "h": 20
+  },
+  {
+   "x": 20,
+   "y": 9891,
+   "w": 305,
+   "h": 20
+  },
+  {
+   "x": 20,
+   "y": 9916,
+   "w": 311,
+   "h": 20
+  },
+  {
+   "x": 20,
+   "y": 9940,
+   "w": 109,
+   "h": 20
+  },
+  {
+   "x": 20,
+   "y": 9996,
+   "w": 254,
+   "h": 24
+  },
+  {
+   "x": 265,
+   "y": 10056,
+   "w": 50,
+   "h": 20
+  },
+  {
+   "x": 20,
+   "y": 10135,
+   "w": 36,
+   "h": 15
+  },
+  {
+   "x": 20,
+   "y": 10173,
+   "w": 44,
+   "h": 20
+  },
+  {
+   "x": 20,
+   "y": 10209,
+   "w": 24,
+   "h": 20
+  },
+  {
+   "x": 20,
+   "y": 10245,
+   "w": 127,
+   "h": 20
+  },
+  {
+   "x": 20,
+   "y": 10281,
+   "w": 64,
+   "h": 20
+  },
+  {
+   "x": 20,
+   "y": 10317,
+   "w": 82,
+   "h": 20
+  },
+  {
+   "x": 192,
+   "y": 10135,
+   "w": 66,
+   "h": 15
+  },
+  {
+   "x": 192,
+   "y": 10173,
+   "w": 65,
+   "h": 20
+  },
+  {
+   "x": 192,
+   "y": 10209,
+   "w": 90,
+   "h": 20
+  },
+  {
+   "x": 192,
+   "y": 10245,
+   "w": 99,
+   "h": 20
+  },
+  {
+   "x": 192,
+   "y": 10281,
+   "w": 54,
+   "h": 20
+  },
+  {
+   "x": 20,
+   "y": 10369,
+   "w": 60,
+   "h": 15
+  },
+  {
+   "x": 20,
+   "y": 10407,
+   "w": 74,
+   "h": 20
+  },
+  {
+   "x": 20,
+   "y": 10443,
+   "w": 123,
+   "h": 20
+  },
+  {
+   "x": 20,
+   "y": 10479,
+   "w": 138,
+   "h": 20
+  },
+  {
+   "x": 20,
+   "y": 10515,
+   "w": 79,
+   "h": 20
+  },
+  {
+   "x": 20,
+   "y": 10671,
+   "w": 306,
+   "h": 17
+  },
+  {
+   "x": 20,
+   "y": 10692,
+   "w": 154,
+   "h": 17
+  }
+ ],
+ "groups": [
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 136,
+   "clipper": "div.cf-results__list",
+   "path": "div.cf-loc__body > div.cf-loc__head > h3.cf-loc__name > span",
+   "text": "fréscopa rittenhouse",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 23,
+   "clipper": "div.cf-results__list",
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions→",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 23,
+   "clipper": "div.cf-results__list",
+   "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+   "text": "directions",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 23,
+   "clipper": "div.cf-results__list",
+   "path": "div.cf-loc__foot > span.contents > a.link.link--sm > span.arrow",
+   "text": "→",
+   "cutMin": null,
+   "cutMax": null
+  }
+ ],
+ "tier": "chrome"
+}

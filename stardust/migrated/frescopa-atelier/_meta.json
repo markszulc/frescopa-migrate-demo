@@ -1,0 +1,69 @@
+{
+  "slug": "frescopa-atelier",
+  "type": "landing",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "photo-hero",
+    "closing-cta-band",
+    "flavour-dna",
+    "card-grid"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "hero",
+    "intro",
+    "learn",
+    "mood",
+    "feed",
+    "sustain",
+    "voices",
+    "cafe",
+    "cta"
+  ],
+  "canonShas": {
+    "header": "6ce1ea60d8ec",
+    "footer": "17bf38569b00",
+    "css": "122fd378525b"
+  },
+  "deviations": [],
+  "migrationDecisions": [
+    {
+      "kind": "main-wrapper",
+      "note": "render input wraps the gated prototype sections in <main style=display:contents> (source has no <main>); prototype untouched"
+    }
+  ],
+  "metadata": {
+    "title": "Fréscopa Atelier — Every morning, perfected.",
+    "description": "The first Fréscopa coffee machine with a feel for your mornings. It learns your taste, matches your mood, and takes care of the rest.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Fréscopa Atelier — Every morning, perfected.",
+    "description": "The first Fréscopa coffee machine with a feel for your mornings. It learns your taste, matches your mood, and takes care of the rest.",
+    "url": "https://markszulc.github.io/frescopa-atelier/"
+  },
+  "migratedAt": "2026-12-10T00:52:32Z",
+  "designSha": "49ef1fad6a28",
+  "migrationJsonSha": "cd0228fe1b83",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "c9832b2e4e6b",
+  "sourceProposedSha": "4c6e8da4b107",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [],
+  "gateEvidence": {},
+  "contentDeviations": [],
+  "assetsBundled": 20,
+  "missingAssets": [],
+  "brokenInternalLinks": [],
+  "outputPath": "frescopa-atelier/index.html",
+  "outputPathDefault": null,
+  "sidecar": "frescopa-atelier/_meta.json",
+  "driverVersion": "1"
+}

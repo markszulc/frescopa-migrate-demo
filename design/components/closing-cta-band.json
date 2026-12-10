@@ -1,0 +1,77 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "closing-cta-band",
+  "title": "Closing cta band",
+  "properties": [
+    {
+      "name": "eyebrow",
+      "type": "text",
+      "part": "eyebrow",
+      "description": "text before a heading promise"
+    },
+    {
+      "name": "heading",
+      "type": "richtext",
+      "required": true,
+      "part": "promise",
+      "description": "promise line (p or heading), accent words in <em>"
+    },
+    {
+      "name": "body",
+      "type": "text",
+      "part": "sub"
+    },
+    {
+      "name": "ctas",
+      "type": "list",
+      "part": "actions",
+      "of": [
+        {
+          "name": "cta",
+          "type": "link"
+        }
+      ]
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "inner",
+      "selector": ".closing-cta-band-inner"
+    },
+    {
+      "part": "eyebrow",
+      "selector": ".closing-cta-band-eyebrow"
+    },
+    {
+      "part": "promise",
+      "selector": ".closing-cta-band-promise"
+    },
+    {
+      "part": "sub",
+      "selector": ".closing-cta-band-sub"
+    },
+    {
+      "part": "actions",
+      "selector": ".closing-cta-band-actions"
+    }
+  ],
+  "looks": [
+    {
+      "name": "default",
+      "description": "dark charcoal band with amber glow"
+    },
+    {
+      "name": "corner-glow",
+      "description": "eyebrow + heading band, glow top-right, cream primary button (beverages)"
+    },
+    {
+      "name": "story",
+      "class": "story",
+      "description": "landing closing band: tighter padding, 18ch promise, no reveal"
+    },
+    {
+      "name": "invite",
+      "description": "with corner-glow — café band: wider glow (60%, amber 26%), 18ch title, a ghost second CTA in the source's inherited ink"
+    }
+  ]
+}

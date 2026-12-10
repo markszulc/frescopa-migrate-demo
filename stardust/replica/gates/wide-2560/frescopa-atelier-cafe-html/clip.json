@@ -1,0 +1,6562 @@
+{
+ "url": "https://main--bc0af512--aemcoder.aem.live/frescopa-atelier/cafe",
+ "at": "2026-12-10T03:45:09.362Z",
+ "width": 2560,
+ "status": 200,
+ "settlePasses": 2,
+ "docH": 7424,
+ "pageW": 2560,
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 200,
+  "horizontal": 0,
+  "offPage": 0,
+  "textNodes": 352,
+  "controls": 73,
+  "total": 0
+ },
+ "findings": [
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-foot > div.card-grid-meta > p",
+   "text": "mon–sun · 7am–7pm",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 5377,
+    "r": 1472,
+    "b": 5390,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions →",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 5373,
+    "r": 1762,
+    "b": 5397,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 5375,
+    "r": 1742,
+    "b": 5393,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-link > p > a > span.arrow",
+   "text": "→",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1748,
+    "t": 5375,
+    "r": 1762,
+    "b": 5393,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-georgetown",
+   "text": "fréscopa georgetown",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 5446,
+    "r": 1560,
+    "b": 5470,
+    "w": 199,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-city > p",
+   "text": "washington, dc",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1664,
+    "t": 5455,
+    "r": 1762,
+    "b": 5468,
+    "w": 99,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.card-grid-card > div.card-grid-body > div.card-grid-addr > p",
+   "text": "3040 m st nw, washington, dc",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 5478,
+    "r": 1561,
+    "b": 5496,
+    "w": 200,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "café",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1370,
+    "t": 5510,
+    "r": 1397,
+    "b": 5523,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "showroom",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1422,
+    "t": 5510,
+    "r": 1485,
+    "b": 5523,
+    "w": 62,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-foot > div.card-grid-meta > p",
+   "text": "mon–sun · 7am–7pm",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 5557,
+    "r": 1472,
+    "b": 5570,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions →",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 5553,
+    "r": 1762,
+    "b": 5577,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 5555,
+    "r": 1742,
+    "b": 5573,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-link > p > a > span.arrow",
+   "text": "→",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1748,
+    "t": 5555,
+    "r": 1762,
+    "b": 5573,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-ponce-city-market",
+   "text": "fréscopa ponce city market",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 5626,
+    "r": 1614,
+    "b": 5650,
+    "w": 254,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-city > p",
+   "text": "atlanta, ga",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1690,
+    "t": 5635,
+    "r": 1762,
+    "b": 5648,
+    "w": 72,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.card-grid-card > div.card-grid-body > div.card-grid-addr > p",
+   "text": "675 ponce de leon ave ne, atlanta, ga",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 5657,
+    "r": 1612,
+    "b": 5675,
+    "w": 252,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "café",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1370,
+    "t": 5690,
+    "r": 1397,
+    "b": 5703,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "showroom",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1422,
+    "t": 5690,
+    "r": 1485,
+    "b": 5703,
+    "w": 62,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "workshops",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1510,
+    "t": 5690,
+    "r": 1574,
+    "b": 5703,
+    "w": 64,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-foot > div.card-grid-meta > p",
+   "text": "mon–sun · 7am–8pm",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 5737,
+    "r": 1472,
+    "b": 5750,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions →",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 5733,
+    "r": 1762,
+    "b": 5757,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 5735,
+    "r": 1742,
+    "b": 5753,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-link > p > a > span.arrow",
+   "text": "→",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1748,
+    "t": 5735,
+    "r": 1762,
+    "b": 5753,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-west-loop",
+   "text": "fréscopa west loop",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 5806,
+    "r": 1543,
+    "b": 5830,
+    "w": 183,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-city > p",
+   "text": "chicago, il",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1693,
+    "t": 5815,
+    "r": 1762,
+    "b": 5828,
+    "w": 69,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.card-grid-card > div.card-grid-body > div.card-grid-addr > p",
+   "text": "905 w fulton market, chicago, il",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 5837,
+    "r": 1573,
+    "b": 5855,
+    "w": 212,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "café",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1370,
+    "t": 5870,
+    "r": 1397,
+    "b": 5883,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "showroom",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1422,
+    "t": 5870,
+    "r": 1485,
+    "b": 5883,
+    "w": 62,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "workshops",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1510,
+    "t": 5870,
+    "r": 1574,
+    "b": 5883,
+    "w": 64,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-foot > div.card-grid-meta > p",
+   "text": "mon–sun · 7am–7pm",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 5917,
+    "r": 1472,
+    "b": 5930,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions →",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 5913,
+    "r": 1762,
+    "b": 5937,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 5915,
+    "r": 1742,
+    "b": 5933,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-link > p > a > span.arrow",
+   "text": "→",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1748,
+    "t": 5915,
+    "r": 1762,
+    "b": 5933,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-wicker-park",
+   "text": "fréscopa wicker park",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 5986,
+    "r": 1560,
+    "b": 6010,
+    "w": 199,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-city > p",
+   "text": "chicago, il",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1693,
+    "t": 5995,
+    "r": 1762,
+    "b": 6008,
+    "w": 69,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.card-grid-card > div.card-grid-body > div.card-grid-addr > p",
+   "text": "1547 n milwaukee ave, chicago, il",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 6017,
+    "r": 1583,
+    "b": 6035,
+    "w": 222,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "café",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1370,
+    "t": 6050,
+    "r": 1397,
+    "b": 6063,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-foot > div.card-grid-meta > p",
+   "text": "mon–sun · 6:30am–7pm",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 6097,
+    "r": 1487,
+    "b": 6110,
+    "w": 127,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions →",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 6092,
+    "r": 1762,
+    "b": 6116,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 6094,
+    "r": 1742,
+    "b": 6112,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-link > p > a > span.arrow",
+   "text": "→",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1748,
+    "t": 6094,
+    "r": 1762,
+    "b": 6112,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-north-loop",
+   "text": "fréscopa north loop",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 6166,
+    "r": 1549,
+    "b": 6190,
+    "w": 188,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-city > p",
+   "text": "minneapolis, mn",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1662,
+    "t": 6175,
+    "r": 1762,
+    "b": 6188,
+    "w": 100,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.card-grid-card > div.card-grid-body > div.card-grid-addr > p",
+   "text": "215 n washington ave, minneapolis, mn",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 6197,
+    "r": 1618,
+    "b": 6215,
+    "w": 257,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "café",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1370,
+    "t": 6229,
+    "r": 1397,
+    "b": 6242,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "workshops",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1422,
+    "t": 6229,
+    "r": 1487,
+    "b": 6242,
+    "w": 64,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-foot > div.card-grid-meta > p",
+   "text": "mon–sun · 7am–6pm",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 6277,
+    "r": 1472,
+    "b": 6290,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions →",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 6272,
+    "r": 1762,
+    "b": 6296,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 6274,
+    "r": 1742,
+    "b": 6292,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-link > p > a > span.arrow",
+   "text": "→",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1748,
+    "t": 6274,
+    "r": 1762,
+    "b": 6292,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-crossroads",
+   "text": "fréscopa crossroads",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 6346,
+    "r": 1553,
+    "b": 6370,
+    "w": 193,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-city > p",
+   "text": "kansas city, mo",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1663,
+    "t": 6355,
+    "r": 1762,
+    "b": 6368,
+    "w": 99,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.card-grid-card > div.card-grid-body > div.card-grid-addr > p",
+   "text": "1801 grand blvd, kansas city, mo",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 6377,
+    "r": 1581,
+    "b": 6395,
+    "w": 221,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "café",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1370,
+    "t": 6409,
+    "r": 1397,
+    "b": 6422,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-foot > div.card-grid-meta > p",
+   "text": "mon–sun · 7am–6pm",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 6457,
+    "r": 1472,
+    "b": 6470,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions →",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 6452,
+    "r": 1762,
+    "b": 6476,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 6454,
+    "r": 1742,
+    "b": 6472,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-link > p > a > span.arrow",
+   "text": "→",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1748,
+    "t": 6454,
+    "r": 1762,
+    "b": 6472,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-rino",
+   "text": "fréscopa rino",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 6526,
+    "r": 1492,
+    "b": 6550,
+    "w": 131,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-city > p",
+   "text": "denver, co",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1693,
+    "t": 6535,
+    "r": 1762,
+    "b": 6548,
+    "w": 69,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.card-grid-card > div.card-grid-body > div.card-grid-addr > p",
+   "text": "2601 larimer st, denver, co",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 6557,
+    "r": 1543,
+    "b": 6575,
+    "w": 183,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "café",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1370,
+    "t": 6589,
+    "r": 1397,
+    "b": 6602,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "showroom",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1422,
+    "t": 6589,
+    "r": 1485,
+    "b": 6602,
+    "w": 62,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-foot > div.card-grid-meta > p",
+   "text": "mon–sun · 7am–7pm",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 6637,
+    "r": 1472,
+    "b": 6650,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions →",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 6632,
+    "r": 1762,
+    "b": 6656,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 6634,
+    "r": 1742,
+    "b": 6652,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-link > p > a > span.arrow",
+   "text": "→",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1748,
+    "t": 6634,
+    "r": 1762,
+    "b": 6652,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-south-congress",
+   "text": "fréscopa south congress",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 6706,
+    "r": 1591,
+    "b": 6730,
+    "w": 231,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-city > p",
+   "text": "austin, tx",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1700,
+    "t": 6715,
+    "r": 1762,
+    "b": 6728,
+    "w": 62,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.card-grid-card > div.card-grid-body > div.card-grid-addr > p",
+   "text": "1601 s congress ave, austin, tx",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 6737,
+    "r": 1568,
+    "b": 6755,
+    "w": 207,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "café",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1370,
+    "t": 6769,
+    "r": 1397,
+    "b": 6782,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "workshops",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1422,
+    "t": 6769,
+    "r": 1487,
+    "b": 6782,
+    "w": 64,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-foot > div.card-grid-meta > p",
+   "text": "mon–sun · 7am–6pm",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 6817,
+    "r": 1472,
+    "b": 6830,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions →",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 6812,
+    "r": 1762,
+    "b": 6836,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 6814,
+    "r": 1742,
+    "b": 6832,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-link > p > a > span.arrow",
+   "text": "→",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1748,
+    "t": 6814,
+    "r": 1762,
+    "b": 6832,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-the-domain",
+   "text": "fréscopa the domain",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 6886,
+    "r": 1557,
+    "b": 6910,
+    "w": 196,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-city > p",
+   "text": "austin, tx",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1700,
+    "t": 6895,
+    "r": 1762,
+    "b": 6908,
+    "w": 62,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.card-grid-card > div.card-grid-body > div.card-grid-addr > p",
+   "text": "11700 domain blvd, austin, tx",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 6917,
+    "r": 1557,
+    "b": 6935,
+    "w": 197,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "café",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1370,
+    "t": 6949,
+    "r": 1397,
+    "b": 6962,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "showroom",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1422,
+    "t": 6949,
+    "r": 1485,
+    "b": 6962,
+    "w": 62,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-foot > div.card-grid-meta > p",
+   "text": "mon–sun · 7am–8pm",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 6997,
+    "r": 1472,
+    "b": 7010,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions →",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 6992,
+    "r": 1762,
+    "b": 7016,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 6994,
+    "r": 1742,
+    "b": 7012,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-link > p > a > span.arrow",
+   "text": "→",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1748,
+    "t": 6994,
+    "r": 1762,
+    "b": 7012,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-deep-ellum",
+   "text": "fréscopa deep ellum",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 7066,
+    "r": 1550,
+    "b": 7090,
+    "w": 190,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-city > p",
+   "text": "dallas, tx",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1699,
+    "t": 7075,
+    "r": 1762,
+    "b": 7088,
+    "w": 64,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.card-grid-card > div.card-grid-body > div.card-grid-addr > p",
+   "text": "2822 main st, dallas, tx",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 7097,
+    "r": 1516,
+    "b": 7115,
+    "w": 155,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "café",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1370,
+    "t": 7129,
+    "r": 1397,
+    "b": 7142,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "showroom",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1422,
+    "t": 7129,
+    "r": 1485,
+    "b": 7142,
+    "w": 62,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-foot > div.card-grid-meta > p",
+   "text": "mon–sun · 7am–7pm",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 7177,
+    "r": 1472,
+    "b": 7190,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions →",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 7172,
+    "r": 1762,
+    "b": 7196,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 7174,
+    "r": 1742,
+    "b": 7192,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-link > p > a > span.arrow",
+   "text": "→",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1748,
+    "t": 7174,
+    "r": 1762,
+    "b": 7192,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-the-heights",
+   "text": "fréscopa the heights",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 7246,
+    "r": 1556,
+    "b": 7270,
+    "w": 195,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-city > p",
+   "text": "houston, tx",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1686,
+    "t": 7255,
+    "r": 1762,
+    "b": 7268,
+    "w": 76,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.card-grid-card > div.card-grid-body > div.card-grid-addr > p",
+   "text": "714 yale st, houston, tx",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 7277,
+    "r": 1518,
+    "b": 7295,
+    "w": 157,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "café",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1370,
+    "t": 7309,
+    "r": 1397,
+    "b": 7322,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-foot > div.card-grid-meta > p",
+   "text": "mon–sun · 7am–7pm",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 7357,
+    "r": 1472,
+    "b": 7370,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions →",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 7352,
+    "r": 1762,
+    "b": 7376,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 7354,
+    "r": 1742,
+    "b": 7372,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-link > p > a > span.arrow",
+   "text": "→",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1748,
+    "t": 7354,
+    "r": 1762,
+    "b": 7372,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-wynwood",
+   "text": "fréscopa wynwood",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 7426,
+    "r": 1541,
+    "b": 7450,
+    "w": 180,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-city > p",
+   "text": "miami, fl",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1708,
+    "t": 7435,
+    "r": 1762,
+    "b": 7448,
+    "w": 54,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.card-grid-card > div.card-grid-body > div.card-grid-addr > p",
+   "text": "2750 nw 3rd ave, miami, fl",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 7457,
+    "r": 1541,
+    "b": 7475,
+    "w": 180,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "café",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1370,
+    "t": 7489,
+    "r": 1397,
+    "b": 7502,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "showroom",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1422,
+    "t": 7489,
+    "r": 1485,
+    "b": 7502,
+    "w": 62,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "workshops",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1510,
+    "t": 7489,
+    "r": 1574,
+    "b": 7502,
+    "w": 64,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-foot > div.card-grid-meta > p",
+   "text": "mon–sun · 7am–9pm",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 7537,
+    "r": 1472,
+    "b": 7550,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions →",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 7532,
+    "r": 1762,
+    "b": 7556,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 7534,
+    "r": 1742,
+    "b": 7552,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-link > p > a > span.arrow",
+   "text": "→",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1748,
+    "t": 7534,
+    "r": 1762,
+    "b": 7552,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-warehouse-district",
+   "text": "fréscopa warehouse district",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 7605,
+    "r": 1622,
+    "b": 7629,
+    "w": 262,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-city > p",
+   "text": "new orleans, la",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1661,
+    "t": 7614,
+    "r": 1762,
+    "b": 7627,
+    "w": 101,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.card-grid-card > div.card-grid-body > div.card-grid-addr > p",
+   "text": "640 julia st, new orleans, la",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 7637,
+    "r": 1549,
+    "b": 7655,
+    "w": 188,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "café",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1370,
+    "t": 7669,
+    "r": 1397,
+    "b": 7682,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "workshops",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1422,
+    "t": 7669,
+    "r": 1487,
+    "b": 7682,
+    "w": 64,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-foot > div.card-grid-meta > p",
+   "text": "mon–sun · 7am–7pm",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 7716,
+    "r": 1472,
+    "b": 7729,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions →",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 7712,
+    "r": 1762,
+    "b": 7736,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 7714,
+    "r": 1742,
+    "b": 7732,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-link > p > a > span.arrow",
+   "text": "→",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1748,
+    "t": 7714,
+    "r": 1762,
+    "b": 7732,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-ferry-building",
+   "text": "fréscopa ferry building",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 7785,
+    "r": 1575,
+    "b": 7809,
+    "w": 214,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-city > p",
+   "text": "san francisco, ca",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1649,
+    "t": 7794,
+    "r": 1762,
+    "b": 7807,
+    "w": 113,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.card-grid-card > div.card-grid-body > div.card-grid-addr > p",
+   "text": "1 ferry building, san francisco, ca",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 7817,
+    "r": 1585,
+    "b": 7835,
+    "w": 224,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "café",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1370,
+    "t": 7849,
+    "r": 1397,
+    "b": 7862,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "showroom",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1422,
+    "t": 7849,
+    "r": 1485,
+    "b": 7862,
+    "w": 62,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-foot > div.card-grid-meta > p",
+   "text": "mon–sun · 7am–7pm",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 7896,
+    "r": 1472,
+    "b": 7909,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions →",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 7892,
+    "r": 1762,
+    "b": 7916,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 7894,
+    "r": 1742,
+    "b": 7912,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-link > p > a > span.arrow",
+   "text": "→",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1748,
+    "t": 7894,
+    "r": 1762,
+    "b": 7912,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-hayes-valley",
+   "text": "fréscopa hayes valley",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 7965,
+    "r": 1564,
+    "b": 7989,
+    "w": 204,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-city > p",
+   "text": "san francisco, ca",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1649,
+    "t": 7974,
+    "r": 1762,
+    "b": 7987,
+    "w": 113,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.card-grid-card > div.card-grid-body > div.card-grid-addr > p",
+   "text": "556 hayes st, san francisco, ca",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 7996,
+    "r": 1567,
+    "b": 8014,
+    "w": 207,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "café",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1370,
+    "t": 8029,
+    "r": 1397,
+    "b": 8042,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-foot > div.card-grid-meta > p",
+   "text": "mon–sun · 6:30am–7pm",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 8076,
+    "r": 1487,
+    "b": 8089,
+    "w": 127,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions →",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 8072,
+    "r": 1762,
+    "b": 8096,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 8074,
+    "r": 1742,
+    "b": 8092,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-link > p > a > span.arrow",
+   "text": "→",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1748,
+    "t": 8074,
+    "r": 1762,
+    "b": 8092,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-capitol-hill",
+   "text": "fréscopa capitol hill",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 8145,
+    "r": 1546,
+    "b": 8169,
+    "w": 186,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-city > p",
+   "text": "seattle, wa",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1690,
+    "t": 8154,
+    "r": 1762,
+    "b": 8167,
+    "w": 72,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.card-grid-card > div.card-grid-body > div.card-grid-addr > p",
+   "text": "520 e pine st, seattle, wa",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 8176,
+    "r": 1525,
+    "b": 8194,
+    "w": 165,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "café",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1370,
+    "t": 8209,
+    "r": 1397,
+    "b": 8222,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "workshops",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1422,
+    "t": 8209,
+    "r": 1487,
+    "b": 8222,
+    "w": 64,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-foot > div.card-grid-meta > p",
+   "text": "mon–sun · 6:30am–7pm",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 8256,
+    "r": 1487,
+    "b": 8269,
+    "w": 127,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions →",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 8252,
+    "r": 1762,
+    "b": 8276,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 8254,
+    "r": 1742,
+    "b": 8272,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-link > p > a > span.arrow",
+   "text": "→",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1748,
+    "t": 8254,
+    "r": 1762,
+    "b": 8272,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-ballard",
+   "text": "fréscopa ballard",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 8325,
+    "r": 1514,
+    "b": 8349,
+    "w": 153,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-city > p",
+   "text": "seattle, wa",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1690,
+    "t": 8334,
+    "r": 1762,
+    "b": 8347,
+    "w": 72,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.card-grid-card > div.card-grid-body > div.card-grid-addr > p",
+   "text": "5405 ballard ave nw, seattle, wa",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 8356,
+    "r": 1578,
+    "b": 8374,
+    "w": 217,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "café",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1370,
+    "t": 8389,
+    "r": 1397,
+    "b": 8402,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "showroom",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1422,
+    "t": 8389,
+    "r": 1485,
+    "b": 8402,
+    "w": 62,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-foot > div.card-grid-meta > p",
+   "text": "mon–sun · 7am–7pm",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 8436,
+    "r": 1472,
+    "b": 8449,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions →",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 8431,
+    "r": 1762,
+    "b": 8455,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 8433,
+    "r": 1742,
+    "b": 8451,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-link > p > a > span.arrow",
+   "text": "→",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1748,
+    "t": 8433,
+    "r": 1762,
+    "b": 8451,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-pearl-district",
+   "text": "fréscopa pearl district",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 8505,
+    "r": 1566,
+    "b": 8529,
+    "w": 206,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-city > p",
+   "text": "portland, or",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1681,
+    "t": 8514,
+    "r": 1762,
+    "b": 8527,
+    "w": 82,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.card-grid-card > div.card-grid-body > div.card-grid-addr > p",
+   "text": "1130 nw everett st, portland, or",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 8536,
+    "r": 1575,
+    "b": 8554,
+    "w": 214,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "café",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1370,
+    "t": 8568,
+    "r": 1397,
+    "b": 8581,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "workshops",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1422,
+    "t": 8568,
+    "r": 1487,
+    "b": 8581,
+    "w": 64,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-foot > div.card-grid-meta > p",
+   "text": "mon–sun · 7am–7pm",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 8616,
+    "r": 1472,
+    "b": 8629,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions →",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 8611,
+    "r": 1762,
+    "b": 8635,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 8613,
+    "r": 1742,
+    "b": 8631,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-link > p > a > span.arrow",
+   "text": "→",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1748,
+    "t": 8613,
+    "r": 1762,
+    "b": 8631,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-arts-district",
+   "text": "fréscopa arts district",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 8685,
+    "r": 1558,
+    "b": 8709,
+    "w": 197,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-city > p",
+   "text": "los angeles, ca",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1664,
+    "t": 8694,
+    "r": 1762,
+    "b": 8707,
+    "w": 98,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.card-grid-card > div.card-grid-body > div.card-grid-addr > p",
+   "text": "720 e 3rd st, los angeles, ca",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 8716,
+    "r": 1549,
+    "b": 8734,
+    "w": 188,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "café",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1370,
+    "t": 8748,
+    "r": 1397,
+    "b": 8761,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "showroom",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1422,
+    "t": 8748,
+    "r": 1485,
+    "b": 8761,
+    "w": 62,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "workshops",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1510,
+    "t": 8748,
+    "r": 1574,
+    "b": 8761,
+    "w": 64,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-foot > div.card-grid-meta > p",
+   "text": "mon–sun · 7am–8pm",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 8796,
+    "r": 1472,
+    "b": 8809,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions →",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 8791,
+    "r": 1762,
+    "b": 8815,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 8793,
+    "r": 1742,
+    "b": 8811,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-link > p > a > span.arrow",
+   "text": "→",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1748,
+    "t": 8793,
+    "r": 1762,
+    "b": 8811,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-silver-lake",
+   "text": "fréscopa silver lake",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 8865,
+    "r": 1548,
+    "b": 8889,
+    "w": 187,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-city > p",
+   "text": "los angeles, ca",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1664,
+    "t": 8874,
+    "r": 1762,
+    "b": 8887,
+    "w": 98,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.card-grid-card > div.card-grid-body > div.card-grid-addr > p",
+   "text": "2909 sunset blvd, los angeles, ca",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 8896,
+    "r": 1582,
+    "b": 8914,
+    "w": 221,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "café",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1370,
+    "t": 8928,
+    "r": 1397,
+    "b": 8941,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-foot > div.card-grid-meta > p",
+   "text": "mon–sun · 6:30am–8pm",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 8976,
+    "r": 1487,
+    "b": 8989,
+    "w": 127,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions →",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 8971,
+    "r": 1762,
+    "b": 8995,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 8973,
+    "r": 1742,
+    "b": 8991,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-link > p > a > span.arrow",
+   "text": "→",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1748,
+    "t": 8973,
+    "r": 1762,
+    "b": 8991,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-little-italy",
+   "text": "fréscopa little italy",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 9045,
+    "r": 1540,
+    "b": 9069,
+    "w": 179,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-city > p",
+   "text": "san diego, ca",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1678,
+    "t": 9054,
+    "r": 1762,
+    "b": 9067,
+    "w": 84,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.card-grid-card > div.card-grid-body > div.card-grid-addr > p",
+   "text": "1660 india st, san diego, ca",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 9076,
+    "r": 1541,
+    "b": 9094,
+    "w": 181,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "café",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1370,
+    "t": 9108,
+    "r": 1397,
+    "b": 9121,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "showroom",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1422,
+    "t": 9108,
+    "r": 1485,
+    "b": 9121,
+    "w": 62,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-foot > div.card-grid-meta > p",
+   "text": "mon–sun · 7am–7pm",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 9156,
+    "r": 1472,
+    "b": 9169,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions →",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 9151,
+    "r": 1762,
+    "b": 9175,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 9153,
+    "r": 1742,
+    "b": 9171,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-link > p > a > span.arrow",
+   "text": "→",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1748,
+    "t": 9153,
+    "r": 1762,
+    "b": 9171,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-roosevelt-row",
+   "text": "fréscopa roosevelt row",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 9225,
+    "r": 1583,
+    "b": 9249,
+    "w": 222,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-city > p",
+   "text": "phoenix, az",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1691,
+    "t": 9234,
+    "r": 1762,
+    "b": 9247,
+    "w": 71,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.card-grid-card > div.card-grid-body > div.card-grid-addr > p",
+   "text": "814 n 2nd st, phoenix, az",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 9256,
+    "r": 1525,
+    "b": 9274,
+    "w": 165,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "café",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1370,
+    "t": 9288,
+    "r": 1397,
+    "b": 9301,
+    "w": 27,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-body > div.card-grid-foot > div.card-grid-meta > p",
+   "text": "mon–sun · 7am–7pm",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1361,
+    "t": 9336,
+    "r": 1472,
+    "b": 9349,
+    "w": 111,
+    "h": 13
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions →",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 9331,
+    "r": 1762,
+    "b": 9355,
+    "w": 82,
+    "h": 24
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   }
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1680,
+    "t": 9333,
+    "r": 1742,
+    "b": 9351,
+    "w": 62,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.card-grid-link > p > a > span.arrow",
+   "text": "→",
+   "clipper": "div.card-grid-items",
+   "rect": {
+    "l": 1748,
+    "t": 9333,
+    "r": 1762,
+    "b": 9351,
+    "w": 14,
+    "h": 18
+   },
+   "clip": {
+    "l": 1301,
+    "t": 4710,
+    "r": 1792,
+    "b": 5350,
+    "w": 491,
+    "h": 640
+   },
+   "lines": 1
+  }
+ ],
+ "textBoxes": [
+  {
+   "x": 1046,
+   "y": 27,
+   "w": 74,
+   "h": 20
+  },
+  {
+   "x": 1158,
+   "y": 27,
+   "w": 65,
+   "h": 20
+  },
+  {
+   "x": 1261,
+   "y": 27,
+   "w": 71,
+   "h": 20
+  },
+  {
+   "x": 1370,
+   "y": 27,
+   "w": 32,
+   "h": 20
+  },
+  {
+   "x": 1441,
+   "y": 27,
+   "w": 53,
+   "h": 20
+  },
+  {
+   "x": 768,
+   "y": 239,
+   "w": 183,
+   "h": 16
+  },
+  {
+   "x": 768,
+   "y": 269,
+   "w": 504,
+   "h": 87
+  },
+  {
+   "x": 768,
+   "y": 341,
+   "w": 639,
+   "h": 87
+  },
+  {
+   "x": 768,
+   "y": 443,
+   "w": 521,
+   "h": 27
+  },
+  {
+   "x": 768,
+   "y": 476,
+   "w": 520,
+   "h": 27
+  },
+  {
+   "x": 768,
+   "y": 509,
+   "w": 337,
+   "h": 27
+  },
+  {
+   "x": 793,
+   "y": 581,
+   "w": 154,
+   "h": 20
+  },
+  {
+   "x": 956,
+   "y": 581,
+   "w": 15,
+   "h": 20
+  },
+  {
+   "x": 1035,
+   "y": 581,
+   "w": 116,
+   "h": 20
+  },
+  {
+   "x": 768,
+   "y": 788,
+   "w": 93,
+   "h": 15
+  },
+  {
+   "x": 768,
+   "y": 815,
+   "w": 540,
+   "h": 56
+  },
+  {
+   "x": 768,
+   "y": 951,
+   "w": 232,
+   "h": 25
+  },
+  {
+   "x": 768,
+   "y": 988,
+   "w": 226,
+   "h": 20
+  },
+  {
+   "x": 768,
+   "y": 1013,
+   "w": 222,
+   "h": 20
+  },
+  {
+   "x": 768,
+   "y": 1037,
+   "w": 192,
+   "h": 20
+  },
+  {
+   "x": 1030,
+   "y": 951,
+   "w": 178,
+   "h": 25
+  },
+  {
+   "x": 1030,
+   "y": 988,
+   "w": 195,
+   "h": 20
+  },
+  {
+   "x": 1030,
+   "y": 1013,
+   "w": 189,
+   "h": 20
+  },
+  {
+   "x": 1030,
+   "y": 1037,
+   "w": 215,
+   "h": 20
+  },
+  {
+   "x": 1293,
+   "y": 951,
+   "w": 188,
+   "h": 25
+  },
+  {
+   "x": 1293,
+   "y": 988,
+   "w": 235,
+   "h": 20
+  },
+  {
+   "x": 1293,
+   "y": 1013,
+   "w": 226,
+   "h": 20
+  },
+  {
+   "x": 1293,
+   "y": 1037,
+   "w": 71,
+   "h": 20
+  },
+  {
+   "x": 1555,
+   "y": 951,
+   "w": 194,
+   "h": 25
+  },
+  {
+   "x": 1555,
+   "y": 988,
+   "w": 215,
+   "h": 20
+  },
+  {
+   "x": 1555,
+   "y": 1013,
+   "w": 229,
+   "h": 20
+  },
+  {
+   "x": 1555,
+   "y": 1037,
+   "w": 196,
+   "h": 20
+  },
+  {
+   "x": 768,
+   "y": 1226,
+   "w": 113,
+   "h": 15
+  },
+  {
+   "x": 768,
+   "y": 1252,
+   "w": 376,
+   "h": 56
+  },
+  {
+   "x": 768,
+   "y": 1304,
+   "w": 293,
+   "h": 56
+  },
+  {
+   "x": 768,
+   "y": 1458,
+   "w": 122,
+   "h": 14
+  },
+  {
+   "x": 768,
+   "y": 1486,
+   "w": 363,
+   "h": 43
+  },
+  {
+   "x": 768,
+   "y": 1525,
+   "w": 270,
+   "h": 43
+  },
+  {
+   "x": 768,
+   "y": 1583,
+   "w": 480,
+   "h": 22
+  },
+  {
+   "x": 768,
+   "y": 1611,
+   "w": 454,
+   "h": 22
+  },
+  {
+   "x": 768,
+   "y": 1639,
+   "w": 451,
+   "h": 22
+  },
+  {
+   "x": 768,
+   "y": 1666,
+   "w": 446,
+   "h": 22
+  },
+  {
+   "x": 768,
+   "y": 1715,
+   "w": 185,
+   "h": 22
+  },
+  {
+   "x": 961,
+   "y": 1715,
+   "w": 17,
+   "h": 22
+  },
+  {
+   "x": 768,
+   "y": 1910,
+   "w": 130,
+   "h": 14
+  },
+  {
+   "x": 768,
+   "y": 1938,
+   "w": 255,
+   "h": 43
+  },
+  {
+   "x": 768,
+   "y": 1976,
+   "w": 293,
+   "h": 43
+  },
+  {
+   "x": 768,
+   "y": 2034,
+   "w": 466,
+   "h": 22
+  },
+  {
+   "x": 768,
+   "y": 2062,
+   "w": 474,
+   "h": 22
+  },
+  {
+   "x": 768,
+   "y": 2090,
+   "w": 461,
+   "h": 22
+  },
+  {
+   "x": 768,
+   "y": 2118,
+   "w": 420,
+   "h": 22
+  },
+  {
+   "x": 768,
+   "y": 2166,
+   "w": 165,
+   "h": 22
+  },
+  {
+   "x": 941,
+   "y": 2166,
+   "w": 17,
+   "h": 22
+  },
+  {
+   "x": 768,
+   "y": 2361,
+   "w": 93,
+   "h": 14
+  },
+  {
+   "x": 768,
+   "y": 2389,
+   "w": 293,
+   "h": 43
+  },
+  {
+   "x": 768,
+   "y": 2428,
+   "w": 258,
+   "h": 43
+  },
+  {
+   "x": 768,
+   "y": 2486,
+   "w": 440,
+   "h": 22
+  },
+  {
+   "x": 768,
+   "y": 2513,
+   "w": 425,
+   "h": 22
+  },
+  {
+   "x": 768,
+   "y": 2541,
+   "w": 448,
+   "h": 22
+  },
+  {
+   "x": 768,
+   "y": 2569,
+   "w": 393,
+   "h": 22
+  },
+  {
+   "x": 768,
+   "y": 2617,
+   "w": 105,
+   "h": 22
+  },
+  {
+   "x": 881,
+   "y": 2617,
+   "w": 17,
+   "h": 22
+  },
+  {
+   "x": 768,
+   "y": 2862,
+   "w": 74,
+   "h": 15
+  },
+  {
+   "x": 768,
+   "y": 2888,
+   "w": 481,
+   "h": 56
+  },
+  {
+   "x": 1569,
+   "y": 2925,
+   "w": 223,
+   "h": 15
+  },
+  {
+   "x": 793,
+   "y": 3006,
+   "w": 52,
+   "h": 14
+  },
+  {
+   "x": 793,
+   "y": 3029,
+   "w": 153,
+   "h": 25
+  },
+  {
+   "x": 793,
+   "y": 3063,
+   "w": 266,
+   "h": 19
+  },
+  {
+   "x": 793,
+   "y": 3086,
+   "w": 224,
+   "h": 19
+  },
+  {
+   "x": 793,
+   "y": 3167,
+   "w": 69,
+   "h": 14
+  },
+  {
+   "x": 1032,
+   "y": 3164,
+   "w": 35,
+   "h": 20
+  },
+  {
+   "x": 1143,
+   "y": 3006,
+   "w": 71,
+   "h": 14
+  },
+  {
+   "x": 1143,
+   "y": 3029,
+   "w": 122,
+   "h": 25
+  },
+  {
+   "x": 1143,
+   "y": 3063,
+   "w": 185,
+   "h": 19
+  },
+  {
+   "x": 1143,
+   "y": 3086,
+   "w": 211,
+   "h": 19
+  },
+  {
+   "x": 1143,
+   "y": 3108,
+   "w": 131,
+   "h": 19
+  },
+  {
+   "x": 1143,
+   "y": 3167,
+   "w": 69,
+   "h": 14
+  },
+  {
+   "x": 1391,
+   "y": 3164,
+   "w": 26,
+   "h": 20
+  },
+  {
+   "x": 1493,
+   "y": 3006,
+   "w": 60,
+   "h": 14
+  },
+  {
+   "x": 1493,
+   "y": 3029,
+   "w": 175,
+   "h": 25
+  },
+  {
+   "x": 1493,
+   "y": 3063,
+   "w": 247,
+   "h": 19
+  },
+  {
+   "x": 1493,
+   "y": 3086,
+   "w": 188,
+   "h": 19
+  },
+  {
+   "x": 1493,
+   "y": 3167,
+   "w": 69,
+   "h": 14
+  },
+  {
+   "x": 1732,
+   "y": 3164,
+   "w": 35,
+   "h": 20
+  },
+  {
+   "x": 793,
+   "y": 3261,
+   "w": 58,
+   "h": 14
+  },
+  {
+   "x": 793,
+   "y": 3284,
+   "w": 217,
+   "h": 25
+  },
+  {
+   "x": 793,
+   "y": 3318,
+   "w": 220,
+   "h": 19
+  },
+  {
+   "x": 793,
+   "y": 3341,
+   "w": 245,
+   "h": 19
+  },
+  {
+   "x": 793,
+   "y": 3399,
+   "w": 76,
+   "h": 14
+  },
+  {
+   "x": 1032,
+   "y": 3396,
+   "w": 35,
+   "h": 20
+  },
+  {
+   "x": 768,
+   "y": 3609,
+   "w": 53,
+   "h": 15
+  },
+  {
+   "x": 768,
+   "y": 3633,
+   "w": 517,
+   "h": 71
+  },
+  {
+   "x": 768,
+   "y": 3693,
+   "w": 359,
+   "h": 71
+  },
+  {
+   "x": 768,
+   "y": 3775,
+   "w": 526,
+   "h": 23
+  },
+  {
+   "x": 768,
+   "y": 3803,
+   "w": 438,
+   "h": 23
+  },
+  {
+   "x": 768,
+   "y": 3831,
+   "w": 396,
+   "h": 23
+  },
+  {
+   "x": 768,
+   "y": 3919,
+   "w": 147,
+   "h": 57
+  },
+  {
+   "x": 768,
+   "y": 3978,
+   "w": 121,
+   "h": 14
+  },
+  {
+   "x": 1030,
+   "y": 3919,
+   "w": 77,
+   "h": 57
+  },
+  {
+   "x": 1030,
+   "y": 3978,
+   "w": 40,
+   "h": 14
+  },
+  {
+   "x": 1293,
+   "y": 3919,
+   "w": 58,
+   "h": 57
+  },
+  {
+   "x": 1293,
+   "y": 3978,
+   "w": 44,
+   "h": 14
+  },
+  {
+   "x": 1555,
+   "y": 3919,
+   "w": 46,
+   "h": 57
+  },
+  {
+   "x": 1555,
+   "y": 3978,
+   "w": 144,
+   "h": 14
+  },
+  {
+   "x": 956,
+   "y": 4283,
+   "w": 137,
+   "h": 17
+  },
+  {
+   "x": 795,
+   "y": 4089,
+   "w": 57,
+   "h": 14
+  },
+  {
+   "x": 1322,
+   "y": 4106,
+   "w": 113,
+   "h": 14
+  },
+  {
+   "x": 1322,
+   "y": 4128,
+   "w": 406,
+   "h": 48
+  },
+  {
+   "x": 1322,
+   "y": 4189,
+   "w": 427,
+   "h": 21
+  },
+  {
+   "x": 1322,
+   "y": 4215,
+   "w": 414,
+   "h": 21
+  },
+  {
+   "x": 1322,
+   "y": 4241,
+   "w": 403,
+   "h": 21
+  },
+  {
+   "x": 1332,
+   "y": 4290,
+   "w": 28,
+   "h": 13
+  },
+  {
+   "x": 1388,
+   "y": 4290,
+   "w": 64,
+   "h": 13
+  },
+  {
+   "x": 1479,
+   "y": 4290,
+   "w": 67,
+   "h": 13
+  },
+  {
+   "x": 1322,
+   "y": 4354,
+   "w": 223,
+   "h": 20
+  },
+  {
+   "x": 1567,
+   "y": 4354,
+   "w": 140,
+   "h": 20
+  },
+  {
+   "x": 1347,
+   "y": 4413,
+   "w": 97,
+   "h": 20
+  },
+  {
+   "x": 1452,
+   "y": 4413,
+   "w": 15,
+   "h": 20
+  },
+  {
+   "x": 785,
+   "y": 4621,
+   "w": 66,
+   "h": 18
+  },
+  {
+   "x": 893,
+   "y": 4621,
+   "w": 27,
+   "h": 18
+  },
+  {
+   "x": 963,
+   "y": 4621,
+   "w": 53,
+   "h": 18
+  },
+  {
+   "x": 1058,
+   "y": 4621,
+   "w": 37,
+   "h": 18
+  },
+  {
+   "x": 1137,
+   "y": 4621,
+   "w": 32,
+   "h": 18
+  },
+  {
+   "x": 921,
+   "y": 4990,
+   "w": 186,
+   "h": 17
+  },
+  {
+   "x": 1301,
+   "y": 4676,
+   "w": 128,
+   "h": 15
+  },
+  {
+   "x": 1361,
+   "y": 4727,
+   "w": 208,
+   "h": 24
+  },
+  {
+   "x": 1681,
+   "y": 4736,
+   "w": 81,
+   "h": 13
+  },
+  {
+   "x": 1361,
+   "y": 4758,
+   "w": 169,
+   "h": 18
+  },
+  {
+   "x": 1370,
+   "y": 4790,
+   "w": 27,
+   "h": 13
+  },
+  {
+   "x": 1422,
+   "y": 4790,
+   "w": 62,
+   "h": 13
+  },
+  {
+   "x": 1361,
+   "y": 4838,
+   "w": 111,
+   "h": 13
+  },
+  {
+   "x": 1680,
+   "y": 4835,
+   "w": 62,
+   "h": 18
+  },
+  {
+   "x": 1748,
+   "y": 4835,
+   "w": 14,
+   "h": 18
+  },
+  {
+   "x": 1361,
+   "y": 4907,
+   "w": 161,
+   "h": 24
+  },
+  {
+   "x": 1692,
+   "y": 4916,
+   "w": 70,
+   "h": 13
+  },
+  {
+   "x": 1361,
+   "y": 4938,
+   "w": 178,
+   "h": 18
+  },
+  {
+   "x": 1370,
+   "y": 4970,
+   "w": 27,
+   "h": 13
+  },
+  {
+   "x": 1422,
+   "y": 4970,
+   "w": 62,
+   "h": 13
+  },
+  {
+   "x": 1361,
+   "y": 5018,
+   "w": 111,
+   "h": 13
+  },
+  {
+   "x": 1680,
+   "y": 5015,
+   "w": 62,
+   "h": 18
+  },
+  {
+   "x": 1748,
+   "y": 5015,
+   "w": 14,
+   "h": 18
+  },
+  {
+   "x": 1361,
+   "y": 5087,
+   "w": 172,
+   "h": 24
+  },
+  {
+   "x": 1692,
+   "y": 5096,
+   "w": 70,
+   "h": 13
+  },
+  {
+   "x": 1361,
+   "y": 5118,
+   "w": 183,
+   "h": 18
+  },
+  {
+   "x": 1370,
+   "y": 5150,
+   "w": 27,
+   "h": 13
+  },
+  {
+   "x": 1361,
+   "y": 5198,
+   "w": 127,
+   "h": 13
+  },
+  {
+   "x": 1680,
+   "y": 5195,
+   "w": 62,
+   "h": 18
+  },
+  {
+   "x": 1748,
+   "y": 5195,
+   "w": 14,
+   "h": 18
+  },
+  {
+   "x": 1361,
+   "y": 5266,
+   "w": 197,
+   "h": 24
+  },
+  {
+   "x": 1663,
+   "y": 5275,
+   "w": 99,
+   "h": 13
+  },
+  {
+   "x": 1361,
+   "y": 5298,
+   "w": 206,
+   "h": 18
+  },
+  {
+   "x": 1370,
+   "y": 5330,
+   "w": 27,
+   "h": 13
+  },
+  {
+   "x": 1422,
+   "y": 5330,
+   "w": 64,
+   "h": 13
+  },
+  {
+   "x": 768,
+   "y": 5511,
+   "w": 159,
+   "h": 15
+  },
+  {
+   "x": 768,
+   "y": 5540,
+   "w": 297,
+   "h": 56
+  },
+  {
+   "x": 768,
+   "y": 5587,
+   "w": 368,
+   "h": 56
+  },
+  {
+   "x": 768,
+   "y": 5635,
+   "w": 334,
+   "h": 56
+  },
+  {
+   "x": 768,
+   "y": 5708,
+   "w": 396,
+   "h": 22
+  },
+  {
+   "x": 768,
+   "y": 5736,
+   "w": 423,
+   "h": 22
+  },
+  {
+   "x": 768,
+   "y": 5764,
+   "w": 430,
+   "h": 22
+  },
+  {
+   "x": 768,
+   "y": 5791,
+   "w": 199,
+   "h": 22
+  },
+  {
+   "x": 768,
+   "y": 5845,
+   "w": 16,
+   "h": 21
+  },
+  {
+   "x": 796,
+   "y": 5845,
+   "w": 282,
+   "h": 21
+  },
+  {
+   "x": 768,
+   "y": 5882,
+   "w": 16,
+   "h": 21
+  },
+  {
+   "x": 796,
+   "y": 5882,
+   "w": 297,
+   "h": 21
+  },
+  {
+   "x": 768,
+   "y": 5919,
+   "w": 16,
+   "h": 21
+  },
+  {
+   "x": 796,
+   "y": 5919,
+   "w": 281,
+   "h": 21
+  },
+  {
+   "x": 1351,
+   "y": 5548,
+   "w": 207,
+   "h": 29
+  },
+  {
+   "x": 1351,
+   "y": 5596,
+   "w": 30,
+   "h": 14
+  },
+  {
+   "x": 1351,
+   "y": 5686,
+   "w": 29,
+   "h": 14
+  },
+  {
+   "x": 1559,
+   "y": 5686,
+   "w": 28,
+   "h": 14
+  },
+  {
+   "x": 1351,
+   "y": 5780,
+   "w": 45,
+   "h": 14
+  },
+  {
+   "x": 1351,
+   "y": 5870,
+   "w": 33,
+   "h": 14
+  },
+  {
+   "x": 1351,
+   "y": 5963,
+   "w": 35,
+   "h": 14
+  },
+  {
+   "x": 1559,
+   "y": 5963,
+   "w": 43,
+   "h": 14
+  },
+  {
+   "x": 1602,
+   "y": 5963,
+   "w": 43,
+   "h": 14
+  },
+  {
+   "x": 1351,
+   "y": 6055,
+   "w": 129,
+   "h": 14
+  },
+  {
+   "x": 1480,
+   "y": 6055,
+   "w": 43,
+   "h": 14
+  },
+  {
+   "x": 1366,
+   "y": 6089,
+   "w": 88,
+   "h": 17
+  },
+  {
+   "x": 1491,
+   "y": 6089,
+   "w": 94,
+   "h": 17
+  },
+  {
+   "x": 1623,
+   "y": 6089,
+   "w": 96,
+   "h": 17
+  },
+  {
+   "x": 1366,
+   "y": 6134,
+   "w": 112,
+   "h": 17
+  },
+  {
+   "x": 1376,
+   "y": 6195,
+   "w": 117,
+   "h": 20
+  },
+  {
+   "x": 1502,
+   "y": 6195,
+   "w": 15,
+   "h": 20
+  },
+  {
+   "x": 1351,
+   "y": 6247,
+   "w": 386,
+   "h": 17
+  },
+  {
+   "x": 1351,
+   "y": 6267,
+   "w": 47,
+   "h": 17
+  },
+  {
+   "x": 1217,
+   "y": 6521,
+   "w": 125,
+   "h": 16
+  },
+  {
+   "x": 1097,
+   "y": 6555,
+   "w": 366,
+   "h": 63
+  },
+  {
+   "x": 1078,
+   "y": 6608,
+   "w": 405,
+   "h": 63
+  },
+  {
+   "x": 1068,
+   "y": 6687,
+   "w": 424,
+   "h": 23
+  },
+  {
+   "x": 1147,
+   "y": 6715,
+   "w": 266,
+   "h": 23
+  },
+  {
+   "x": 1129,
+   "y": 6782,
+   "w": 75,
+   "h": 20
+  },
+  {
+   "x": 1213,
+   "y": 6782,
+   "w": 15,
+   "h": 20
+  },
+  {
+   "x": 1293,
+   "y": 6782,
+   "w": 138,
+   "h": 20
+  },
+  {
+   "x": 768,
+   "y": 7076,
+   "w": 334,
+   "h": 20
+  },
+  {
+   "x": 768,
+   "y": 7101,
+   "w": 322,
+   "h": 20
+  },
+  {
+   "x": 768,
+   "y": 7125,
+   "w": 69,
+   "h": 20
+  },
+  {
+   "x": 768,
+   "y": 7181,
+   "w": 254,
+   "h": 24
+  },
+  {
+   "x": 1065,
+   "y": 7241,
+   "w": 50,
+   "h": 20
+  },
+  {
+   "x": 1220,
+   "y": 7014,
+   "w": 36,
+   "h": 15
+  },
+  {
+   "x": 1220,
+   "y": 7052,
+   "w": 44,
+   "h": 20
+  },
+  {
+   "x": 1220,
+   "y": 7088,
+   "w": 24,
+   "h": 20
+  },
+  {
+   "x": 1220,
+   "y": 7125,
+   "w": 127,
+   "h": 20
+  },
+  {
+   "x": 1220,
+   "y": 7161,
+   "w": 64,
+   "h": 20
+  },
+  {
+   "x": 1220,
+   "y": 7197,
+   "w": 82,
+   "h": 20
+  },
+  {
+   "x": 1419,
+   "y": 7014,
+   "w": 66,
+   "h": 15
+  },
+  {
+   "x": 1419,
+   "y": 7052,
+   "w": 65,
+   "h": 20
+  },
+  {
+   "x": 1419,
+   "y": 7088,
+   "w": 90,
+   "h": 20
+  },
+  {
+   "x": 1419,
+   "y": 7125,
+   "w": 99,
+   "h": 20
+  },
+  {
+   "x": 1419,
+   "y": 7161,
+   "w": 54,
+   "h": 20
+  },
+  {
+   "x": 1617,
+   "y": 7014,
+   "w": 60,
+   "h": 15
+  },
+  {
+   "x": 1617,
+   "y": 7052,
+   "w": 74,
+   "h": 20
+  },
+  {
+   "x": 1617,
+   "y": 7088,
+   "w": 123,
+   "h": 20
+  },
+  {
+   "x": 1617,
+   "y": 7125,
+   "w": 138,
+   "h": 20
+  },
+  {
+   "x": 1617,
+   "y": 7161,
+   "w": 79,
+   "h": 20
+  },
+  {
+   "x": 1329,
+   "y": 7363,
+   "w": 14,
+   "h": 17
+  },
+  {
+   "x": 1343,
+   "y": 7363,
+   "w": 29,
+   "h": 17
+  },
+  {
+   "x": 1372,
+   "y": 7363,
+   "w": 420,
+   "h": 17
+  }
+ ],
+ "groups": [
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 67,
+   "clipper": "div.card-grid-items",
+   "path": "div.card-grid-body > div.card-grid-foot > div.card-grid-meta > p",
+   "text": "mon–sun · 7am–7pm",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 42,
+   "clipper": "div.card-grid-items",
+   "path": "div.card-grid-tags > ul > li > span",
+   "text": "café",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "CONTROL SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 23,
+   "clipper": "div.card-grid-items",
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions →",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 23,
+   "clipper": "div.card-grid-items",
+   "path": "div.card-grid-foot > div.card-grid-link > p > a",
+   "text": "directions",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 23,
+   "clipper": "div.card-grid-items",
+   "path": "div.card-grid-link > p > a > span.arrow",
+   "text": "→",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-grid-items",
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-georgetown",
+   "text": "fréscopa georgetown",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-grid-items",
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-ponce-city-market",
+   "text": "fréscopa ponce city market",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-grid-items",
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-west-loop",
+   "text": "fréscopa west loop",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-grid-items",
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-wicker-park",
+   "text": "fréscopa wicker park",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-grid-items",
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-north-loop",
+   "text": "fréscopa north loop",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-grid-items",
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-crossroads",
+   "text": "fréscopa crossroads",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-grid-items",
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-rino",
+   "text": "fréscopa rino",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-grid-items",
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-south-congress",
+   "text": "fréscopa south congress",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-grid-items",
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-the-domain",
+   "text": "fréscopa the domain",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-grid-items",
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-deep-ellum",
+   "text": "fréscopa deep ellum",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-grid-items",
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-the-heights",
+   "text": "fréscopa the heights",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-grid-items",
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-wynwood",
+   "text": "fréscopa wynwood",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-grid-items",
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-warehouse-district",
+   "text": "fréscopa warehouse district",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-grid-items",
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-ferry-building",
+   "text": "fréscopa ferry building",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-grid-items",
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-hayes-valley",
+   "text": "fréscopa hayes valley",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-grid-items",
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-capitol-hill",
+   "text": "fréscopa capitol hill",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-grid-items",
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-ballard",
+   "text": "fréscopa ballard",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-grid-items",
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-pearl-district",
+   "text": "fréscopa pearl district",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-grid-items",
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-arts-district",
+   "text": "fréscopa arts district",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-grid-items",
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-silver-lake",
+   "text": "fréscopa silver lake",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-grid-items",
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-little-italy",
+   "text": "fréscopa little italy",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-grid-items",
+   "path": "div.card-grid-body > div.card-grid-place > div.card-grid-title > h3#fréscopa-roosevelt-row",
+   "text": "fréscopa roosevelt row",
+   "cutMin": null,
+   "cutMax": null
+  }
+ ],
+ "tier": "chrome"
+}

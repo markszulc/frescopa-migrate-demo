@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-09T23:41:23.012Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-09T23:43:37.677Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-09T23:46:58.103Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "Every pass-bar item passes (pixel 0.01-0.02%, dh 0, content-diff 0, visual 0, clipped 0, units PASS, cap-probe PASS, chrome crops 100%/99.99%). Only chrome-parity flags the transparent header's background alpha (<0.01) and nav colour (dL<0.003) sampled mid CSS transition (600ms, identical rule on both sides; values vary run to run): chrome-parity-iter3.txt",
+          "at": "2026-12-09T23:48:49.476Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-10T01-19-08-453Z",
+          "at": "2026-12-10T01:20:38.245Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-10T01-24-54-686Z",
+          "at": "2026-12-10T01:26:21.391Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T01-29-08-406Z",
+          "at": "2026-12-10T01:30:35.582Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T01-32-41-384Z",
+          "at": "2026-12-10T01:34:08.017Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T01-47-43-172Z",
+          "at": "2026-12-10T01:49:10.264Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-10T01-52-56-376Z",
+          "at": "2026-12-10T01:54:23.399Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-10T01-58-56-985Z",
+          "at": "2026-12-10T02:00:24.181Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-10T02-11-33-967Z",
+          "at": "2026-12-10T02:13:01.131Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-10T02-36-13-153Z",
+          "at": "2026-12-10T02:37:09.845Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-10T02-37-24-472Z",
+          "at": "2026-12-10T02:38:54.182Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-10T03-18-06-394Z",
+          "at": "2026-12-10T03:19:58.747Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T03-20-26-726Z",
+          "at": "2026-12-10T03:21:54.146Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-10T03-29-44-917Z",
+          "at": "2026-12-10T03:30:40.306Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-10T03-31-14-792Z",
+          "at": "2026-12-10T03:31:55.691Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

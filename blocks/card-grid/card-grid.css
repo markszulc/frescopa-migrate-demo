@@ -1,0 +1,871 @@
+/* card-grid — lifted from frescopa-atelier.css (.feed) + canon.css (.card), mobile-first */
+.card-grid .card-grid-head {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  align-items: end;
+}
+
+.card-grid .card-grid-heading p {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7em;
+  font-family: var(--font-mono);
+  font-size: var(--fs-eyebrow);
+  font-weight: 500;
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--terracotta);
+}
+
+.card-grid .card-grid-heading p::before {
+  content: "";
+  width: 1.6em;
+  height: 1px;
+  background: currentcolor;
+  opacity: 0.5;
+}
+
+.card-grid .card-grid-head h2 {
+  margin-top: 1rem;
+  font-size: var(--fs-h2);
+}
+
+.card-grid .card-grid-intro p {
+  max-width: 44ch;
+  font-size: var(--fs-body-lg);
+  color: var(--ink-soft);
+}
+
+.card-grid .card-grid-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(258px, 1fr));
+  gap: clamp(1.2rem, 2.5vw, 1.8rem);
+}
+
+.card-grid .card-grid-head + .card-grid-items {
+  margin-top: clamp(2.2rem, 4vw, 3.2rem);
+}
+
+.card-grid .card-grid-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  transition:
+    transform var(--dur-2) var(--ease-quint),
+    box-shadow var(--dur-2) var(--ease-quint);
+}
+
+.card-grid .card-grid-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+.card-grid .card-grid-media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+
+.card-grid .card-grid-media picture {
+  display: block;
+  height: 100%;
+}
+
+.card-grid .card-grid-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s var(--ease-quint);
+}
+
+.card-grid .card-grid-card:hover .card-grid-media img {
+  transform: scale(1.06);
+}
+
+.card-grid .card-grid-cat {
+  position: absolute;
+  top: 0.85rem;
+  left: 0.85rem;
+}
+
+.card-grid .card-grid-cat p {
+  padding: 0.4em 0.75em;
+  border-radius: var(--r-pill);
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  line-height: var(--lh-body);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--burgundy);
+  background: color-mix(in oklch, var(--paper) 92%, transparent);
+  backdrop-filter: blur(6px);
+}
+
+.card-grid .card-grid-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1.3rem 1.4rem 1.4rem;
+}
+
+.card-grid .card-grid-title :is(h2, h3, h4) {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--burgundy);
+}
+
+.card-grid .card-grid-note {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  font-size: 0.94rem;
+  color: var(--ink-soft);
+}
+
+.card-grid .card-grid-note p {
+  flex: 1;
+}
+
+.card-grid .card-grid-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 0.7rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--line);
+}
+
+.card-grid .card-grid-price {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.card-grid .card-grid-action {
+  display: flex;
+  font-size: 0.85rem;
+}
+
+.card-grid .card-grid-action p {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+  padding: 1px 6px 2px;
+  color: var(--terracotta);
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(currentcolor, currentcolor) 0 100% / 0% 1.5px no-repeat;
+  transition: background-size var(--dur-2) var(--ease-quint);
+}
+
+.card-grid .card-grid-action p:hover {
+  background-size: 100% 1.5px;
+}
+
+.card-grid .card-grid-action .arrow {
+  transition: transform var(--dur-1) var(--ease-quint);
+}
+
+.card-grid .card-grid-action p:hover .arrow {
+  transform: translateX(3px);
+}
+
+@media (width > 900px) {
+  .card-grid .card-grid-head {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ---------- editorial variants (blog): lifted from frescopa-atelier-blog-html.css (.feature)
+   and canon.css (.post-grid, .post, .badge--amber, .img-slot) ---------- */
+.card-grid .card-grid-card[hidden] {
+  display: none;
+}
+
+.card-grid:is(.feature, .posts) .card-grid-media {
+  background: var(--paper-3);
+}
+
+.card-grid:is(.feature, .posts) .card-grid-eyebrow,
+.card-grid:is(.feature, .posts) .card-grid-meta {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+}
+
+.card-grid:is(.feature, .posts) .card-grid-meta {
+  letter-spacing: 0.1em;
+  color: var(--ink-soft);
+}
+
+/* category, excerpt and meta are inline runs in block boxes, as the source's spans are */
+.card-grid:is(.feature, .posts) .card-grid-note {
+  display: block;
+}
+
+.card-grid:is(.feature, .posts) :is(.card-grid-eyebrow, .card-grid-note, .card-grid-meta) p {
+  display: inline;
+}
+
+.card-grid:is(.feature, .posts) .card-grid-foot {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+
+/* the source's empty-image placeholder: tint, dashed ring, picture icon, caption */
+.card-grid .card-grid-slot {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  font: 500 13px/1.3 system-ui, -apple-system, sans-serif;
+  letter-spacing: 0.01em;
+  color: rgb(0 0 0 / 55%);
+  background: rgb(0 0 0 / 4%);
+}
+
+.card-grid .card-grid-slot-empty {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 12px;
+  text-align: center;
+}
+
+.card-grid .card-grid-slot-empty svg {
+  opacity: 0.45;
+}
+
+.card-grid .card-grid-slot-caption {
+  max-width: 90%;
+}
+
+.card-grid .card-grid-slot-ring {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border: 1.5px dashed rgb(0 0 0 / 25%);
+}
+
+/* feature — one wide story card, media and text side by side while each keeps 320px */
+main > .section.card-grid-container:has(.card-grid.feature) {
+  padding-block: clamp(2.5rem, 2rem + 2vw, 4rem) clamp(1.5rem, 1rem + 2vw, 2.5rem);
+}
+
+.card-grid.feature .card-grid-items {
+  display: block;
+}
+
+.card-grid.feature .card-grid-card {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  border-radius: var(--r-xl);
+  box-shadow: var(--shadow-md);
+}
+
+.card-grid.feature .card-grid-media {
+  aspect-ratio: auto;
+  min-height: 340px;
+}
+
+.card-grid.feature .card-grid-media picture {
+  position: absolute;
+  inset: 0;
+}
+
+.card-grid.feature .card-grid-card .card-grid-media img {
+  position: absolute;
+  inset: 0;
+}
+
+.card-grid.feature .card-grid-cat {
+  top: 1.1rem;
+  left: 1.1rem;
+}
+
+.card-grid.feature .card-grid-cat p {
+  letter-spacing: 0.14em;
+  color: var(--terracotta-deep);
+  background: color-mix(in oklch, var(--amber) 22%, var(--paper));
+  backdrop-filter: none;
+}
+
+.card-grid.feature .card-grid-body {
+  justify-content: center;
+  gap: 0.8rem;
+  padding: clamp(1.6rem, 1rem + 2vw, 2.8rem);
+}
+
+.card-grid.feature .card-grid-eyebrow,
+.card-grid.feature .card-grid-meta {
+  font-size: 0.68rem;
+}
+
+.card-grid.feature .card-grid-title h2 {
+  font-size: clamp(1.8rem, 1.3rem + 1.8vw, 2.7rem);
+  font-weight: 800;
+  line-height: 1.08;
+}
+
+.card-grid.feature .card-grid-note {
+  flex: none;
+  font-size: 1.08rem;
+  line-height: 1.6;
+}
+
+.card-grid.feature .card-grid-foot {
+  justify-content: flex-start;
+  gap: 1rem;
+  margin-top: 0.6rem;
+}
+
+.card-grid.feature .card-grid-link a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+  padding-bottom: 2px;
+  font-weight: 600;
+  color: var(--terracotta);
+  background: linear-gradient(currentcolor, currentcolor) 0 100% / 0% 1.5px no-repeat;
+  transition: background-size var(--dur-2) var(--ease-quint);
+}
+
+.card-grid.feature .card-grid-link a:hover {
+  background-size: 100% 1.5px;
+}
+
+.card-grid.feature .card-grid-link a .arrow {
+  transition: transform var(--dur-1) var(--ease-quint);
+}
+
+.card-grid.feature .card-grid-link a:hover .arrow {
+  transform: translateX(3px);
+}
+
+/* posts — editorial post cards on the open page: photo, category, title, excerpt, meta */
+main > .section.card-grid-container:has(.card-grid.posts) {
+  padding-block: clamp(1.5rem, 1rem + 2vw, 2.5rem) clamp(4.5rem, 3rem + 6vw, 9.5rem);
+}
+
+.card-grid.posts .card-grid-items {
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem 1.8rem;
+  margin-top: 2.6rem;
+}
+
+.card-grid.posts .card-grid-card {
+  gap: 0.9rem;
+  overflow: visible;
+  background: none;
+  border: 0;
+  border-radius: 0;
+}
+
+.card-grid.posts .card-grid-media {
+  aspect-ratio: 3 / 2;
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+}
+
+.card-grid.posts .card-grid-body {
+  gap: 0.9rem;
+  padding: 0;
+}
+
+.card-grid.posts .card-grid-title :is(h2, h3, h4) {
+  font-size: 1.4rem;
+  line-height: 1.16;
+}
+
+.card-grid.posts .card-grid-note {
+  font-size: 0.96rem;
+  line-height: 1.55;
+}
+
+.card-grid.posts .card-grid-foot {
+  display: block;
+}
+
+/* editorial cards do not lift on hover (the source's story and post cards have no hover) */
+.card-grid:is(.feature, .posts) .card-grid-card:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+.card-grid.feature .card-grid-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.card-grid:is(.feature, .posts) .card-grid-card:hover .card-grid-media img {
+  transform: none;
+}
+
+/* stylelint-disable no-descending-specificity -- variant rules grouped per variant */
+
+/* ---------- café variants: lifted from frescopa-atelier-cafe-html.css (no reveal, no lift) ---------- */
+main > .section.card-grid-container:has(.card-grid:is(.reasons, .events, .stats)) {
+  padding-block: clamp(3rem, 2rem + 3vw, 5rem);
+}
+
+.card-grid:is(.reasons, .events, .stats, .finder) .card-grid-card {
+  transition: none;
+}
+
+.card-grid:is(.reasons, .events, .stats, .finder) .card-grid-card:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+.card-grid:is(.reasons, .events, .stats) .card-grid-head {
+  display: block;
+}
+
+.card-grid:is(.reasons, .events, .stats) .card-grid-heading p {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 400;
+  line-height: calc(var(--fs-body) * var(--lh-body));
+  letter-spacing: 0.14em;
+}
+
+.card-grid:is(.reasons, .events, .stats) .card-grid-heading p::before {
+  display: none;
+}
+
+.card-grid:is(.reasons, .events, .stats) .card-grid-head h2 {
+  margin-top: 0.5rem;
+  font-size: clamp(1.9rem, 1.4rem + 2vw, 2.8rem);
+  letter-spacing: -0.02em;
+}
+
+/* reasons: icon, title, text — no card chrome */
+.card-grid.reasons .card-grid-head h2 {
+  max-width: 20ch;
+}
+
+.card-grid.reasons .card-grid-head + .card-grid-items {
+  margin-top: 2.6rem;
+}
+
+.card-grid.reasons .card-grid-items {
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.6rem;
+}
+
+.card-grid.reasons .card-grid-card,
+.card-grid.stats .card-grid-card {
+  overflow: visible;
+  background: none;
+  border: 0;
+  border-radius: 0;
+}
+
+.card-grid.reasons .card-grid-card {
+  gap: 0.7rem;
+}
+
+.card-grid.reasons .card-grid-icon .icon {
+  display: block;
+  width: 30px;
+  height: 30px;
+}
+
+.card-grid.reasons .card-grid-title h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.card-grid.reasons .card-grid-note {
+  flex: none;
+  font-size: 0.96rem;
+  line-height: 1.6;
+}
+
+/* events: day, title, blurb, time + price foot */
+.card-grid.events .card-grid-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: end;
+  justify-content: space-between;
+}
+
+.card-grid.events .card-grid-intro p {
+  max-width: none;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.card-grid.events .card-grid-head + .card-grid-items {
+  margin-top: 2.4rem;
+}
+
+.card-grid.events .card-grid-items {
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.6rem;
+}
+
+.card-grid.events .card-grid-card {
+  gap: 0.5rem;
+  padding: 1.4rem 1.5rem;
+}
+
+.card-grid.events .card-grid-eyebrow,
+.card-grid.events .card-grid-meta {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+}
+
+.card-grid.events .card-grid-meta {
+  letter-spacing: 0.08em;
+  color: var(--ink-soft);
+}
+
+.card-grid.events .card-grid-title h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.card-grid.events .card-grid-note {
+  flex: 1 1 0%;
+  display: block;
+  text-wrap: pretty;
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+.card-grid.events .card-grid-foot {
+  margin-top: 0.6rem;
+  padding-top: 0.8rem;
+}
+
+.card-grid.events .card-grid-price {
+  font-size: 1rem;
+}
+
+/* stats: figures between two rules */
+.card-grid.stats .card-grid-head h2 {
+  max-width: 16ch;
+  font-size: clamp(2.2rem, 1.5rem + 3vw, 3.6rem);
+  line-height: 1.04;
+}
+
+.card-grid.stats .card-grid-intro p {
+  max-width: 54ch;
+  margin-top: 0.9rem;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.card-grid.stats .card-grid-head + .card-grid-items {
+  margin-top: 2.4rem;
+}
+
+.card-grid.stats .card-grid-items {
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1.6rem;
+  padding: 1.8rem 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.card-grid.stats .card-grid-card {
+  gap: 0.3rem;
+}
+
+.card-grid.stats .card-grid-figure {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 1.4rem + 2vw, 2.9rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--burgundy);
+}
+
+.card-grid.stats .card-grid-label {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+/* finder: search, region pills, sticky map placeholder, scrolling café list */
+.card-grid.finder {
+  margin-top: clamp(2rem, 1.5rem + 2vw, 3rem);
+}
+
+.card-grid.finder .card-grid-search {
+  position: relative;
+}
+
+.card-grid.finder .card-grid-search svg {
+  position: absolute;
+  top: 50%;
+  left: 1.1rem;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.card-grid.finder .card-grid-search-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.card-grid.finder .card-grid-search input {
+  width: 100%;
+  padding: 0.95rem 1.2rem 0.95rem 2.9rem;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--r-pill);
+  outline: none;
+}
+
+.card-grid.finder .card-grid-pills :is(ul, ol) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  list-style: none;
+}
+
+.card-grid.finder .card-grid-pills li {
+  padding: 0.45rem 1rem;
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  font-weight: 500;
+  line-height: var(--lh-body);
+  color: var(--ink);
+  cursor: pointer;
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: var(--r-pill);
+  transition: all 0.25s var(--ease-quint);
+}
+
+.card-grid.finder .card-grid-pills li[aria-pressed="true"] {
+  color: var(--cream);
+  background: var(--burgundy);
+  border-color: var(--burgundy);
+}
+
+.card-grid.finder .card-grid-finder-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: clamp(1.6rem, 1rem + 2vw, 2.6rem);
+  align-items: start;
+  margin-top: 1.6rem;
+}
+
+.card-grid.finder .card-grid-map {
+  position: sticky;
+  top: 92px;
+  aspect-ratio: 4 / 5;
+  min-height: 420px;
+  overflow: hidden;
+  background: var(--paper-3);
+  border: 1px solid var(--line);
+  border-radius: var(--r-xl);
+}
+
+.card-grid.finder .card-grid-results {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.card-grid.finder .card-grid-count p {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.card-grid.finder .card-grid-items {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  max-height: 640px;
+  overflow-y: auto;
+  padding-right: 0.5rem;
+}
+
+.card-grid.finder .card-grid-card {
+  flex-direction: row;
+  flex-shrink: 0;
+  gap: 1rem;
+  align-items: flex-start;
+  overflow: visible;
+  padding: 1.1rem 1.3rem;
+}
+
+.card-grid.finder .card-grid-card[hidden] {
+  display: none;
+}
+
+.card-grid.finder .card-grid-pin {
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+}
+
+.card-grid.finder .card-grid-body {
+  flex: 1 1 0%;
+  min-width: 0;
+  gap: 0.35rem;
+  padding: 0;
+}
+
+.card-grid.finder .card-grid-place {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.card-grid.finder .card-grid-title h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.12;
+}
+
+.card-grid.finder .card-grid-city,
+.card-grid.finder .card-grid-meta {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--terracotta);
+}
+
+.card-grid.finder .card-grid-meta {
+  letter-spacing: 0.06em;
+  white-space: normal;
+  color: var(--ink-soft);
+}
+
+.card-grid.finder .card-grid-addr {
+  text-wrap: pretty;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--ink-soft);
+}
+
+.card-grid.finder .card-grid-tags :is(ul, ol) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: 0.1rem;
+  list-style: none;
+}
+
+.card-grid.finder .card-grid-tags li {
+  padding: 0.2rem 0.55rem;
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  border: 1px solid var(--line);
+  border-radius: var(--r-pill);
+}
+
+.card-grid.finder .card-grid-foot {
+  gap: 0.8rem;
+  margin-top: 0.5rem;
+  padding-top: 0.6rem;
+}
+
+/* the link is a flex item, as the source's a.link in the foot (no paragraph line box) */
+.card-grid.finder .card-grid-link p {
+  display: flex;
+}
+
+.card-grid.finder .card-grid-link a:any-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+  padding-bottom: 2px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--terracotta);
+  background: linear-gradient(currentcolor, currentcolor) 0 100% / 0% 1.5px no-repeat;
+  transition:
+    background-size var(--dur-2) var(--ease-quint),
+    color var(--dur-1) var(--ease-quint);
+}
+
+.card-grid.finder .card-grid-link a:any-link:hover {
+  color: var(--terracotta-deep);
+  background-size: 100% 1.5px;
+}
+
+.card-grid.finder .card-grid-link .arrow {
+  transition: transform var(--dur-1) var(--ease-quint);
+}
+
+.card-grid.finder .card-grid-link a:hover .arrow {
+  transform: translateX(3px);
+}
+
+.card-grid.finder .card-grid-empty {
+  padding: 2.5rem 1rem;
+  text-align: center;
+  border: 1px dashed var(--line);
+  border-radius: var(--r-lg);
+}
+
+.card-grid.finder .card-grid-empty-title {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--burgundy);
+}
+
+.card-grid.finder .card-grid-empty-text {
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+}
+
+/* café: lines are inline runs in block wrappers, as the source's spans are (unit geometry and
+   line boxes match the source's) */
+.card-grid.events :is(.card-grid-eyebrow, .card-grid-note, .card-grid-meta, .card-grid-price) p,
+.card-grid.stats :is(.card-grid-figure, .card-grid-label) p,
+.card-grid.finder :is(.card-grid-city, .card-grid-addr, .card-grid-meta) p {
+  display: inline;
+}
+
+/* café: design-system page, no smooth scroll (queued as a foundation request) */
+html:has(main .card-grid.finder) {
+  scroll-behavior: auto;
+}

@@ -1,0 +1,226 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "card-grid",
+  "title": "Card grid",
+  "properties": [
+    {
+      "name": "eyebrow",
+      "type": "text",
+      "part": "heading",
+      "description": "section head (default content before the block)"
+    },
+    {
+      "name": "heading",
+      "type": "text",
+      "part": "heading"
+    },
+    {
+      "name": "intro",
+      "type": "text",
+      "part": "intro"
+    },
+    {
+      "name": "cards",
+      "type": "list",
+      "required": true,
+      "part": "card",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "part": "media"
+        },
+        {
+          "name": "category",
+          "type": "text",
+          "part": "category"
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "part": "title"
+        },
+        {
+          "name": "note",
+          "type": "text",
+          "part": "note"
+        },
+        {
+          "name": "price",
+          "type": "text",
+          "part": "price"
+        },
+        {
+          "name": "action",
+          "type": "text",
+          "part": "action"
+        },
+        {
+          "name": "badge",
+          "type": "text",
+          "part": "category",
+          "description": "feature: the earlier of two texts before the title, drawn over the photo"
+        },
+        {
+          "name": "eyebrow",
+          "type": "text",
+          "part": "eyebrow",
+          "description": "feature / posts: the category text right before the title (also the card's data-cat)"
+        },
+        {
+          "name": "meta",
+          "type": "text",
+          "part": "meta",
+          "description": "feature / posts: lines after the note (date, read time)"
+        },
+        {
+          "name": "link",
+          "type": "link",
+          "part": "link",
+          "description": "feature / posts: the card's link (a link line, or a link in the title); the whole card links there"
+        }
+      ]
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".card-grid-head"
+    },
+    {
+      "part": "heading",
+      "selector": ".card-grid-heading"
+    },
+    {
+      "part": "intro",
+      "selector": ".card-grid-intro"
+    },
+    {
+      "part": "items",
+      "selector": ".card-grid-items"
+    },
+    {
+      "part": "card",
+      "selector": ".card-grid-card",
+      "repeats": true
+    },
+    {
+      "part": "media",
+      "selector": ".card-grid-media"
+    },
+    {
+      "part": "category",
+      "selector": ".card-grid-cat"
+    },
+    {
+      "part": "title",
+      "selector": ".card-grid-title"
+    },
+    {
+      "part": "note",
+      "selector": ".card-grid-note"
+    },
+    {
+      "part": "price",
+      "selector": ".card-grid-price"
+    },
+    {
+      "part": "action",
+      "selector": ".card-grid-action"
+    },
+    {
+      "part": "eyebrow",
+      "selector": ".card-grid-eyebrow"
+    },
+    {
+      "part": "meta",
+      "selector": ".card-grid-meta"
+    },
+    {
+      "part": "link",
+      "selector": ".card-grid-link"
+    },
+    {
+      "part": "placeholder",
+      "selector": ".card-grid-slot"
+    },
+    {
+      "part": "icon",
+      "selector": ".card-grid-icon"
+    },
+    {
+      "part": "figure",
+      "selector": ".card-grid-figure"
+    },
+    {
+      "part": "label",
+      "selector": ".card-grid-label"
+    },
+    {
+      "part": "search",
+      "selector": ".card-grid-search"
+    },
+    {
+      "part": "pills",
+      "selector": ".card-grid-pills"
+    },
+    {
+      "part": "map",
+      "selector": ".card-grid-map"
+    },
+    {
+      "part": "count",
+      "selector": ".card-grid-count"
+    },
+    {
+      "part": "place",
+      "selector": ".card-grid-place"
+    },
+    {
+      "part": "city",
+      "selector": ".card-grid-city"
+    },
+    {
+      "part": "address",
+      "selector": ".card-grid-addr"
+    },
+    {
+      "part": "tags",
+      "selector": ".card-grid-tags"
+    },
+    {
+      "part": "region",
+      "selector": ".card-grid-region"
+    }
+  ],
+  "looks": [
+    {
+      "name": "default",
+      "description": "home product cards (4:3 photo, category chip, price + action foot)"
+    },
+    {
+      "name": "feature",
+      "description": "blog: one wide story card (photo beside the body while each keeps 320px), amber badge over the photo, category, large title, excerpt, meta + underline link; the card links to its story"
+    },
+    {
+      "name": "posts",
+      "description": "blog: open editorial post cards (bordered 3:2 photo or the empty-image placeholder, category, title, excerpt, meta) on a 300px auto-fill grid; each card links; no lift"
+    },
+    {
+      "name": "reasons",
+      "description": "café: open icon cards (authored :icon: line, title, text) on a 230px auto-fit grid, section head eyebrow + h2 (20ch); no card chrome, no lift"
+    },
+    {
+      "name": "events",
+      "description": "café: bordered event cards (day, title, blurb, time + price foot over a rule) on a 250px auto-fill grid; head with the note aside on the right"
+    },
+    {
+      "name": "stats",
+      "description": "café: figures (display 800) over mono labels between two rules on a 150px auto-fit grid; head eyebrow + large h2 (16ch) + lede"
+    },
+    {
+      "name": "finder",
+      "description": "café finder: search input (authored label → placeholder), region pills (aria-pressed), sticky 4:5 map placeholder beside a 640px scrolling list of place cards (pin, name + city, address, tags, hours + directions link); filters by region and free text"
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "discovery": {
+    "fetchTechnique": "chrome",
+    "count": 9,
+    "selection": "pages",
+    "max": 0,
+    "concurrency": 3
+  },
+  "consent": {
+    "method": "auto"
+  },
+  "favicon": {
+    "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%235b1c22'/%3E%3Cpath d='M11 9c4 0 8 3 8 8s-4 6-8 6' fill='none' stroke='%23eaa33a' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E",
+    "file": "assets/favicon.svg"
+  },
+  "crawl": {
+    "failures": [
+      {
+        "url": "https://markszulc.github.io/frescopa-atelier/%7B%7B%20featured.href%20%7D%7D",
+        "slug": "frescopa-atelier-7b-7b-20featured-href-20-7d-7d",
+        "errorClass": "HTTPError",
+        "message": "HTTP 404",
+        "at": "2026-12-09T23:19:53.398Z"
+      },
+      {
+        "url": "https://markszulc.github.io/frescopa-atelier/%7B%7B%20post.href%20%7D%7D",
+        "slug": "frescopa-atelier-7b-7b-20post-href-20-7d-7d",
+        "errorClass": "HTTPError",
+        "message": "HTTP 404",
+        "at": "2026-12-09T23:19:54.250Z"
+      }
+    ],
+    "degraded": [],
+    "pageTimeoutMs": 60000
+  },
+  "captureGaps": {
+    "roots": [],
+    "detail": "uncaptured first-level targets: none (no locale root captured)"
+  },
+  "dynamicSurface": {
+    "pages": 7,
+    "pagesWithSameSiteData": 5,
+    "pagesWithSearchForm": 0,
+    "pagesHydrated": 0,
+    "truncatedPages": 0,
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "markszulc.github.io",
+        "path": "/frescopa-atelier/image-slot.js",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/javascript",
+        "sameSite": true,
+        "example": "https://markszulc.github.io/frescopa-atelier/image-slot.js",
+        "pages": 3,
+        "examples": [
+          "frescopa-atelier-blog-html",
+          "frescopa-atelier-cafe-html",
+          "frescopa-atelier-machines-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "markszulc.github.io",
+        "path": "/frescopa-atelier/.image-slots.state.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": true,
+        "example": "https://markszulc.github.io/frescopa-atelier/.image-slots.state.json",
+        "pages": 3,
+        "examples": [
+          "frescopa-atelier-blog-html",
+          "frescopa-atelier-cafe-html",
+          "frescopa-atelier-machines-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "markszulc.github.io",
+        "path": "/frescopa-atelier/beverages.html",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": true,
+        "example": "https://markszulc.github.io/frescopa-atelier/beverages.html",
+        "pages": 1,
+        "examples": [
+          "frescopa-atelier-beverages-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "markszulc.github.io",
+        "path": "/frescopa-atelier/blog.html",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": true,
+        "example": "https://markszulc.github.io/frescopa-atelier/blog.html",
+        "pages": 1,
+        "examples": [
+          "frescopa-atelier-blog-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "markszulc.github.io",
+        "path": "/frescopa-atelier/cafe.html",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": true,
+        "example": "https://markszulc.github.io/frescopa-atelier/cafe.html",
+        "pages": 1,
+        "examples": [
+          "frescopa-atelier-cafe-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "markszulc.github.io",
+        "path": "/frescopa-atelier/machines.html",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": true,
+        "example": "https://markszulc.github.io/frescopa-atelier/machines.html",
+        "pages": 1,
+        "examples": [
+          "frescopa-atelier-machines-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "markszulc.github.io",
+        "path": "/frescopa-atelier/landing.html",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": true,
+        "example": "https://markszulc.github.io/frescopa-atelier/landing.html",
+        "pages": 1,
+        "examples": [
+          "frescopa-atelier-landing-html"
+        ]
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "unpkg.com",
+        "pages": 5,
+        "examples": [
+          "frescopa-atelier-beverages-html",
+          "frescopa-atelier-blog-html",
+          "frescopa-atelier-cafe-html"
+        ]
+      }
+    ],
+    "frameworkHints": [],
+    "globalState": [],
+    "formTargets": [
+      {
+        "action": "https://markszulc.github.io/frescopa-atelier/",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "email"
+        ],
+        "pages": 1,
+        "examples": [
+          "frescopa-atelier"
+        ]
+      },
+      {
+        "action": "https://markszulc.github.io/frescopa-atelier/beverages.html",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "fr-ftr-email"
+        ],
+        "pages": 1,
+        "examples": [
+          "frescopa-atelier-beverages-html"
+        ]
+      },
+      {
+        "action": "https://markszulc.github.io/frescopa-atelier/blog.html",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "fr-ftr-email"
+        ],
+        "pages": 1,
+        "examples": [
+          "frescopa-atelier-blog-html"
+        ]
+      },
+      {
+        "action": "https://markszulc.github.io/frescopa-atelier/cafe.html",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "fr-ftr-email"
+        ],
+        "pages": 1,
+        "examples": [
+          "frescopa-atelier-cafe-html"
+        ]
+      },
+      {
+        "action": "https://markszulc.github.io/frescopa-atelier/index.html",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "email"
+        ],
+        "pages": 1,
+        "examples": [
+          "frescopa-atelier-index-html"
+        ]
+      },
+      {
+        "action": "https://markszulc.github.io/frescopa-atelier/machines.html",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "fr-ftr-email"
+        ],
+        "pages": 1,
+        "examples": [
+          "frescopa-atelier-machines-html"
+        ]
+      },
+      {
+        "action": "https://markszulc.github.io/frescopa-atelier/landing.html",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "fr-ftr-email"
+        ],
+        "pages": 1,
+        "examples": [
+          "frescopa-atelier-landing-html"
+        ]
+      }
+    ]
+  },
+  "runs": [
+    {
+      "at": "2026-12-09T23:20:14.783Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 9,
+        "selection": "pages",
+        "max": 0,
+        "concurrency": 3
+      },
+      "crawl": {
+        "failures": [
+          {
+            "url": "https://markszulc.github.io/frescopa-atelier/%7B%7B%20featured.href%20%7D%7D",
+            "slug": "frescopa-atelier-7b-7b-20featured-href-20-7d-7d",
+            "errorClass": "HTTPError",
+            "message": "HTTP 404",
+            "at": "2026-12-09T23:19:53.398Z"
+          },
+          {
+            "url": "https://markszulc.github.io/frescopa-atelier/%7B%7B%20post.href%20%7D%7D",
+            "slug": "frescopa-atelier-7b-7b-20post-href-20-7d-7d",
+            "errorClass": "HTTPError",
+            "message": "HTTP 404",
+            "at": "2026-12-09T23:19:54.250Z"
+          }
+        ],
+        "degraded": [],
+        "pageTimeoutMs": 60000
+      }
+    }
+  ]
+}

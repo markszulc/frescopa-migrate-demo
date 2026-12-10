@@ -1,0 +1,107 @@
+/* page-intro — lifted from canon.css (.page-intro), mobile-first.
+   The eyebrow line box is the body strut (the source eyebrow is an inline span). */
+main > .section.page-intro-container {
+  padding-block: 0;
+}
+
+main > .section > .page-intro-wrapper {
+  max-width: none;
+  padding-inline: 0;
+}
+
+.page-intro {
+  padding-block: calc(72px + clamp(2.5rem, 1.5rem + 3vw, 4.5rem)) clamp(2rem, 1.5rem + 2vw, 3rem);
+  background: var(--paper-2);
+}
+
+.page-intro .page-intro-inner {
+  width: 100%;
+  max-width: var(--content);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.page-intro .page-intro-eyebrow :is(p, span) {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  line-height: calc(var(--fs-body) * var(--lh-body));
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+}
+
+.page-intro .page-intro-title :is(h1, h2) {
+  margin: 0.6rem 0 0;
+  font-size: clamp(2.2rem, 1.5rem + 3vw, 3.6rem);
+  line-height: var(--lh-snug);
+}
+
+.page-intro .page-intro-lede p {
+  max-width: 54ch;
+  margin: 1rem 0 0;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+
+/* narrow — the beverages intro holds its title and lede to a shorter measure */
+.page-intro.narrow .page-intro-title :is(h1, h2) {
+  max-width: 18ch;
+}
+
+.page-intro.narrow .page-intro-lede p {
+  max-width: 56ch;
+}
+
+/* scoped override (foundation request queued): the design-system pages carrying a page
+   intro declare no smooth scrolling (the home page does) */
+html:has(main .page-intro) {
+  scroll-behavior: auto;
+}
+
+/* crumbs — the machines intro: a breadcrumb trail (an authored list, the separator drawn) in
+   the eyebrow slot, the title 1rem below it, the lede held to 52ch */
+.page-intro.crumbs .page-intro-eyebrow :is(ul, ol) {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  line-height: var(--lh-body);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.page-intro.crumbs .page-intro-eyebrow li {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.page-intro.crumbs .page-intro-eyebrow li:last-child {
+  color: var(--ink);
+}
+
+.page-intro.crumbs .page-intro-crumb-sep {
+  font-size: inherit;
+  line-height: inherit;
+  letter-spacing: inherit;
+  color: var(--ink-soft);
+}
+
+.page-intro.crumbs .page-intro-eyebrow a:any-link {
+  color: var(--ink-soft);
+}
+
+.page-intro.crumbs .page-intro-title :is(h1, h2) {
+  margin-top: 1rem;
+}
+
+.page-intro.crumbs .page-intro-lede p {
+  max-width: 52ch;
+}

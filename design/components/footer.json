@@ -1,0 +1,130 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "footer",
+  "title": "Footer",
+  "anatomy": [
+    {
+      "part": "inner",
+      "selector": ".footer-inner"
+    },
+    {
+      "part": "brand",
+      "selector": ".footer-brand"
+    },
+    {
+      "part": "signup",
+      "selector": ".signup"
+    },
+    {
+      "part": "cols",
+      "selector": ".footer-cols"
+    },
+    {
+      "part": "col",
+      "selector": ".footer-col",
+      "repeats": true
+    },
+    {
+      "part": "legal",
+      "selector": ".footer-legal"
+    },
+    {
+      "part": "social",
+      "selector": ".footer-social"
+    },
+    {
+      "part": "meta",
+      "selector": ".footer-meta"
+    }
+  ],
+  "properties": [
+    {
+      "name": "logo",
+      "type": "image",
+      "part": "brand"
+    },
+    {
+      "name": "blurb",
+      "type": "text",
+      "part": "brand"
+    },
+    {
+      "name": "newsletter-heading",
+      "type": "text",
+      "part": "signup"
+    },
+    {
+      "name": "newsletter-placeholder",
+      "type": "text",
+      "part": "signup",
+      "description": "authored as <code>"
+    },
+    {
+      "name": "newsletter-submit",
+      "type": "text",
+      "part": "signup",
+      "description": "authored as <strong>"
+    },
+    {
+      "name": "link-columns",
+      "type": "list",
+      "required": true,
+      "part": "cols",
+      "of": [
+        {
+          "name": "heading",
+          "type": "text",
+          "part": "col"
+        },
+        {
+          "name": "links",
+          "type": "list",
+          "part": "col",
+          "of": [
+            {
+              "name": "link",
+              "type": "link"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "social-links",
+      "type": "list",
+      "part": "social",
+      "of": [
+        {
+          "name": "link",
+          "type": "link",
+          "description": ":icon: + hidden label"
+        }
+      ]
+    },
+    {
+      "name": "legal",
+      "type": "text",
+      "part": "meta"
+    },
+    {
+      "name": "footer-style",
+      "type": "select",
+      "options": [
+        "default",
+        "ds"
+      ],
+      "default": "default",
+      "description": "page metadata Footer Style"
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "ds",
+      "class": "ds",
+      "description": "inner pages: 38px logo, button line-height 1"
+    }
+  ]
+}

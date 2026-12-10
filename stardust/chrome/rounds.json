@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "compare-1",
+          "at": "2026-12-10T00:07:45.478Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "compare-2",
+          "at": "2026-12-10T00:25:17.980Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    },
+    "published": {
+      "rounds": [
+        {
+          "label": "compare-1",
+          "at": "2026-12-10T05:13:29.920Z",
+          "verdict": "pass",
+          "kind": "first"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

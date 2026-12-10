@@ -1,0 +1,29 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "product-family",
+  "title": "Product family",
+  "properties": [
+    {
+      "name": "eyebrow",
+      "type": "text"
+    },
+    {
+      "name": "heading",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "lede",
+      "type": "text"
+    },
+    {
+      "name": "how-it-differs",
+      "type": "text"
+    },
+    {
+      "name": "products",
+      "type": "text",
+      "required": true
+    }
+  ]
+}

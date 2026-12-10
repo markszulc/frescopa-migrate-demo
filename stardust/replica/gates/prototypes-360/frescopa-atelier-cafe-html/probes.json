@@ -1,0 +1,77 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-10T00:50:24.025Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 205,
+   "horizontal": 0,
+   "offPage": 5,
+   "textNodes": 349,
+   "controls": 74,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT SCROLL-HIDDEN",
+    "advisory": true,
+    "n": 136,
+    "clipper": "div.cf-results__list",
+    "path": "div.cf-loc__body > div.cf-loc__head > h3.cf-loc__name > span",
+    "text": "fréscopa rittenhouse",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "CONTROL SCROLL-HIDDEN",
+    "advisory": true,
+    "n": 23,
+    "clipper": "div.cf-results__list",
+    "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+    "text": "directions→",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT SCROLL-HIDDEN",
+    "advisory": true,
+    "n": 23,
+    "clipper": "div.cf-results__list",
+    "path": "div.cf-loc__body > div.cf-loc__foot > span.contents > a.link.link--sm",
+    "text": "directions",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT SCROLL-HIDDEN",
+    "advisory": true,
+    "n": 23,
+    "clipper": "div.cf-results__list",
+    "path": "div.cf-loc__foot > span.contents > a.link.link--sm > span.arrow",
+    "text": "→",
+    "cutMin": null,
+    "cutMax": null
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ },
+ "units": {
+  "verdict": {
+   "units": 25,
+   "within": 123,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 0,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": []
+ }
+}

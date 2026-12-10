@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- stardust:migrate
+  writtenBy:        stardust:migrate
+  writtenAt:        2026-12-10T00:52:32Z
+  page:             Three ways to fill a cup.
+  slug:             frescopa-atelier-beverages-html
+  pagePath:         migrated/frescopa-atelier/beverages.html
+  renderBranch:     A
+  sourceProposed:   stardust/prototypes/frescopa-atelier-beverages-html-migrate.html
+  sourceCurrent:    stardust/current/pages/frescopa-atelier-beverages-html.json
+  againstDirection: stardust/.work/migrate/direction.md (absent)
+  design:           design/ (sha: 49ef1fad6a28)
+  migrationJson:    stardust/migration.json (sha: cd0228fe1b83)
+  directionJson:    stardust/direction.json (sha: null)
+  canonShas:        header:6d6cfb3446b5 footer:1e269c1363e2 css:122fd378525b
+  decisionTrace:    beverages._meta.json
+  brokenInternalLinks: 2
+  stardustVersion:  local
+-->
+<style>
+:root {
+  color-scheme: light;
+  --burgundy: oklch(0.34 0.093 25);
+  --burgundy-deep: oklch(0.275 0.082 26);
+  --terracotta: oklch(0.605 0.116 44);
+  --terracotta-deep: oklch(0.515 0.108 40);
+  --amber: oklch(0.79 0.128 74);
+  --amber-soft: oklch(0.865 0.083 80);
+  --teal: oklch(0.55 0.05 205);
+  --paper: oklch(0.970 0.010 82);
+  --paper-2: oklch(0.948 0.015 78);
+  --paper-3: oklch(0.918 0.020 74);
+  --sand: oklch(0.884 0.025 71);
+  --line: oklch(0.855 0.018 68);
+  --ink: oklch(0.262 0.021 52);
+  --ink-soft: oklch(0.430 0.022 52);
+  --charcoal: oklch(0.222 0.016 52);
+  --charcoal-2: oklch(0.282 0.020 50);
+  --line-dark: oklch(0.400 0.020 55);
+  --cream: oklch(0.945 0.016 80);
+  --cream-soft: oklch(0.795 0.021 78);
+
+  --font-display: "Schibsted Grotesk", system-ui, sans-serif;
+  --font-body: "Hanken Grotesk", system-ui, sans-serif;
+  --font-mono: "Hanken Grotesk", system-ui, sans-serif;
+
+  --fs-eyebrow: 0.75rem;
+  --fs-sm: 0.9375rem;
+  --fs-body: 1.0625rem;
+  --fs-body-lg: clamp(1.125rem, 0.98rem + 0.5vw, 1.3125rem);
+  --fs-h4: clamp(1.25rem, 1.08rem + 0.7vw, 1.6rem);
+  --fs-h3: clamp(1.6rem, 1.25rem + 1.4vw, 2.3rem);
+  --fs-h2: clamp(2.1rem, 1.45rem + 2.6vw, 3.5rem);
+  --fs-h1: clamp(2.9rem, 1.7rem + 4.6vw, 5.4rem);
+  --lh-tight: 1.03;
+  --lh-snug: 1.15;
+  --lh-body: 1.62;
+  --tracking-eyebrow: 0.2em;
+  --tracking-tight: -0.02em;
+
+  --content: 1120px;
+  --content-wide: 1320px;
+  --content-narrow: 760px;
+  --gutter: clamp(1.25rem, 0.4rem + 3vw, 3rem);
+
+  --r-sm: 8px;
+  --r-md: 14px;
+  --r-lg: 22px;
+  --r-xl: 32px;
+  --r-pill: 999px;
+
+  --shadow-sm: 0 1px 2px oklch(0.3 0.03 50 / 0.06), 0 2px 8px oklch(0.3 0.03 50 / 0.05);
+  --shadow-md: 0 4px 14px oklch(0.3 0.03 50 / 0.07), 0 14px 34px oklch(0.3 0.03 50 / 0.08);
+  --shadow-lg: 0 14px 34px oklch(0.26 0.03 50 / 0.10), 0 34px 80px oklch(0.26 0.03 50 / 0.13);
+
+  --ease-quint: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-1: 0.35s;
+  --dur-2: 0.6s;
+  --dur-3: 0.9s;
+}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Three ways to fill a cup.","url":"https://markszulc.github.io/frescopa-atelier/beverages.html"}</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Three ways to fill a cup.</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%235b1c22'/%3E%3Cpath d='M11 9c4 0 8 3 8 8s-4 6-8 6' fill='none' stroke='%23eaa33a' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/canon.css">
+<link rel="stylesheet" href="../assets/frescopa-atelier-beverages-html.css">
+<script defer src="../assets/canon.js"></script>
+</head>
+<body>
+<div class="sc-host">
+<header class="header header--solid is-scrolled" data-header="solid" data-vt="site-header">
+  <div class="container header__inner">
+    <a class="header__brand" href="../frescopa-atelier/index.html" aria-label="Fréscopa home" data-broken-link="true">
+      <img class="header__logo header__logo--light" src="../assets/frescopa-logo-light.svg" alt="Fréscopa" width="150" height="40">
+      <img class="header__logo header__logo--dark" src="../assets/frescopa-logo.svg" alt="" aria-hidden="true" width="150" height="40">
+    </a>
+    <nav class="nav" id="primary-nav" data-nav aria-label="Primary">
+      <a href="../frescopa-atelier/landing.html">The Atelier</a>
+      <a href="../frescopa-atelier/machines.html">Machines</a>
+      <a class="is-active" href="../frescopa-atelier/beverages.html">Beverages</a>
+      <a href="../frescopa-atelier/cafe.html">Café</a>
+      <a href="../frescopa-atelier/blog.html">Journal</a>
+    </nav>
+    <div class="header__utils">
+      <button class="iconbtn" aria-label="Search"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2" stroke-linecap="round"/></svg></button>
+      <button class="iconbtn" aria-label="Account"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6" stroke-linecap="round"/></svg></button>
+      <button class="iconbtn" aria-label="Cart, 0 items"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 8h12l-1 11H7L6 8Z"/><path d="M9 8a3 3 0 0 1 6 0" stroke-linecap="round"/></svg></button>
+      <button class="nav-toggle" data-nav-toggle aria-label="Menu" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main style="display:contents" data-template="frescopa-atelier-beverages-html">
+
+
+  <section class="page-intro page-intro--bev" data-section="1">
+    <div class="container">
+      <span class="page-intro__eyebrow">Beverages</span>
+      <h1>Three ways to fill a cup.</h1>
+      <p class="page-intro__lede">Coffee, tea, and cold-pressed juice — each sourced carefully, made in small batches, and built for a particular kind of morning. Start with what you're pouring today.</p>
+    </div>
+  </section>
+
+  <section class="bev-row" data-section="2">
+    <div class="container">
+      <div class="bev-row__grid">
+        <div class="bev-row__media"><img src="../assets/images/espresso-pour.jpg" alt="Coffee"></div>
+        <div class="bev-row__body">
+          <span class="bev-row__eyebrow">Coffee</span>
+          <h2 class="bev-row__title">Roasted for your ritual</h2>
+          <p class="bev-row__text">House blends built for consistency, traceable single origins for the days you want to taste a place, and premium instant for when you're in a hurry. Ground, whole bean, or pods.</p>
+          <div class="bev-row__picks">
+            <span class="bev-row__label">Worth starting with</span>
+            <div class="bev-row__chips"><span class="bev-chip">Morning Blend</span><span class="bev-chip">Single Origin Ethiopian</span><span class="bev-chip">Espresso Blend</span></div>
+          </div>
+          <div class="bev-row__foot">
+            <span class="contents"><a class="btn btn--terracotta" href="../frescopa-atelier/coffee.html" data-broken-link="true">Shop all coffee<span class="arrow">→</span></a></span>
+            <span class="bev-row__meta">From $10 · 10 blends</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bev-row bev-row--alt" data-section="3">
+    <div class="container">
+      <div class="bev-row__grid">
+        <div class="bev-row__body bev-row__body--first">
+          <span class="bev-row__eyebrow">Tea</span>
+          <h2 class="bev-row__title">A quieter kind of cup</h2>
+          <p class="bev-row__text">Eight blends across black, green and herbal, plus a small reserve of rare leaf. Loose or in bags, in three sizes — chosen for the slow afternoon hour.</p>
+          <div class="bev-row__picks">
+            <span class="bev-row__label">Worth starting with</span>
+            <div class="bev-row__chips"><span class="bev-chip">English Breakfast</span><span class="bev-chip">Green Sencha</span><span class="bev-chip">Darjeeling First Flush</span></div>
+          </div>
+          <div class="bev-row__foot">
+            <span class="contents"><a class="btn btn--terracotta" href="#">Shop all tea<span class="arrow">→</span></a></span>
+            <span class="bev-row__meta">From $9 · 10 blends</span>
+          </div>
+        </div>
+        <div class="bev-row__media bev-row__media--second"><img src="../assets/images/tea-moment.jpg" alt="Tea"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bev-row" data-section="4">
+    <div class="container">
+      <div class="bev-row__grid">
+        <div class="bev-row__media"><img src="../assets/images/citrus-juice.jpg" alt="Cold-press juice"></div>
+        <div class="bev-row__body">
+          <span class="bev-row__eyebrow">Cold-press juice</span>
+          <h2 class="bev-row__title">Bottled bright</h2>
+          <p class="bev-row__text">Cold-pressed singles and blends, plus concentrates to mix your own. No added sugar, nothing from concentrate — just fruit and veg, pressed slow and kept cold.</p>
+          <div class="bev-row__picks">
+            <span class="bev-row__label">Worth starting with</span>
+            <div class="bev-row__chips"><span class="bev-chip">Orange</span><span class="bev-chip">Green Revival</span><span class="bev-chip">Beetroot &amp; Berry</span></div>
+          </div>
+          <div class="bev-row__foot">
+            <span class="contents"><a class="btn btn--terracotta" href="#">Shop all juice<span class="arrow">→</span></a></span>
+            <span class="bev-row__meta">From $5.50 · 25 pressings</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bev-cta" data-section="5">
+    <div class="bev-cta__glow" aria-hidden="true"></div>
+    <div class="container bev-cta__inner">
+      <span class="bev-cta__eyebrow">Can't decide?</span>
+      <h2 class="bev-cta__title">Taste the whole range at a café.</h2>
+      <p class="bev-cta__text">Sit at the bar and work through coffee, tea and juice with our team. It's the fastest way to find your everyday cup.</p>
+      <div class="bev-cta__action"><span class="contents"><a class="btn btn--cream" href="../frescopa-atelier/cafe.html">Find a café<span class="arrow">→</span></a></span></div>
+    </div>
+  </section>
+
+</main>
+<footer class="footer footer--ds">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <img class="footer__logo" src="../assets/frescopa-logo-light.svg" alt="Fréscopa" width="168" height="45">
+      <p class="footer__tag">Warm mornings, made effortless. Coffee, tea, and cold-pressed juice, and the machines that make them sing.</p>
+      <form class="signup" action="#" data-signup>
+        <label class="signup__label" for="email">A little warmth in your inbox.</label>
+        <div class="signup__row">
+          <input id="email" class="signup__input" type="email" placeholder="you@example.com" autocomplete="email">
+          <button class="btn btn--cream" type="submit">Sign up</button>
+        </div>
+      </form>
+    </div>
+    <nav class="footer__cols" aria-label="Footer">
+      <div class="footer__col">
+        <h3>Shop</h3>
+        <a href="#">Coffee</a>
+        <a href="#">Tea</a>
+        <a href="#">Cold-pressed juice</a>
+        <a href="#">Machines</a>
+        <a href="#">Accessories</a>
+      </div>
+      <div class="footer__col">
+        <h3>Company</h3>
+        <a href="#">Our story</a>
+        <a href="#">Sustainability</a>
+        <a href="#">Fréscopa Café</a>
+        <a href="#">Careers</a>
+      </div>
+      <div class="footer__col">
+        <h3>Support</h3>
+        <a href="#">Contact us</a>
+        <a href="#">Delivery &amp; returns</a>
+        <a href="#">Register your Atelier</a>
+        <a href="#">Help centre</a>
+      </div>
+    </nav>
+  </div>
+  <div class="container footer__legal">
+    <div class="footer__social">
+      <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 8c-2 0-3 1.4-3 3 0 1 .5 2 1.3 2.4M12 8c1.8 0 3 1.1 3 2.8 0 2-1.2 3.4-2.8 3.4-.8 0-1.4-.5-1.2-1.3l.6-2.4M10.8 17l1-4" stroke-linecap="round"/></svg></a>
+      <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="6" width="18" height="12" rx="4"/><path d="m10 9 5 3-5 3V9Z" fill="currentColor" stroke="none"/></svg></a>
+    </div>
+    <p class="footer__meta">© 2026 Fréscopa · Privacy · Terms · A fictional brand, created for demonstration.</p>
+  </div>
+</footer>
+</div>
+</body>
+</html>
